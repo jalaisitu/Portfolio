@@ -20,6 +20,16 @@ export default function About() {
             <br />
             {t("And yes, I am a Death Note fan.")}
           </p>
+          <div className="about-orbit" aria-hidden="true">
+            <span className="orbit-ring orbit-ring-outer" />
+            <span className="orbit-ring orbit-ring-inner" />
+            <span className="orbit-dot orbit-dot-one" />
+            <span className="orbit-dot orbit-dot-two" />
+            <span className="orbit-center">J</span>
+            <span className="orbit-label orbit-label-top">AI</span>
+            <span className="orbit-label orbit-label-right">MATH</span>
+            <span className="orbit-label orbit-label-bottom">BUILD</span>
+          </div>
         </Reveal>
         <Reveal className="about-copy">
           <p className="lead">

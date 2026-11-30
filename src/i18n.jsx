@@ -2,7 +2,7 @@ import React, { createContext, useContext, useEffect, useState } from "react";
 import { translations } from "./translations";
 
 const I18nContext = createContext(null);
-const languages = ["en", "ca", "es"];
+const languages = ["en", "ca", "es", "bn"];
 
 function savedLanguage() {
   try {
@@ -23,7 +23,9 @@ export function I18nProvider({ children }) {
         ? "Jalal Hazi Miah — Frontend development · React and JavaScript"
         : language === "ca"
           ? "Jalal Hazi Miah — Desenvolupament frontend · React i JavaScript"
-          : "Jalal Hazi Miah — Desarrollo frontend · React y JavaScript";
+          : language === "es"
+            ? "Jalal Hazi Miah — Desarrollo frontend · React y JavaScript"
+            : "জালাল হাজি মিয়া — ফ্রন্টএন্ড ডেভেলপমেন্ট · React ও JavaScript";
   }, [language]);
 
   function changeLanguage(next) {

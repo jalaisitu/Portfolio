@@ -21,12 +21,19 @@ export default function Header({ theme, toggleTheme }) {
           role="group"
           aria-label={t("Language")}
         >
-          {["en", "ca", "es"].map((code) => (
+          {["en", "ca", "es", "bn"].map((code) => (
             <button
               key={code}
               type="button"
               lang={code}
-              aria-label={{ en: "English", ca: "Català", es: "Español" }[code]}
+              aria-label={
+                {
+                  en: "English",
+                  ca: "Català",
+                  es: "Español",
+                  bn: "বাংলা",
+                }[code]
+              }
               aria-pressed={language === code}
               onClick={(event) => {
                 if (language !== code)

@@ -129,6 +129,36 @@ export function findAnswer(question) {
   }
 
   const text = normalize(question);
+  // Bengali uses a different script, so ASCII word-boundary regexes do not
+  // match it reliably. Match common Bengali topic words before the other rules.
+  if (/[\u0980-\u09FF]/.test(text)) {
+    const bengaliTopics = [
+      [["ftp", "মেটাসপ্লয়েট", "msfconsole", "ফাইল ট্রান্সফার"], 2],
+      [["sql", "ইনজেকশন", "এসকিউএল"], 3],
+      [["ক্যাঙ্গুর", "গণিত", "অঙ্ক", "arduino"], 4],
+      [["সাপোর্ট এজেন্ট", "support agent", "সুইস", "সাপোর্ট প্রজেক্ট"], 5],
+      [["ছবি", "ইমেজ", "classifier", "মোবাইলনেট"], 6],
+      [["সাইবার", "নিরাপত্তা", "সুরক্ষা"], 7],
+      [["বয়স", "বয়স", "জন্ম", "২০০৭", "2007"], 8],
+      [["রং", "রঙ", "সবুজ"], 9],
+      [["জিম", "ব্যায়াম", "ব্যায়াম", "শখ"], 10],
+      [["প্রোগ্রামিং", "কম্পিউটার বিজ্ঞান", "প্যাশন", "passion"], 11],
+      [["যোগাযোগ", "ইমেইল", "লিংকডইন", "linkedin", "github"], 12],
+      [["প্রজেক্ট", "কাজগুলো", "কাজ সম্পর্কে", "পোর্টফোলিও"], 13],
+      [["দক্ষতা", "প্রযুক্তি", "টুল"], 14],
+      [
+        ["কে তুমি", "তুমি কে", "আমার সম্পর্কে", "পড়াশোনা", "পড়াশোনা", "বার্সেলোনা"],
+        15,
+      ],
+      [["হ্যালো", "হাই", "নমস্কার"], 16],
+      [["ধন্যবাদ"], 17],
+    ];
+    const match = bengaliTopics.find(([terms]) =>
+      terms.some((term) => text.includes(term)),
+    );
+    if (match) return topics[match[1]];
+  }
+
   return (
     topics.find((topic) => topic.pattern.test(text)) ?? {
       answer:

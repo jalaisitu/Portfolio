@@ -806,6 +806,230 @@ export const translations = {
       "এখন কৃত্রিম বুদ্ধিমত্তা আর কঠিন সমস্যা বোঝার বিষয়গুলো আমাকে সবচেয়ে বেশি টানে। সমস্যাকে ছোট ভাগে ভেঙে, পরীক্ষা করে, যুক্তিসংগত সমাধান খুঁজি।",
     "I see myself as curious and self-taught. Training has taught me to keep showing up even when results take time. Doing difficult things today makes me feel better and gives me hope that the effort will be worth it.":
       "আমি কৌতূহলী এবং নিজে নিজে শিখতে ভালোবাসি। অনুশীলন আমাকে শিখিয়েছে, ফল পেতে সময় লাগলেও নিয়মিত চেষ্টা চালিয়ে যেতে হয়। আজ কঠিন কাজগুলো করতে পারলে ভালো লাগে, আর মনে হয় পরিশ্রমটা একদিন কাজে দেবে।",
+    "Project · Swiss AI Weeks 2026": "প্রজেক্ট · Swiss AI Weeks 2026",
+    "Team project · Swiss AI Weeks 2026": "দলগত প্রজেক্ট · Swiss AI Weeks 2026",
+    "Team project · FME Datathon 2026": "দলগত প্রজেক্ট · FME Datathon 2026",
+    "Individual project · Research 2024–2025":
+      "ব্যক্তিগত প্রজেক্ট · গবেষণা ২০২৪–২০২৫",
+    "Frontend · React": "ফ্রন্টএন্ড · React",
+    "AI Support Agent": "এআই সাপোর্ট এজেন্ট",
+    Cangur: "Cangur",
+    "Image Classifier": "ছবি শনাক্তকারী",
+    "This portfolio": "এই পোর্টফোলিও",
+    "A copilot that classifies support tickets and helps teams review suggested answers using reference documentation.":
+      "একটি সহায়ক টুল, যা সাপোর্ট টিকিট শ্রেণিবদ্ধ করে এবং তথ্যসূত্রের নথি ব্যবহার করে প্রস্তাবিত উত্তর পর্যালোচনায় দলকে সাহায্য করে।",
+    "An offline, locally powered AI maths tutor designed to guide students through problems step by step.":
+      "ইন্টারনেট ছাড়া চলা স্থানীয় এআই গণিত-শিক্ষক, যা ধাপে ধাপে অঙ্ক সমাধানে শিক্ষার্থীদের পথ দেখায়।",
+    "In-browser image classification with confidence scores that make the model's predictions easier to interpret.":
+      "ব্রাউজারেই ছবি শ্রেণিবিন্যাস করে এবং মডেলের পূর্বাভাস বুঝতে সহায়তার জন্য আত্মবিশ্বাসের মাত্রা দেখায়।",
+    "The site you are exploring: reusable components, persistent themes, accessible navigation and a local chatbot with no external API.":
+      "আপনি যে সাইটটি দেখছেন: পুনর্ব্যবহারযোগ্য কম্পোনেন্ট, মনে রাখা থিম, সহজগম্য নেভিগেশন এবং বাইরের API ছাড়া স্থানীয় চ্যাটবট।",
+    "Support teams need to classify requests and find relevant information before proposing a solution.":
+      "সমাধান প্রস্তাবের আগে সাপোর্ট দলকে অনুরোধ শ্রেণিবদ্ধ করতে এবং প্রাসঙ্গিক তথ্য খুঁজে পেতে হয়।",
+    "The prototype combines ticket triage, retrieval of previous cases and AI-assisted answers. Analysts can review and edit every suggestion.":
+      "প্রোটোটাইপটি টিকিট বাছাই, আগের অনুরূপ ঘটনা খোঁজা এবং এআই-সহায়তায় উত্তর তৈরির কাজ একত্র করে। বিশ্লেষকেরা প্রতিটি প্রস্তাব পর্যালোচনা ও সম্পাদনা করতে পারেন।",
+    "I took part in a three-person team for the Swiss Life challenge. The architecture described here belongs to the team project.":
+      "Swiss Life চ্যালেঞ্জে তিনজনের একটি দলের অংশ হিসেবে কাজ করেছি। এখানে বর্ণিত স্থাপত্যটি দলগত প্রজেক্টের।",
+    "According to the team README, the frontend uses React and TypeScript, while the backend uses FastAPI. Suggestions are generated with Azure OpenAI.":
+      "দলের README অনুযায়ী, ফ্রন্টএন্ডে React ও TypeScript এবং ব্যাকএন্ডে FastAPI ব্যবহৃত হয়েছে। Azure OpenAI দিয়ে উত্তরের প্রস্তাব তৈরি হয়।",
+    "A hackathon prototype with public source code and setup instructions. It is not presented as a production service.":
+      "হ্যাকাথনের একটি প্রোটোটাইপ; সোর্স কোড ও সেটআপ নির্দেশনা উন্মুক্ত। এটিকে উৎপাদন-পর্যায়ের পরিষেবা হিসেবে দেখানো হচ্ছে না।",
+    "Running the full project requires configuring the services listed in the repository. No public live demo is currently available.":
+      "পুরো প্রজেক্ট চালাতে রিপোজিটরিতে উল্লেখিত পরিষেবাগুলো কনফিগার করতে হবে। বর্তমানে কোনো সর্বজনীন লাইভ ডেমো নেই।",
+    "Provide guidance for solving maths problems without relying on an internet connection.":
+      "ইন্টারনেট সংযোগের ওপর নির্ভর না করে গণিতের সমস্যা সমাধানে দিকনির্দেশনা দেওয়া।",
+    "A tutor prototype built on Arduino UNO Q that provides hints to support students as they work through exercises.":
+      "Arduino UNO Q-তে তৈরি শিক্ষক-প্রোটোটাইপ, যা অনুশীলন করার সময় শিক্ষার্থীদের সহায়ক ইঙ্গিত দেয়।",
+    "I collaborated with Team Resolva on the prototype and helped prepare the presentation for the jury.":
+      "প্রোটোটাইপে Team Resolva-র সঙ্গে কাজ করেছি এবং বিচারকমণ্ডলীর জন্য উপস্থাপনা তৈরিতে সাহায্য করেছি।",
+    "The project explores running AI locally on physical hardware. The presentation documents the team's proposal.":
+      "এই প্রজেক্টে বাস্তব হার্ডওয়্যারে স্থানীয়ভাবে এআই চালানোর সম্ভাবনা দেখা হয়েছে। উপস্থাপনায় দলের প্রস্তাবটি নথিবদ্ধ আছে।",
+    "The prototype was presented to the FME Datathon 2026 jury. The team presentation is available below.":
+      "প্রোটোটাইপটি FME Datathon 2026-এর বিচারকমণ্ডলীর সামনে উপস্থাপন করা হয়েছিল। নিচে দলের উপস্থাপনাটি পাওয়া যাবে।",
+    "There is no web demo. The repository link previously provided is no longer accessible, so the presentation remains the available evidence.":
+      "এটির কোনো ওয়েব ডেমো নেই। আগে দেওয়া রিপোজিটরির লিংকটি আর খোলা যাচ্ছে না, তাই উপস্থাপনাটিই বর্তমানে পাওয়া প্রমাণ।",
+    "Show what a model predicts from an image and help users understand how confident it is in that answer.":
+      "ছবি দেখে মডেল কী অনুমান করে তা দেখানো এবং সেই উত্তরে মডেল কতটা নিশ্চিত, তা ব্যবহারকারীকে বোঝানো।",
+    "A browser application that classifies images and displays a confidence score for each prediction.":
+      "ব্রাউজারে চলা অ্যাপ্লিকেশনটি ছবি শ্রেণিবদ্ধ করে এবং প্রতিটি পূর্বাভাসের জন্য আত্মবিশ্বাসের মাত্রা দেখায়।",
+    "I built the application, tested it with different images and documented its limitations.":
+      "অ্যাপ্লিকেশনটি তৈরি করেছি, বিভিন্ন ছবি দিয়ে পরীক্ষা করেছি এবং এর সীমাবদ্ধতা নথিবদ্ধ করেছি।",
+    "I used TensorFlow.js and MobileNet to run classification in the browser, then added prediction confidence to the interface.":
+      "ব্রাউজারে শ্রেণিবিন্যাস চালাতে TensorFlow.js ও MobileNet ব্যবহার করেছি, তারপর ইন্টারফেসে পূর্বাভাসের আত্মবিশ্বাসের মাত্রা যোগ করেছি।",
+    "Testing exposed model failures and made its uncertainty visible to the user.":
+      "পরীক্ষায় মডেলের ভুলগুলো ধরা পড়েছে এবং এর অনিশ্চয়তা ব্যবহারকারীর কাছে দৃশ্যমান হয়েছে।",
+    "I do not publish accuracy figures without a reproducible evaluation. The source code and demo are not yet linked from this portfolio.":
+      "পুনরায় করা যায় এমন মূল্যায়ন ছাড়া নির্ভুলতার পরিসংখ্যান দিই না। এই পোর্টফোলিওতে এখনো সোর্স কোড ও ডেমোর লিংক নেই।",
+    "Present projects and evidence clearly, quickly and accessibly across mobile and desktop devices.":
+      "মোবাইল ও ডেস্কটপ—দুই ধরনের ডিভাইসেই প্রজেক্ট ও তার প্রমাণ সহজে, দ্রুত এবং স্পষ্টভাবে তুলে ধরা।",
+    "A React application with expandable technical case studies, direct contact links, light and dark themes, and local answers about my profile.":
+      "React-এ তৈরি অ্যাপ্লিকেশনটিতে বিস্তারিত প্রযুক্তিগত কেস স্টাডি, সরাসরি যোগাযোগের লিংক, লাইট ও ডার্ক থিম এবং আমার পরিচয় সম্পর্কে স্থানীয় উত্তর রয়েছে।",
+    "This portfolio brings together my work and projects. The current interface is an interactive example of the behaviours described here.":
+      "এই পোর্টফোলিওতে আমার কাজ ও প্রজেক্টগুলো একসঙ্গে তুলে ধরা হয়েছে। এখানে বর্ণিত সুবিধাগুলোর ইন্টারেক্টিভ উদাহরণও এই ইন্টারফেসে দেখা যায়।",
+    "Content is separated from components. Animations respect reduced-motion preferences, while the chatbot works without external requests and includes tests for its rules.":
+      "কনটেন্ট ও কম্পোনেন্ট আলাদা রাখা হয়েছে। অ্যানিমেশন কমানোর পছন্দকে সম্মান করা হয়। চ্যাটবট বাইরের সার্ভারে অনুরোধ না পাঠিয়ে চলে এবং এর নিয়মগুলোর পরীক্ষা আছে।",
+    "You can test the theme, suggested questions, Escape-key behaviour and keyboard navigation directly on this page.":
+      "এই পেজেই থিম, প্রস্তাবিত প্রশ্ন, Escape কী-এর আচরণ এবং কিবোর্ড নেভিগেশন পরীক্ষা করে দেখতে পারেন।",
+    "The chatbot uses prepared answers rather than generative AI. I do not claim performance metrics without measuring them.":
+      "চ্যাটবটটি জেনারেটিভ এআইয়ের বদলে আগে থেকে তৈরি উত্তর ব্যবহার করে। মাপা হয়নি এমন পারফরম্যান্সের পরিসংখ্যান আমি দাবি করি না।",
+    "Assess the security of FTP services in a lab environment.":
+      "ল্যাব পরিবেশে FTP পরিষেবার নিরাপত্তা মূল্যায়ন করা।",
+    "I used msfconsole, the Metasploit Framework console, to analyse the FTP service and study potential vulnerabilities.":
+      "FTP পরিষেবা বিশ্লেষণ ও সম্ভাব্য দুর্বলতা যাচাই করতে Metasploit Framework-এর কনসোল msfconsole ব্যবহার করেছি।",
+    "I documented recommendations for securing the service. The report is not published in this portfolio.":
+      "পরিষেবাটি সুরক্ষিত করার সুপারিশ নথিবদ্ধ করেছি। প্রতিবেদনটি এই পোর্টফোলিওতে প্রকাশ করা হয়নি।",
+    "Study the risks of SQL injection in a purpose-built training application.":
+      "প্রশিক্ষণের জন্য তৈরি অ্যাপ্লিকেশনে SQL injection-এর ঝুঁকি পরীক্ষা করা।",
+    "I analysed SQL injection vulnerabilities and their potential impact on database access in a training application.":
+      "প্রশিক্ষণ অ্যাপ্লিকেশনে SQL injection-এর দুর্বলতা এবং ডেটাবেসে প্রবেশের ওপর এর সম্ভাব্য প্রভাব বিশ্লেষণ করেছি।",
+    "I documented the lab findings and studied input validation as a protective measure.":
+      "ল্যাবের পর্যবেক্ষণ নথিবদ্ধ করেছি এবং সুরক্ষার উপায় হিসেবে ইনপুট যাচাই নিয়ে কাজ করেছি।",
+    "Interfaces and web application logic. React is used in the support project and throughout this portfolio.":
+      "ইন্টারফেস ও ওয়েব অ্যাপ্লিকেশনের যুক্তি। সাপোর্ট প্রজেক্টে এবং এই পোর্টফোলিওজুড়ে React ব্যবহার করা হয়েছে।",
+    "Tools used across AI prototypes, academic research and collaborative software projects.":
+      "এআই প্রোটোটাইপ, শিক্ষামূলক গবেষণা এবং দলগত সফটওয়্যার প্রজেক্টে ব্যবহৃত টুল।",
+    "Experience in FME Datathon and Swiss AI Weeks, including prototype testing and jury presentations.":
+      "FME Datathon ও Swiss AI Weeks-এ অংশগ্রহণের অভিজ্ঞতা—প্রোটোটাইপ পরীক্ষা এবং বিচারকমণ্ডলীর সামনে উপস্থাপনাসহ।",
+    "Sample ticket": "নমুনা সাপোর্ট টিকিট",
+    "“I can’t sign in to my account.”":
+      "“আমি আমার অ্যাকাউন্টে প্রবেশ করতে পারছি না।”",
+    Triage: "টিকিট বাছাই",
+    "Account access": "অ্যাকাউন্টে প্রবেশ",
+    "The agent assigns the ticket to the right category.":
+      "এজেন্ট টিকিটটিকে সঠিক বিভাগে রাখে।",
+    "Find a match": "মিল খুঁজুন",
+    "Related case found": "অনুরূপ ঘটনা পাওয়া গেছে",
+    "A previous sign-in case gives the analyst a starting point.":
+      "আগের সাইন-ইন সমস্যার একটি ঘটনা বিশ্লেষককে কাজ শুরু করার সূত্র দেয়।",
+    "Review reply": "উত্তর পর্যালোচনা",
+    "Draft ready for review": "খসড়া পর্যালোচনার জন্য প্রস্তুত",
+    "The analyst checks and edits the suggested reply before sending it.":
+      "উত্তর পাঠানোর আগে বিশ্লেষক প্রস্তাবটি যাচাই ও সম্পাদনা করেন।",
+    "Offline maths exercise": "অফলাইন গণিতের অনুশীলন",
+    "What is x if 2x + 3 = 11?": "2x + 3 = 11 হলে x-এর মান কত?",
+    Start: "শুরু",
+    "The tutor breaks the problem down one step at a time.":
+      "শিক্ষকটি সমস্যাটি একবারে একটি ধাপে সমাধান করতে সাহায্য করে।",
+    "Hint 1": "ইঙ্গিত ১",
+    "Subtract 3 from both sides.": "সমীকরণের দুই পাশ থেকে ৩ বিয়োগ করুন।",
+    "Hint 2": "ইঙ্গিত ২",
+    "Divide both sides by 2. The tutor can guide this offline.":
+      "দুই পাশকে ২ দিয়ে ভাগ করুন। অফলাইনেও শিক্ষকটি ধাপে ধাপে সাহায্য করতে পারে।",
+    "Illustrative confidence scores": "আত্মবিশ্বাসের মাত্রার উদাহরণ",
+    "How confident is the prediction?": "পূর্বাভাসটি সম্পর্কে মডেল কতটা নিশ্চিত?",
+    "Clear photo": "পরিষ্কার ছবি",
+    Cat: "বিড়াল",
+    Dog: "কুকুর",
+    "The model assigns a high score to one label.":
+      "মডেল একটি শ্রেণিকে উচ্চ আত্মবিশ্বাসের মাত্রা দেয়।",
+    "Blurry photo": "ঝাপসা ছবি",
+    "Cat (uncertain)": "বিড়াল (অনিশ্চিত)",
+    "Similar scores show why the top prediction needs checking.":
+      "দুটি কাছাকাছি মান দেখায় কেন সবচেয়ে সম্ভাব্য পূর্বাভাসটিও যাচাই করা দরকার।",
+    "Theme preview": "থিমের নমুনা",
+    "One interface, two colour themes.": "একটি ইন্টারফেস, দুটি রঙের থিম।",
+    Light: "লাইট",
+    Dark: "ডার্ক",
+    "Light theme": "লাইট থিম",
+    "Dark theme": "ডার্ক থিম",
+    "Dark green text on an ivory surface.":
+      "হাতির দাঁতের রঙের পটভূমিতে গাঢ় সবুজ লেখা।",
+    "Ivory text on a deep green surface.":
+      "গাঢ় সবুজ পটভূমিতে হাতির দাঁতের রঙের লেখা।",
+    "Transport security comparison": "ডেটা আদান-প্রদানের নিরাপত্তার তুলনা",
+    "What does a file transfer expose?":
+      "ফাইল পাঠানোর সময় কী তথ্য দেখা যেতে পারে?",
+    "Plain FTP": "সাধারণ FTP",
+    Unencrypted: "এনক্রিপশনবিহীন",
+    "Readable credentials": "পড়া যায় এমন লগইন তথ্য",
+    "Readable file": "পড়া যায় এমন ফাইল",
+    "Someone who can observe the connection could read credentials and files.":
+      "সংযোগ পর্যবেক্ষণ করতে পারলে কেউ লগইন তথ্য ও ফাইল পড়ে ফেলতে পারে।",
+    "Encrypted in transit": "পাঠানোর সময় এনক্রিপ্ট করা",
+    "Encrypted network traffic": "এনক্রিপ্ট করা নেটওয়ার্ক ট্রাফিক",
+    "SFTP uses SSH to protect credentials and file contents in transit.":
+      "পাঠানোর সময় লগইন তথ্য ও ফাইলের বিষয়বস্তু সুরক্ষিত রাখতে SFTP, SSH ব্যবহার করে।",
+    "Defensive comparison": "নিরাপদ পদ্ধতির তুলনা",
+    "A search box sends a value to the database.":
+      "একটি সার্চ বক্স থেকে ডেটাবেসে মান পাঠানো হয়।",
+    "Concatenated query": "ইনপুট জুড়ে তৈরি কোয়েরি",
+    "Query and input mixed": "কোয়েরি ও ইনপুট একসঙ্গে মেশানো",
+    "Query instructions + search value": "কোয়েরির নির্দেশনা + সার্চের মান",
+    "Building query text from user input can change how the database interprets it.":
+      "ব্যবহারকারীর ইনপুট জুড়ে কোয়েরি বানালে ডেটাবেস সেটিকে কীভাবে বুঝবে তা বদলে যেতে পারে।",
+    "Parameterised query": "প্যারামিটারযুক্ত কোয়েরি",
+    "Query and data separated": "কোয়েরি ও ডেটা আলাদা",
+    "Query instructions": "কোয়েরির নির্দেশনা",
+    "Search value": "সার্চের মান",
+    "Bound parameters keep the search value separate from the query instructions.":
+      "বাঁধা প্যারামিটার সার্চের মানকে কোয়েরির নির্দেশনা থেকে আলাদা রাখে।",
+    "Frontend development": "ফ্রন্টএন্ড ডেভেলপমেন্ট",
+    "Data and tools": "ডেটা ও টুল",
+    Teamwork: "দলগত কাজ",
+    "Local AI": "স্থানীয় এআই",
+    Prototyping: "প্রোটোটাইপ তৈরি",
+    "Responsive CSS": "সব পর্দায় মানানসই CSS",
+    Accessibility: "সহজগম্যতা",
+    "FTP service security with Metasploit Framework":
+      "Metasploit Framework দিয়ে FTP পরিষেবার নিরাপত্তা",
+    "SQL injection vulnerability analysis": "SQL injection দুর্বলতা বিশ্লেষণ",
+    "Code and documentation": "কোড ও নথিপত্র",
+    "View presentation (PDF)": "উপস্থাপনা দেখুন (PDF)",
+    "Areas of work": "কাজের ক্ষেত্র",
+    "Use the left and right arrow keys to browse projects.":
+      "প্রজেক্ট দেখতে বাম ও ডান তীরচিহ্ন ব্যবহার করুন।",
+    " Press Space to turn off automatic scrolling.":
+      " স্বয়ংক্রিয় স্ক্রল বন্ধ করতে Space চাপুন।",
+    " Press Space to turn on automatic scrolling.":
+      " স্বয়ংক্রিয় স্ক্রল চালু করতে Space চাপুন।",
+    "I am a web development student. The experience shown in my portfolio comes from academic projects and team prototypes. I do not claim a specific number of years of professional experience.":
+      "আমি ওয়েব ডেভেলপমেন্টের শিক্ষার্থী। পোর্টফোলিওতে দেখানো অভিজ্ঞতা শিক্ষামূলক প্রজেক্ট ও দলগত প্রোটোটাইপ থেকে এসেছে। পেশাগত অভিজ্ঞতার নির্দিষ্ট বছর দাবি করি না।",
+    "Those professional details are not currently published in my portfolio. You can contact me to ask about my availability, CV or internship project.":
+      "আমার পেশাগত এই তথ্যগুলো এখনো পোর্টফোলিওতে প্রকাশ করিনি। আমার কাজের সুযোগ, সিভি বা ইন্টার্নশিপের প্রজেক্ট সম্পর্কে জানতে যোগাযোগ করতে পারেন।",
+    "I studied FTP service security using msfconsole, the Metasploit Framework console. I analysed potential vulnerabilities in a lab environment and documented recommendations for securing the service.":
+      "Metasploit Framework-এর কনসোল msfconsole ব্যবহার করে FTP পরিষেবার নিরাপত্তা নিয়ে কাজ করেছি। ল্যাব পরিবেশে সম্ভাব্য দুর্বলতা বিশ্লেষণ করে পরিষেবাটি সুরক্ষিত করার সুপারিশ নথিবদ্ধ করেছি।",
+    "I analysed SQL injection vulnerabilities in a training application and their potential impact on database access. I documented the findings and studied input validation as a protective measure.":
+      "প্রশিক্ষণ অ্যাপ্লিকেশনে SQL injection-এর দুর্বলতা ও ডেটাবেসে প্রবেশের ওপর এর সম্ভাব্য প্রভাব বিশ্লেষণ করেছি। পর্যবেক্ষণগুলো নথিবদ্ধ করেছি এবং সুরক্ষার উপায় হিসেবে ইনপুট যাচাই নিয়ে কাজ করেছি।",
+    "I collaborated with Team Resolva on Cangur, a locally powered AI maths tutor prototype built on Arduino UNO Q, and helped prepare the jury presentation. The team presentation is available, but there is no web demo.":
+      "Arduino UNO Q-তে তৈরি স্থানীয় এআই গণিত-শিক্ষক প্রোটোটাইপ Cangur-এ Team Resolva-র সঙ্গে কাজ করেছি এবং বিচারকমণ্ডলীর উপস্থাপনা তৈরিতে সাহায্য করেছি। দলের উপস্থাপনাটি আছে, তবে ওয়েব ডেমো নেই।",
+    "I took part in a three-person team that built AI Support Agent. The prototype helps classify support requests and review answers using documentation. The team repository describes a React and TypeScript frontend with a FastAPI backend. My detailed technical contribution is not yet published.":
+      "AI Support Agent তৈরি করা তিনজনের দলের একজন ছিলাম। প্রোটোটাইপটি সাপোর্ট অনুরোধ শ্রেণিবদ্ধ করে এবং নথির সাহায্যে উত্তর পর্যালোচনা করতে সাহায্য করে। দলের রিপোজিটরিতে React ও TypeScript ফ্রন্টএন্ড এবং FastAPI ব্যাকএন্ডের কথা আছে। আমার বিস্তারিত প্রযুক্তিগত অবদান এখনো প্রকাশ করা হয়নি।",
+    "I built an in-browser image classifier with JavaScript, TensorFlow.js and MobileNet. I tested different images and added prediction confidence to make the results easier to interpret. Its demo and source code are not yet linked here.":
+      "JavaScript, TensorFlow.js ও MobileNet দিয়ে ব্রাউজারভিত্তিক ছবি শনাক্তকরণ অ্যাপ তৈরি করেছি। বিভিন্ন ছবি দিয়ে পরীক্ষা করে ফল বোঝা সহজ করতে পূর্বাভাসের আত্মবিশ্বাসের মাত্রা যোগ করেছি। এর ডেমো ও সোর্স কোডের লিংক এখানে এখনো নেই।",
+    "My cybersecurity labs include SQL injection vulnerability analysis and FTP service security using Metasploit Framework and msfconsole.":
+      "আমার সাইবার নিরাপত্তার ল্যাবে SQL injection দুর্বলতা বিশ্লেষণ এবং Metasploit Framework ও msfconsole দিয়ে FTP পরিষেবার নিরাপত্তা পরীক্ষা রয়েছে।",
+    "I am 19 years old and was born in 2007.":
+      "আমার বয়স ১৯ বছর; আমার জন্ম ২০০৭ সালে।",
+    "My favourite colour is green, which is why it plays such a prominent role in my portfolio.":
+      "সবুজ আমার প্রিয় রং—তাই পোর্টফোলিওতেও এই রংটি বেশি ব্যবহার করেছি।",
+    "I enjoy going to the gym. I also love programming and exploring computer science—it is my passion.":
+      "আমি জিমে যেতে পছন্দ করি। প্রোগ্রামিং ও কম্পিউটার বিজ্ঞান নিয়েও জানতে ভালোবাসি—এটাই আমার passion।",
+    "Programming and computer science are my passion. I enjoy experimenting and finding out how my projects behave through real examples.":
+      "প্রোগ্রামিং ও কম্পিউটার বিজ্ঞানই আমার passion। পরীক্ষা-নিরীক্ষা করে বাস্তব উদাহরণে আমার প্রজেক্টগুলো কীভাবে কাজ করে তা দেখতে ভালো লাগে।",
+    [`You can email me at ${profile.email}, connect with me on LinkedIn or explore my work on GitHub.`]: `আমাকে ${profile.email} ঠিকানায় ইমেইল করতে পারেন, LinkedIn-এ যোগাযোগ করতে পারেন, অথবা GitHub-এ আমার কাজ দেখতে পারেন।`,
+    "My projects include AI Support Agent, Cangur, Image Classifier and this React portfolio. I also have academic cybersecurity labs. Each case clearly states the available evidence and its limitations.":
+      "আমার প্রজেক্টের মধ্যে আছে AI Support Agent, Cangur, Image Classifier এবং এই React পোর্টফোলিও। শিক্ষামূলক সাইবার নিরাপত্তার ল্যাবও করেছি। প্রতিটি কেসে কী প্রমাণ আছে এবং তার সীমাবদ্ধতা স্পষ্ট করে বলা হয়েছে।",
+    "I use HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL and AI tools. The portfolio shows which technologies belong to each project; not all of them represent professional experience.":
+      "আমি HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL ও এআই টুল ব্যবহার করি। কোন প্রজেক্টে কোন প্রযুক্তি ব্যবহার হয়েছে তা পোর্টফোলিওতে দেখানো আছে; এগুলো সব পেশাগত অভিজ্ঞতার অংশ নয়।",
+    "I am Jalal Hazi Miah, a web development student based in Barcelona. I am interested in frontend development and AI prototypes. Through my projects, I test ideas, observe their limitations and find clearer ways to explain them in the interface.":
+      "আমি জালাল হাজি মিয়া, বার্সেলোনায় বসবাসরত ওয়েব ডেভেলপমেন্টের শিক্ষার্থী। ফ্রন্টএন্ড ডেভেলপমেন্ট ও এআই প্রোটোটাইপে আমার আগ্রহ। প্রজেক্টে ধারণা পরীক্ষা করি, সীমাবদ্ধতা দেখি এবং ইন্টারফেসে সেগুলো আরও পরিষ্কারভাবে বোঝানোর উপায় খুঁজি।",
+    "Hello! Ask me about my projects, skills, education or contact details. This chatbot uses prepared answers rather than generative AI.":
+      "হ্যালো! আমার প্রজেক্ট, দক্ষতা, পড়াশোনা বা যোগাযোগের তথ্য সম্পর্কে জিজ্ঞাসা করুন। এই চ্যাটবট জেনারেটিভ এআই নয়, আগে থেকে তৈরি উত্তর ব্যবহার করে।",
+    "Thanks for visiting my portfolio! Feel free to contact me if you would like to learn more about my work.":
+      "আমার পোর্টফোলিও দেখার জন্য ধন্যবাদ! আমার কাজ সম্পর্কে আরও জানতে চাইলে নির্দ্বিধায় যোগাযোগ করুন।",
+    "Type a question or choose one of the suggestions.":
+      "একটি প্রশ্ন লিখুন অথবা প্রস্তাবিত প্রশ্ন থেকে বেছে নিন।",
+    "I do not have a prepared answer for that question. I can talk about my projects, skills and education. For anything else, you can contact me directly.":
+      "এই প্রশ্নের জন্য আমার তৈরি করা উত্তর নেই। আমার প্রজেক্ট, দক্ষতা ও পড়াশোনা সম্পর্কে বলতে পারি। অন্য কোনো বিষয়ে জানতে সরাসরি যোগাযোগ করুন।",
+    "2x + 3 = 11": "2x + 3 = 11",
+    "2x = 8": "2x = 8",
+    "x = 4": "x = 4",
+    SFTP: "SFTP",
+    Skills: "দক্ষতা",
+    "Professional contact": "পেশাগত যোগাযোগ",
+    "Academic labs completed in training environments as a complement to my web development studies.":
+      "ওয়েব ডেভেলপমেন্ট পড়াশোনার পাশাপাশি প্রশিক্ষণ পরিবেশে করা শিক্ষামূলক ল্যাব।",
+    "Press Space": "Space চাপুন",
     "View my GitHub profile": "আমার GitHub প্রোফাইল দেখুন",
     SKILLS: "দক্ষতা",
     "Tools with": "প্রেক্ষাপটসহ",
@@ -830,50 +1054,16 @@ export const translations = {
       "উদাহরণ · মূল সোর্স কোডের লিংক নেই",
     Technologies: "প্রযুক্তি",
     "My contribution": "আমার অবদান",
-    "What you can test": "যা পরীক্ষা করে দেখতে পারেন",
-    "You are viewing the demo": "আপনি ডেমোটি দেখছেন",
     "View the technical case": "প্রযুক্তিগত বিবরণ দেখুন",
     Problem: "সমস্যা",
     Solution: "সমাধান",
-    "Implementation and decisions": "বাস্তবায়ন ও সিদ্ধান্ত",
-    "Verifiable result": "যাচাইযোগ্য ফলাফল",
-    "Scope and limitations": "পরিধি ও সীমাবদ্ধতা",
     Objective: "লক্ষ্য",
     "My work": "আমার কাজ",
     "Result and scope": "ফলাফল ও পরিধি",
-    "Academic lab": "শিক্ষামূলক অনুশীলন",
     views: "দেখার ধরন",
     Overview: "সারসংক্ষেপ",
     Concept: "ধারণা",
     "Project cards": "প্রজেক্ট কার্ড",
-    "Use the left and right arrow keys to browse projects.":
-      "প্রজেক্ট দেখতে বাম ও ডান তীরচিহ্ন ব্যবহার করুন।",
-    " Press Space to turn off automatic scrolling.":
-      " স্বয়ংক্রিয় স্ক্রল বন্ধ করতে Space চাপুন।",
-    " Press Space to turn on automatic scrolling.":
-      " স্বয়ংক্রিয় স্ক্রল চালু করতে Space চাপুন।",
-    "Local portfolio chatbot": "পোর্টফোলিওর স্থানীয় চ্যাটবট",
     "Get to know me.": "আমার সম্পর্কে জানুন।",
-    "Jalal · local answers": "জালাল · স্থানীয় উত্তর",
-    "Close chatbot": "চ্যাটবট বন্ধ করুন",
-    Conversation: "কথোপকথন",
-    You: "আপনি",
-    "Jalal · local chat": "জালাল · স্থানীয় চ্যাট",
-    "Your question": "আপনার প্রশ্ন",
-    "What would you like to know?": "আপনি কী জানতে চান?",
-    "Send question": "প্রশ্ন পাঠান",
-    "Ask me about myself": "আমার সম্পর্কে জিজ্ঞাসা করুন",
-    "Hello! I am Jalal. Ask me about my projects, skills or what drives me. This chatbot uses prepared answers and never sends your questions to a server.":
-      "হ্যালো! আমি জালাল। আমার প্রজেক্ট, দক্ষতা বা অনুপ্রেরণা নিয়ে জিজ্ঞাসা করুন। এই চ্যাটবট আগে থেকে তৈরি উত্তর দেয়; আপনার প্রশ্ন কোনো সার্ভারে পাঠায় না।",
-    "Contact me": "যোগাযোগ করুন",
-    "View my projects": "আমার প্রজেক্ট দেখুন",
-    "View the FTP lab": "FTP অনুশীলন দেখুন",
-    "View the web security lab": "ওয়েব নিরাপত্তার অনুশীলন দেখুন",
-    "View Cangur": "Cangur দেখুন",
-    "View Image Classifier": "Image Classifier দেখুন",
-    "View my security labs": "নিরাপত্তার অনুশীলনগুলো দেখুন",
-    "Explore projects and evidence": "প্রজেক্ট ও কাজের প্রমাণ দেখুন",
-    "View skills in context": "প্রেক্ষাপটসহ দক্ষতাগুলো দেখুন",
-    "Read about me": "আমার সম্পর্কে পড়ুন",
   },
 };

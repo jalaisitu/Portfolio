@@ -40,7 +40,7 @@ export default function Header({ theme, toggleTheme }) {
                   changeWithTransition(event, () => changeLanguage(code));
               }}
             >
-              {code.toUpperCase()}
+              {{ en: "EN", ca: "CA", es: "ES", bn: "বাংলা" }[code]}
             </button>
           ))}
         </div>

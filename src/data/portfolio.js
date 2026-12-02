@@ -77,19 +77,18 @@ export const projects = [
     name: "This portfolio",
     kind: "Frontend · React",
     description:
-      "The site you are exploring: reusable components, persistent themes, accessible navigation and a local chatbot with no external API.",
-    tags: ["React", "Responsive CSS", "Accessibility", "Node test"],
+      "The site you are exploring: reusable components, persistent light and dark themes, four languages and accessible navigation.",
+    tags: ["React", "Responsive CSS", "Accessibility"],
     problem:
       "Present projects and evidence clearly, quickly and accessibly across mobile and desktop devices.",
     solution:
-      "A React application with expandable technical case studies, direct contact links, light and dark themes, and local answers about my profile.",
+      "A React application with expandable technical case studies, direct contact links, light and dark themes and four languages.",
     role: "This portfolio brings together my work and projects. The current interface is an interactive example of the behaviours described here.",
     decisions:
-      "Content is separated from components. Animations respect reduced-motion preferences, while the chatbot works without external requests and includes tests for its rules.",
+      "Content is separated from components, and animations respect reduced-motion preferences.",
     result:
-      "You can test the theme, suggested questions, Escape-key behaviour and keyboard navigation directly on this page.",
-    limitation:
-      "The chatbot uses prepared answers rather than generative AI. I do not claim performance metrics without measuring them.",
+      "You can test the theme, the language switcher and keyboard navigation directly on this page.",
+    limitation: "I do not claim performance metrics without measuring them.",
     live: true,
   },
 ];

@@ -1,12 +1,12 @@
 import React from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Interests from "./components/Interests";
 import Projects from "./components/Projects";
 import Cybersecurity from "./components/Cybersecurity";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact";
-import Chatbot from "./components/Chatbot";
 import ScrollEffects from "./components/ScrollEffects";
 import SmoothScroll from "./components/SmoothScroll";
 import useTheme from "./hooks/useTheme";
@@ -29,6 +29,7 @@ function Portfolio() {
       <Header theme={theme} toggleTheme={toggleTheme} />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Interests />
         <About />
         <Projects />
         <Cybersecurity />
@@ -43,7 +44,6 @@ function Portfolio() {
         </p>
         <a href="#main">{t("Back to top")} ↑</a>
       </footer>
-      <Chatbot />
     </>
   );
 }

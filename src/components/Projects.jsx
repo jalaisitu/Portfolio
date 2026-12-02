@@ -25,7 +25,7 @@ export default function Projects() {
           </>
         }
         aside={t(
-          "Context, contribution and technical decisions. Each case clearly separates individual work from team work.",
+          "What got built, what I did and what the team did. Each case keeps them apart.",
         )}
       />
       <ProjectCarousel>

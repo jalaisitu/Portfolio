@@ -25,7 +25,7 @@ export default function Cybersecurity() {
           </>
         }
         aside={t(
-          "Academic labs completed in training environments as a complement to my web development studies.",
+          "Labs from my studies, done in safe training setups alongside my web development.",
         )}
       />
       <div className="cyber-grid">

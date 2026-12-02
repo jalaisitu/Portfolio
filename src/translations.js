@@ -20,16 +20,12 @@ const entries = [
   ],
   ["Ideas that work.", "Idees que funcionen.", "Ideas que funcionan."],
   [
-    "I am a web development student based in Barcelona. I build interfaces with JavaScript and React and explore AI through prototypes.",
-    "Estudio desenvolupament web a Barcelona. Creo interfícies amb JavaScript i React i exploro la IA a través de prototips.",
-    "Estudio desarrollo web en Barcelona. Creo interfaces con JavaScript y React y exploro la IA mediante prototipos.",
+    "I'm a web development student in Barcelona. I like building interfaces with JavaScript and React, and poking around AI with small prototypes.",
+    "Estudio desenvolupament web a Barcelona. M'agrada crear interfícies amb JavaScript i React i trastejar amb la IA fent petits prototips.",
+    "Estudio desarrollo web en Barcelona. Me gusta crear interfaces con JavaScript y React y trastear con la IA haciendo pequeños prototipos.",
   ],
-  [
-    "View projects and code",
-    "Veure projectes i codi",
-    "Ver proyectos y código",
-  ],
-  ["Contact me by email", "Escriu-me un correu", "Escríbeme por email"],
+  ["See what I've built", "Mira què he creat", "Mira lo que he creado"],
+  ["Say hi by email", "Digues hola per correu", "Dime hola por email"],
   [
     "Project experience",
     "Experiència en projectes",
@@ -37,24 +33,24 @@ const entries = [
   ],
   ["Team prototypes", "Prototips en equip", "Prototipos en equipo"],
   ["Security labs", "Pràctiques de seguretat", "Prácticas de seguridad"],
-  ["Scroll to explore", "Desplaça't per explorar", "Desliza para explorar"],
+  ["Keep scrolling", "Continua baixant", "Sigue bajando"],
   ["PROJECTS AND EVIDENCE", "PROJECTES I EVIDÈNCIES", "PROYECTOS Y EVIDENCIAS"],
   ["Image Classifier", "Classificador d'imatges", "Clasificador de imágenes"],
   ["This portfolio", "Aquest portafolis", "Este portfolio"],
   ["What I have built.", "El que he creat.", "Lo que he creado."],
   ["How it works.", "Com funciona.", "Cómo funciona."],
   [
-    "Context, contribution and technical decisions. Each case clearly separates individual work from team work.",
-    "Context, contribució i decisions tècniques. Cada cas distingeix la feina individual de la feina en equip.",
-    "Contexto, contribución y decisiones técnicas. Cada caso distingue el trabajo individual del trabajo en equipo.",
+    "What got built, what I did and what the team did. Each case keeps them apart.",
+    "Què s'ha construït, què vaig fer jo i què va fer l'equip. Cada cas ho manté separat.",
+    "Qué se construyó, qué hice yo y qué hizo el equipo. Cada caso lo mantiene separado.",
   ],
   ["CYBERSECURITY", "CIBERSEGURETAT", "CIBERSEGURIDAD"],
   ["Understand the risks.", "Entendre els riscos.", "Entender los riesgos."],
   ["Build with awareness.", "Crear amb criteri.", "Crear con criterio."],
   [
-    "Academic labs completed in training environments as a complement to my web development studies.",
-    "Pràctiques acadèmiques en entorns de formació que complementen els meus estudis de desenvolupament web.",
-    "Prácticas académicas en entornos de formación que complementan mis estudios de desarrollo web.",
+    "Labs from my studies, done in safe training setups alongside my web development.",
+    "Pràctiques dels meus estudis, fetes en entorns de formació segurs, al costat del desenvolupament web.",
+    "Prácticas de mis estudios, hechas en entornos de formación seguros, junto al desarrollo web.",
   ],
   ["Academic lab", "Pràctica acadèmica", "Práctica académica"],
   ["ABOUT ME", "SOBRE MI", "SOBRE MÍ"],
@@ -123,14 +119,14 @@ const entries = [
   ["Professional contact", "Contacte professional", "Contacto profesional"],
   ["PROFESSIONAL CONTACT", "CONTACTE PROFESSIONAL", "CONTACTO PROFESIONAL"],
   [
-    "Get in touch to discuss my projects,",
-    "Escriu-me per parlar dels meus projectes,",
-    "Escríbeme para hablar de mis proyectos,",
+    "Want to talk about my projects,",
+    "Vols parlar dels meus projectes,",
+    "¿Quieres hablar de mis proyectos,",
   ],
   [
-    "my studies or a professional opportunity.",
-    "els meus estudis o una oportunitat professional.",
-    "mis estudios o una oportunidad profesional.",
+    "my studies or something you're building? Write me.",
+    "dels meus estudis o d'alguna cosa que estàs muntant? Escriu-me.",
+    "de mis estudios o de algo que estés montando? Escríbeme.",
   ],
   [
     "Team project · Swiss AI Weeks 2026",
@@ -244,61 +240,6 @@ const entries = [
   ["Presentations", "Presentacions", "Presentaciones"],
   ["Input validation", "Validació d'entrades", "Validación de entradas"],
   ["Data security", "Seguretat de dades", "Seguridad de datos"],
-  [
-    "Local portfolio chatbot",
-    "Xatbot local del portafolis",
-    "Chatbot local del portfolio",
-  ],
-  ["Get to know me.", "Coneix-me.", "Conóceme."],
-  [
-    "Jalal · local answers",
-    "Jalal · respostes locals",
-    "Jalal · respuestas locales",
-  ],
-  ["Close chatbot", "Tanca el xatbot", "Cerrar chatbot"],
-  ["Conversation", "Conversa", "Conversación"],
-  ["You", "Tu", "Tú"],
-  ["Jalal · local chat", "Jalal · xat local", "Jalal · chat local"],
-  ["Skills", "Habilitats", "Habilidades"],
-  ["Your question", "La teva pregunta", "Tu pregunta"],
-  [
-    "What would you like to know?",
-    "Què vols saber?",
-    "¿Qué te gustaría saber?",
-  ],
-  ["Send question", "Envia la pregunta", "Enviar pregunta"],
-  ["Ask me about myself", "Pregunta'm sobre mi", "Pregúntame sobre mí"],
-  [
-    "Hello! I am Jalal. Ask me about my projects, skills or what drives me. This chatbot uses prepared answers and never sends your questions to a server.",
-    "Hola! Soc en Jalal. Pregunta'm pels meus projectes, habilitats o motivacions. Aquest xatbot fa servir respostes preparades i no envia les teves preguntes a cap servidor.",
-    "¡Hola! Soy Jalal. Pregúntame por mis proyectos, habilidades o motivaciones. Este chatbot usa respuestas preparadas y no envía tus preguntas a ningún servidor.",
-  ],
-  ["Contact me", "Contacta amb mi", "Contacta conmigo"],
-  ["View my projects", "Veure els meus projectes", "Ver mis proyectos"],
-  ["View the FTP lab", "Veure la pràctica d'FTP", "Ver la práctica de FTP"],
-  [
-    "View the web security lab",
-    "Veure la pràctica de seguretat web",
-    "Ver la práctica de seguridad web",
-  ],
-  ["View Cangur", "Veure Cangur", "Ver Cangur"],
-  ["View Image Classifier", "Veure Image Classifier", "Ver Image Classifier"],
-  [
-    "View my security labs",
-    "Veure les pràctiques de seguretat",
-    "Ver las prácticas de seguridad",
-  ],
-  [
-    "Explore projects and evidence",
-    "Explorar projectes i evidències",
-    "Explorar proyectos y evidencias",
-  ],
-  [
-    "View skills in context",
-    "Veure les habilitats en context",
-    "Ver las habilidades en contexto",
-  ],
-  ["Read about me", "Llegir sobre mi", "Leer sobre mí"],
   // Project cases and academic labs.
   [
     "A copilot that classifies support tickets and helps teams review suggested answers using reference documentation.",
@@ -406,9 +347,9 @@ const entries = [
     "No publico cifras de precisión sin una evaluación reproducible. El código y la demo todavía no están enlazados en este portfolio.",
   ],
   [
-    "The site you are exploring: reusable components, persistent themes, accessible navigation and a local chatbot with no external API.",
-    "El lloc que estàs explorant: components reutilitzables, temes persistents, navegació accessible i un xatbot local sense API externa.",
-    "La web que estás explorando: componentes reutilizables, temas persistentes, navegación accesible y un chatbot local sin API externa.",
+    "The site you are exploring: reusable components, persistent light and dark themes, four languages and accessible navigation.",
+    "El lloc que estàs explorant: components reutilitzables, temes clar i fosc persistents, quatre idiomes i navegació accessible.",
+    "El sitio que estás explorando: componentes reutilizables, temas claro y oscuro persistentes, cuatro idiomas y navegación accesible.",
   ],
   [
     "Present projects and evidence clearly, quickly and accessibly across mobile and desktop devices.",
@@ -416,9 +357,9 @@ const entries = [
     "Presentar proyectos y evidencias de forma clara, rápida y accesible en móviles y ordenadores.",
   ],
   [
-    "A React application with expandable technical case studies, direct contact links, light and dark themes, and local answers about my profile.",
-    "Una aplicació React amb casos tècnics desplegables, enllaços de contacte directes, temes clar i fosc i respostes locals sobre el meu perfil.",
-    "Una aplicación React con casos técnicos desplegables, enlaces de contacto directos, temas claro y oscuro y respuestas locales sobre mi perfil.",
+    "A React application with expandable technical case studies, direct contact links, light and dark themes and four languages.",
+    "Una aplicació React amb casos tècnics desplegables, enllaços directes de contacte, temes clar i fosc i quatre idiomes.",
+    "Una aplicación React con casos técnicos desplegables, enlaces directos de contacto, temas claro y oscuro y cuatro idiomas.",
   ],
   [
     "This portfolio brings together my work and projects. The current interface is an interactive example of the behaviours described here.",
@@ -426,19 +367,19 @@ const entries = [
     "Este portfolio reúne mi trabajo y mis proyectos. La interfaz actual es un ejemplo interactivo de los comportamientos descritos aquí.",
   ],
   [
-    "Content is separated from components. Animations respect reduced-motion preferences, while the chatbot works without external requests and includes tests for its rules.",
-    "El contingut està separat dels components. Les animacions respecten la preferència de moviment reduït i el xatbot funciona sense peticions externes, amb proves per a les seves regles.",
-    "El contenido está separado de los componentes. Las animaciones respetan la preferencia de movimiento reducido y el chatbot funciona sin peticiones externas, con pruebas para sus reglas.",
+    "Content is separated from components, and animations respect reduced-motion preferences.",
+    "El contingut està separat dels components i les animacions respecten la preferència de moviment reduït.",
+    "El contenido está separado de los componentes y las animaciones respetan la preferencia de movimiento reducido.",
   ],
   [
-    "You can test the theme, suggested questions, Escape-key behaviour and keyboard navigation directly on this page.",
-    "Pots provar el tema, les preguntes suggerides, la tecla Escape i la navegació amb teclat directament en aquesta pàgina.",
-    "Puedes probar el tema, las preguntas sugeridas, la tecla Escape y la navegación con teclado directamente en esta página.",
+    "You can test the theme, the language switcher and keyboard navigation directly on this page.",
+    "Pots provar el tema, el selector d'idioma i la navegació amb teclat directament en aquesta pàgina.",
+    "Puedes probar el tema, el selector de idioma y la navegación con teclado directamente en esta página.",
   ],
   [
-    "The chatbot uses prepared answers rather than generative AI. I do not claim performance metrics without measuring them.",
-    "El xatbot fa servir respostes preparades en lloc d'IA generativa. No afirmo mètriques de rendiment sense mesurar-les.",
-    "El chatbot usa respuestas preparadas en lugar de IA generativa. No afirmo métricas de rendimiento sin medirlas.",
+    "I do not claim performance metrics without measuring them.",
+    "No afirmo mètriques de rendiment sense mesurar-les.",
+    "No afirmo métricas de rendimiento sin medirlas.",
   ],
   [
     "Assess the security of FTP services in a lab environment.",
@@ -663,107 +604,20 @@ const entries = [
     "Els paràmetres vinculats mantenen el valor de cerca separat de les instruccions de la consulta.",
     "Los parámetros vinculados mantienen el valor de búsqueda separado de las instrucciones de la consulta.",
   ],
-  // Chat answers. The rules stay local; only presentation changes with language.
-  [
-    "I am a web development student. The experience shown in my portfolio comes from academic projects and team prototypes. I do not claim a specific number of years of professional experience.",
-    "Estudio desenvolupament web. L'experiència que mostro prové de projectes acadèmics i prototips en equip. No afirmo tenir un nombre concret d'anys d'experiència professional.",
-    "Estudio desarrollo web. La experiencia que muestro proviene de proyectos académicos y prototipos en equipo. No afirmo tener un número concreto de años de experiencia profesional.",
-  ],
-  [
-    "Those professional details are not currently published in my portfolio. You can contact me to ask about my availability, CV or internship project.",
-    "Aquests detalls professionals encara no estan publicats al portafolis. Pots escriure'm per preguntar per la meva disponibilitat, el CV o el projecte de pràctiques.",
-    "Esos detalles profesionales aún no están publicados en el portfolio. Puedes escribirme para preguntar por mi disponibilidad, el CV o el proyecto de prácticas.",
-  ],
-  [
-    "I studied FTP service security using msfconsole, the Metasploit Framework console. I analysed potential vulnerabilities in a lab environment and documented recommendations for securing the service.",
-    "Vaig estudiar la seguretat de serveis FTP amb msfconsole, la consola de Metasploit Framework. Vaig analitzar possibles vulnerabilitats en un entorn de pràctiques i documentar recomanacions per protegir el servei.",
-    "Estudié la seguridad de servicios FTP con msfconsole, la consola de Metasploit Framework. Analicé posibles vulnerabilidades en un entorno de prácticas y documenté recomendaciones para proteger el servicio.",
-  ],
-  [
-    "I analysed SQL injection vulnerabilities in a training application and their potential impact on database access. I documented the findings and studied input validation as a protective measure.",
-    "Vaig analitzar vulnerabilitats d'injecció SQL en una aplicació de pràctiques i el seu possible impacte en l'accés a la base de dades. Vaig documentar els resultats i estudiar la validació d'entrades com a protecció.",
-    "Analicé vulnerabilidades de inyección SQL en una aplicación de prácticas y su posible impacto en el acceso a la base de datos. Documenté los resultados y estudié la validación de entradas como protección.",
-  ],
-  [
-    "I collaborated with Team Resolva on Cangur, a locally powered AI maths tutor prototype built on Arduino UNO Q, and helped prepare the jury presentation. The team presentation is available, but there is no web demo.",
-    "Vaig col·laborar amb l'equip Resolva a Cangur, un prototip de tutor de matemàtiques amb IA local creat amb Arduino UNO Q, i vaig ajudar a preparar la presentació per al jurat. Hi ha una presentació, però no una demo web.",
-    "Colaboré con el equipo Resolva en Cangur, un prototipo de tutor de matemáticas con IA local creado con Arduino UNO Q, y ayudé a preparar la presentación para el jurado. Hay una presentación, pero no una demo web.",
-  ],
-  [
-    "I took part in a three-person team that built AI Support Agent. The prototype helps classify support requests and review answers using documentation. The team repository describes a React and TypeScript frontend with a FastAPI backend. My detailed technical contribution is not yet published.",
-    "Vaig formar part de l'equip de tres persones que va crear AI Support Agent. El prototip classifica peticions de suport i ajuda a revisar respostes amb documentació. El repositori descriu un frontend React i TypeScript i un backend FastAPI. La meva contribució tècnica detallada encara no està publicada.",
-    "Formé parte del equipo de tres personas que creó AI Support Agent. El prototipo clasifica solicitudes de soporte y ayuda a revisar respuestas con documentación. El repositorio describe un frontend React y TypeScript y un backend FastAPI. Mi contribución técnica detallada aún no está publicada.",
-  ],
-  [
-    "I built an in-browser image classifier with JavaScript, TensorFlow.js and MobileNet. I tested different images and added prediction confidence to make the results easier to interpret. Its demo and source code are not yet linked here.",
-    "Vaig crear un classificador d'imatges al navegador amb JavaScript, TensorFlow.js i MobileNet. Vaig provar imatges diferents i afegir la confiança de la predicció per facilitar-ne la interpretació. La demo i el codi encara no estan enllaçats aquí.",
-    "Creé un clasificador de imágenes en el navegador con JavaScript, TensorFlow.js y MobileNet. Probé distintas imágenes y añadí la confianza de la predicción para facilitar su interpretación. La demo y el código aún no están enlazados aquí.",
-  ],
-  [
-    "My cybersecurity labs include SQL injection vulnerability analysis and FTP service security using Metasploit Framework and msfconsole.",
-    "Les meves pràctiques de ciberseguretat inclouen l'anàlisi de vulnerabilitats d'injecció SQL i la seguretat de serveis FTP amb Metasploit Framework i msfconsole.",
-    "Mis prácticas de ciberseguridad incluyen el análisis de vulnerabilidades de inyección SQL y la seguridad de servicios FTP con Metasploit Framework y msfconsole.",
-  ],
-  [
-    "I am 19 years old and was born in 2007.",
-    "Tinc 19 anys i vaig néixer el 2007.",
-    "Tengo 19 años y nací en 2007.",
-  ],
-  [
-    "My favourite colour is green, which is why it plays such a prominent role in my portfolio.",
-    "El meu color preferit és el verd; per això té tant protagonisme al portafolis.",
-    "Mi color favorito es el verde; por eso tiene tanto protagonismo en el portfolio.",
-  ],
-  [
-    "I enjoy going to the gym. I also love programming and exploring computer science—it is my passion.",
-    "M'agrada anar al gimnàs. També m'encanta programar i explorar la informàtica: és la meva passió.",
-    "Me gusta ir al gimnasio. También me encanta programar y explorar la informática: es mi pasión.",
-  ],
-  [
-    "Programming and computer science are my passion. I enjoy experimenting and finding out how my projects behave through real examples.",
-    "La programació i la informàtica són la meva passió. M'agrada experimentar i veure com es comporten els meus projectes amb exemples reals.",
-    "La programación y la informática son mi pasión. Me gusta experimentar y ver cómo se comportan mis proyectos con ejemplos reales.",
-  ],
   [
     `You can email me at ${profile.email}, connect with me on LinkedIn or explore my work on GitHub.`,
     `Em pots escriure a ${profile.email}, contactar amb mi a LinkedIn o veure la meva feina a GitHub.`,
     `Puedes escribirme a ${profile.email}, contactar conmigo en LinkedIn o ver mi trabajo en GitHub.`,
   ],
-  [
-    "My projects include AI Support Agent, Cangur, Image Classifier and this React portfolio. I also have academic cybersecurity labs. Each case clearly states the available evidence and its limitations.",
-    "Els meus projectes inclouen AI Support Agent, Cangur, Image Classifier i aquest portafolis React. També tinc pràctiques acadèmiques de ciberseguretat. Cada cas indica les evidències disponibles i les limitacions.",
-    "Mis proyectos incluyen AI Support Agent, Cangur, Image Classifier y este portfolio React. También tengo prácticas académicas de ciberseguridad. Cada caso indica las evidencias disponibles y las limitaciones.",
-  ],
-  [
-    "I use HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL and AI tools. The portfolio shows which technologies belong to each project; not all of them represent professional experience.",
-    "Faig servir HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL i eines d'IA. El portafolis mostra les tecnologies de cada projecte; no totes representen experiència professional.",
-    "Uso HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL y herramientas de IA. El portfolio muestra las tecnologías de cada proyecto; no todas representan experiencia profesional.",
-  ],
-  [
-    "I am Jalal Hazi Miah, a web development student based in Barcelona. I am interested in frontend development and AI prototypes. Through my projects, I test ideas, observe their limitations and find clearer ways to explain them in the interface.",
-    "Soc en Jalal Hazi Miah i estudio desenvolupament web a Barcelona. M'interessen el frontend i els prototips d'IA. En els meus projectes provo idees, n'observo les limitacions i busco maneres més clares d'explicar-les a la interfície.",
-    "Soy Jalal Hazi Miah y estudio desarrollo web en Barcelona. Me interesan el frontend y los prototipos de IA. En mis proyectos pruebo ideas, observo sus limitaciones y busco maneras más claras de explicarlas en la interfaz.",
-  ],
-  [
-    "Hello! Ask me about my projects, skills, education or contact details. This chatbot uses prepared answers rather than generative AI.",
-    "Hola! Pregunta'm pels meus projectes, habilitats, estudis o contacte. Aquest xatbot fa servir respostes preparades.",
-    "¡Hola! Pregúntame por mis proyectos, habilidades, estudios o contacto. Este chatbot usa respuestas preparadas.",
-  ],
-  [
-    "Thanks for visiting my portfolio! Feel free to contact me if you would like to learn more about my work.",
-    "Gràcies per visitar el meu portafolis! Si vols saber més sobre la meva feina, escriu-me.",
-    "¡Gracias por visitar mi portfolio! Si quieres saber más sobre mi trabajo, escríbeme.",
-  ],
-  [
-    "Type a question or choose one of the suggestions.",
-    "Escriu una pregunta o tria un suggeriment.",
-    "Escribe una pregunta o elige una sugerencia.",
-  ],
-  [
-    "I do not have a prepared answer for that question. I can talk about my projects, skills and education. For anything else, you can contact me directly.",
-    "No tinc una resposta preparada per a aquesta pregunta. Puc parlar dels meus projectes, habilitats i estudis. Per a qualsevol altra cosa, contacta amb mi.",
-    "No tengo una respuesta preparada para esa pregunta. Puedo hablar de mis proyectos, habilidades y estudios. Para cualquier otra cosa, contacta conmigo.",
-  ],
+  ["Things I like", "Coses que m'agraden", "Cosas que me gustan"],
+  ["Gym", "Gimnàs", "Gimnasio"],
+  ["Running", "Córrer", "Correr"],
+  ["Hiking", "Senderisme", "Senderismo"],
+  ["Maths", "Matemàtiques", "Matemáticas"],
+  ["Videogames", "Videojocs", "Videojuegos"],
+  ["Building things", "Construir coses", "Construir cosas"],
+  ["Death Note", "Death Note", "Death Note"],
+  ["Green", "El verd", "El verde"],
 ];
 
 export const translations = {
@@ -782,14 +636,14 @@ export const translations = {
     "Switch to dark theme": "ডার্ক থিমে যান",
     "Frontend development.": "ফ্রন্টএন্ড ডেভেলপমেন্ট।",
     "Ideas that work.": "কাজের ধারণা।",
-    "I am a web development student based in Barcelona. I build interfaces with JavaScript and React and explore AI through prototypes.":
-      "আমি বার্সেলোনায় ওয়েব ডেভেলপমেন্টের শিক্ষার্থী। JavaScript ও React দিয়ে ইন্টারফেস তৈরি করি এবং প্রোটোটাইপের মাধ্যমে AI নিয়ে কাজ করি।",
-    "View projects and code": "প্রজেক্ট ও কোড দেখুন",
-    "Contact me by email": "ইমেইলে যোগাযোগ করুন",
+    "I'm a web development student in Barcelona. I like building interfaces with JavaScript and React, and poking around AI with small prototypes.":
+      "আমি বার্সেলোনায় ওয়েব ডেভেলপমেন্ট পড়ছি। JavaScript আর React দিয়ে ইন্টারফেস বানাতে আমার ভালো লাগে, আর ছোট ছোট প্রোটোটাইপ দিয়ে AI নিয়ে নাড়াচাড়া করি।",
+    "See what I've built": "আমি কী বানিয়েছি দেখুন",
+    "Say hi by email": "ইমেইলে হ্যালো বলুন",
     "Project experience": "প্রজেক্টের অভিজ্ঞতা",
     "Team prototypes": "দলের প্রোটোটাইপ",
     "Security labs": "সাইবার নিরাপত্তার অনুশীলন",
-    "Scroll to explore": "আরও দেখতে স্ক্রল করুন",
+    "Keep scrolling": "স্ক্রল করতে থাকুন",
     "PROJECTS AND EVIDENCE": "প্রজেক্ট ও কাজের প্রমাণ",
     "What I have built.": "আমি যা তৈরি করেছি।",
     "How it works.": "যেভাবে কাজ করে।",
@@ -824,8 +678,8 @@ export const translations = {
       "ইন্টারনেট ছাড়া চলা স্থানীয় এআই গণিত-শিক্ষক, যা ধাপে ধাপে অঙ্ক সমাধানে শিক্ষার্থীদের পথ দেখায়।",
     "In-browser image classification with confidence scores that make the model's predictions easier to interpret.":
       "ব্রাউজারেই ছবি শ্রেণিবিন্যাস করে এবং মডেলের পূর্বাভাস বুঝতে সহায়তার জন্য আত্মবিশ্বাসের মাত্রা দেখায়।",
-    "The site you are exploring: reusable components, persistent themes, accessible navigation and a local chatbot with no external API.":
-      "আপনি যে সাইটটি দেখছেন: পুনর্ব্যবহারযোগ্য কম্পোনেন্ট, মনে রাখা থিম, সহজগম্য নেভিগেশন এবং বাইরের API ছাড়া স্থানীয় চ্যাটবট।",
+    "The site you are exploring: reusable components, persistent light and dark themes, four languages and accessible navigation.":
+      "আপনি যে সাইটটি দেখছেন: পুনঃব্যবহারযোগ্য কম্পোনেন্ট, স্থায়ী লাইট ও ডার্ক থিম, চারটি ভাষা এবং সহজে ব্যবহারযোগ্য নেভিগেশন।",
     "Support teams need to classify requests and find relevant information before proposing a solution.":
       "সমাধান প্রস্তাবের আগে সাপোর্ট দলকে অনুরোধ শ্রেণিবদ্ধ করতে এবং প্রাসঙ্গিক তথ্য খুঁজে পেতে হয়।",
     "The prototype combines ticket triage, retrieval of previous cases and AI-assisted answers. Analysts can review and edit every suggestion.":
@@ -864,16 +718,16 @@ export const translations = {
       "পুনরায় করা যায় এমন মূল্যায়ন ছাড়া নির্ভুলতার পরিসংখ্যান দিই না। এই পোর্টফোলিওতে এখনো সোর্স কোড ও ডেমোর লিংক নেই।",
     "Present projects and evidence clearly, quickly and accessibly across mobile and desktop devices.":
       "মোবাইল ও ডেস্কটপ—দুই ধরনের ডিভাইসেই প্রজেক্ট ও তার প্রমাণ সহজে, দ্রুত এবং স্পষ্টভাবে তুলে ধরা।",
-    "A React application with expandable technical case studies, direct contact links, light and dark themes, and local answers about my profile.":
-      "React-এ তৈরি অ্যাপ্লিকেশনটিতে বিস্তারিত প্রযুক্তিগত কেস স্টাডি, সরাসরি যোগাযোগের লিংক, লাইট ও ডার্ক থিম এবং আমার পরিচয় সম্পর্কে স্থানীয় উত্তর রয়েছে।",
+    "A React application with expandable technical case studies, direct contact links, light and dark themes and four languages.":
+      "একটি React অ্যাপ্লিকেশন, যেখানে আছে বিস্তারযোগ্য প্রযুক্তিগত কেস স্টাডি, সরাসরি যোগাযোগের লিংক, লাইট ও ডার্ক থিম এবং চারটি ভাষা।",
     "This portfolio brings together my work and projects. The current interface is an interactive example of the behaviours described here.":
       "এই পোর্টফোলিওতে আমার কাজ ও প্রজেক্টগুলো একসঙ্গে তুলে ধরা হয়েছে। এখানে বর্ণিত সুবিধাগুলোর ইন্টারেক্টিভ উদাহরণও এই ইন্টারফেসে দেখা যায়।",
-    "Content is separated from components. Animations respect reduced-motion preferences, while the chatbot works without external requests and includes tests for its rules.":
-      "কনটেন্ট ও কম্পোনেন্ট আলাদা রাখা হয়েছে। অ্যানিমেশন কমানোর পছন্দকে সম্মান করা হয়। চ্যাটবট বাইরের সার্ভারে অনুরোধ না পাঠিয়ে চলে এবং এর নিয়মগুলোর পরীক্ষা আছে।",
-    "You can test the theme, suggested questions, Escape-key behaviour and keyboard navigation directly on this page.":
-      "এই পেজেই থিম, প্রস্তাবিত প্রশ্ন, Escape কী-এর আচরণ এবং কিবোর্ড নেভিগেশন পরীক্ষা করে দেখতে পারেন।",
-    "The chatbot uses prepared answers rather than generative AI. I do not claim performance metrics without measuring them.":
-      "চ্যাটবটটি জেনারেটিভ এআইয়ের বদলে আগে থেকে তৈরি উত্তর ব্যবহার করে। মাপা হয়নি এমন পারফরম্যান্সের পরিসংখ্যান আমি দাবি করি না।",
+    "Content is separated from components, and animations respect reduced-motion preferences.":
+      "কনটেন্ট কম্পোনেন্ট থেকে আলাদা রাখা হয়েছে, আর অ্যানিমেশনগুলো কম মুভমেন্টের পছন্দকে সম্মান করে।",
+    "You can test the theme, the language switcher and keyboard navigation directly on this page.":
+      "এই পেজেই থিম, ভাষা পরিবর্তন আর কীবোর্ড দিয়ে নেভিগেশন পরীক্ষা করে দেখতে পারেন।",
+    "I do not claim performance metrics without measuring them.":
+      "মাপা ছাড়া আমি পারফরম্যান্সের কোনো মেট্রিক দাবি করি না।",
     "Assess the security of FTP services in a lab environment.":
       "ল্যাব পরিবেশে FTP পরিষেবার নিরাপত্তা মূল্যায়ন করা।",
     "I used msfconsole, the Metasploit Framework console, to analyse the FTP service and study potential vulnerabilities.":
@@ -984,63 +838,23 @@ export const translations = {
       " স্বয়ংক্রিয় স্ক্রল বন্ধ করতে Space চাপুন।",
     " Press Space to turn on automatic scrolling.":
       " স্বয়ংক্রিয় স্ক্রল চালু করতে Space চাপুন।",
-    "I am a web development student. The experience shown in my portfolio comes from academic projects and team prototypes. I do not claim a specific number of years of professional experience.":
-      "আমি ওয়েব ডেভেলপমেন্টের শিক্ষার্থী। পোর্টফোলিওতে দেখানো অভিজ্ঞতা শিক্ষামূলক প্রজেক্ট ও দলগত প্রোটোটাইপ থেকে এসেছে। পেশাগত অভিজ্ঞতার নির্দিষ্ট বছর দাবি করি না।",
-    "Those professional details are not currently published in my portfolio. You can contact me to ask about my availability, CV or internship project.":
-      "আমার পেশাগত এই তথ্যগুলো এখনো পোর্টফোলিওতে প্রকাশ করিনি। আমার কাজের সুযোগ, সিভি বা ইন্টার্নশিপের প্রজেক্ট সম্পর্কে জানতে যোগাযোগ করতে পারেন।",
-    "I studied FTP service security using msfconsole, the Metasploit Framework console. I analysed potential vulnerabilities in a lab environment and documented recommendations for securing the service.":
-      "Metasploit Framework-এর কনসোল msfconsole ব্যবহার করে FTP পরিষেবার নিরাপত্তা নিয়ে কাজ করেছি। ল্যাব পরিবেশে সম্ভাব্য দুর্বলতা বিশ্লেষণ করে পরিষেবাটি সুরক্ষিত করার সুপারিশ নথিবদ্ধ করেছি।",
-    "I analysed SQL injection vulnerabilities in a training application and their potential impact on database access. I documented the findings and studied input validation as a protective measure.":
-      "প্রশিক্ষণ অ্যাপ্লিকেশনে SQL injection-এর দুর্বলতা ও ডেটাবেসে প্রবেশের ওপর এর সম্ভাব্য প্রভাব বিশ্লেষণ করেছি। পর্যবেক্ষণগুলো নথিবদ্ধ করেছি এবং সুরক্ষার উপায় হিসেবে ইনপুট যাচাই নিয়ে কাজ করেছি।",
-    "I collaborated with Team Resolva on Cangur, a locally powered AI maths tutor prototype built on Arduino UNO Q, and helped prepare the jury presentation. The team presentation is available, but there is no web demo.":
-      "Arduino UNO Q-তে তৈরি স্থানীয় এআই গণিত-শিক্ষক প্রোটোটাইপ Cangur-এ Team Resolva-র সঙ্গে কাজ করেছি এবং বিচারকমণ্ডলীর উপস্থাপনা তৈরিতে সাহায্য করেছি। দলের উপস্থাপনাটি আছে, তবে ওয়েব ডেমো নেই।",
-    "I took part in a three-person team that built AI Support Agent. The prototype helps classify support requests and review answers using documentation. The team repository describes a React and TypeScript frontend with a FastAPI backend. My detailed technical contribution is not yet published.":
-      "AI Support Agent তৈরি করা তিনজনের দলের একজন ছিলাম। প্রোটোটাইপটি সাপোর্ট অনুরোধ শ্রেণিবদ্ধ করে এবং নথির সাহায্যে উত্তর পর্যালোচনা করতে সাহায্য করে। দলের রিপোজিটরিতে React ও TypeScript ফ্রন্টএন্ড এবং FastAPI ব্যাকএন্ডের কথা আছে। আমার বিস্তারিত প্রযুক্তিগত অবদান এখনো প্রকাশ করা হয়নি।",
-    "I built an in-browser image classifier with JavaScript, TensorFlow.js and MobileNet. I tested different images and added prediction confidence to make the results easier to interpret. Its demo and source code are not yet linked here.":
-      "JavaScript, TensorFlow.js ও MobileNet দিয়ে ব্রাউজারভিত্তিক ছবি শনাক্তকরণ অ্যাপ তৈরি করেছি। বিভিন্ন ছবি দিয়ে পরীক্ষা করে ফল বোঝা সহজ করতে পূর্বাভাসের আত্মবিশ্বাসের মাত্রা যোগ করেছি। এর ডেমো ও সোর্স কোডের লিংক এখানে এখনো নেই।",
-    "My cybersecurity labs include SQL injection vulnerability analysis and FTP service security using Metasploit Framework and msfconsole.":
-      "আমার সাইবার নিরাপত্তার ল্যাবে SQL injection দুর্বলতা বিশ্লেষণ এবং Metasploit Framework ও msfconsole দিয়ে FTP পরিষেবার নিরাপত্তা পরীক্ষা রয়েছে।",
-    "I am 19 years old and was born in 2007.":
-      "আমার বয়স ১৯ বছর; আমার জন্ম ২০০৭ সালে।",
-    "My favourite colour is green, which is why it plays such a prominent role in my portfolio.":
-      "সবুজ আমার প্রিয় রং—তাই পোর্টফোলিওতেও এই রংটি বেশি ব্যবহার করেছি।",
-    "I enjoy going to the gym. I also love programming and exploring computer science—it is my passion.":
-      "আমি জিমে যেতে পছন্দ করি। প্রোগ্রামিং ও কম্পিউটার বিজ্ঞান নিয়েও জানতে ভালোবাসি—এটাই আমার passion।",
-    "Programming and computer science are my passion. I enjoy experimenting and finding out how my projects behave through real examples.":
-      "প্রোগ্রামিং ও কম্পিউটার বিজ্ঞানই আমার passion। পরীক্ষা-নিরীক্ষা করে বাস্তব উদাহরণে আমার প্রজেক্টগুলো কীভাবে কাজ করে তা দেখতে ভালো লাগে।",
     [`You can email me at ${profile.email}, connect with me on LinkedIn or explore my work on GitHub.`]: `আমাকে ${profile.email} ঠিকানায় ইমেইল করতে পারেন, LinkedIn-এ যোগাযোগ করতে পারেন, অথবা GitHub-এ আমার কাজ দেখতে পারেন।`,
-    "My projects include AI Support Agent, Cangur, Image Classifier and this React portfolio. I also have academic cybersecurity labs. Each case clearly states the available evidence and its limitations.":
-      "আমার প্রজেক্টের মধ্যে আছে AI Support Agent, Cangur, Image Classifier এবং এই React পোর্টফোলিও। শিক্ষামূলক সাইবার নিরাপত্তার ল্যাবও করেছি। প্রতিটি কেসে কী প্রমাণ আছে এবং তার সীমাবদ্ধতা স্পষ্ট করে বলা হয়েছে।",
-    "I use HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL and AI tools. The portfolio shows which technologies belong to each project; not all of them represent professional experience.":
-      "আমি HTML, CSS, JavaScript, TypeScript, React, Git, Python, SQL ও এআই টুল ব্যবহার করি। কোন প্রজেক্টে কোন প্রযুক্তি ব্যবহার হয়েছে তা পোর্টফোলিওতে দেখানো আছে; এগুলো সব পেশাগত অভিজ্ঞতার অংশ নয়।",
-    "I am Jalal Hazi Miah, a web development student based in Barcelona. I am interested in frontend development and AI prototypes. Through my projects, I test ideas, observe their limitations and find clearer ways to explain them in the interface.":
-      "আমি জালাল হাজি মিয়া, বার্সেলোনায় বসবাসরত ওয়েব ডেভেলপমেন্টের শিক্ষার্থী। ফ্রন্টএন্ড ডেভেলপমেন্ট ও এআই প্রোটোটাইপে আমার আগ্রহ। প্রজেক্টে ধারণা পরীক্ষা করি, সীমাবদ্ধতা দেখি এবং ইন্টারফেসে সেগুলো আরও পরিষ্কারভাবে বোঝানোর উপায় খুঁজি।",
-    "Hello! Ask me about my projects, skills, education or contact details. This chatbot uses prepared answers rather than generative AI.":
-      "হ্যালো! আমার প্রজেক্ট, দক্ষতা, পড়াশোনা বা যোগাযোগের তথ্য সম্পর্কে জিজ্ঞাসা করুন। এই চ্যাটবট জেনারেটিভ এআই নয়, আগে থেকে তৈরি উত্তর ব্যবহার করে।",
-    "Thanks for visiting my portfolio! Feel free to contact me if you would like to learn more about my work.":
-      "আমার পোর্টফোলিও দেখার জন্য ধন্যবাদ! আমার কাজ সম্পর্কে আরও জানতে চাইলে নির্দ্বিধায় যোগাযোগ করুন।",
-    "Type a question or choose one of the suggestions.":
-      "একটি প্রশ্ন লিখুন অথবা প্রস্তাবিত প্রশ্ন থেকে বেছে নিন।",
-    "I do not have a prepared answer for that question. I can talk about my projects, skills and education. For anything else, you can contact me directly.":
-      "এই প্রশ্নের জন্য আমার তৈরি করা উত্তর নেই। আমার প্রজেক্ট, দক্ষতা ও পড়াশোনা সম্পর্কে বলতে পারি। অন্য কোনো বিষয়ে জানতে সরাসরি যোগাযোগ করুন।",
     "2x + 3 = 11": "2x + 3 = 11",
     "2x = 8": "2x = 8",
     "x = 4": "x = 4",
     SFTP: "SFTP",
-    Skills: "দক্ষতা",
     "Professional contact": "পেশাগত যোগাযোগ",
-    "Academic labs completed in training environments as a complement to my web development studies.":
-      "ওয়েব ডেভেলপমেন্ট পড়াশোনার পাশাপাশি প্রশিক্ষণ পরিবেশে করা শিক্ষামূলক ল্যাব।",
+    "Labs from my studies, done in safe training setups alongside my web development.":
+      "আমার পড়াশোনার ল্যাব, ওয়েব ডেভেলপমেন্টের পাশাপাশি নিরাপদ প্রশিক্ষণ পরিবেশে করা।",
     "Press Space": "Space চাপুন",
     "View my GitHub profile": "আমার GitHub প্রোফাইল দেখুন",
     SKILLS: "দক্ষতা",
     "Tools with": "প্রেক্ষাপটসহ",
     "context.": "প্রযুক্তি।",
     "PROFESSIONAL CONTACT": "যোগাযোগ",
-    "Get in touch to discuss my projects,":
-      "আমার প্রজেক্ট নিয়ে কথা বলতে যোগাযোগ করুন,",
-    "my studies or a professional opportunity.":
-      "আমার পড়াশোনা বা কাজের সুযোগ সম্পর্কেও।",
+    "Want to talk about my projects,": "আমার প্রজেক্ট নিয়ে কথা বলতে চান,",
+    "my studies or something you're building? Write me.":
+      "আমার পড়াশোনা বা আপনি যা বানাচ্ছেন তা নিয়ে? লিখুন আমাকে।",
     Preview: "প্রিভিউ",
     Source: "কোড",
     "display mode": "দেখার ধরন",
@@ -1066,6 +880,38 @@ export const translations = {
     Overview: "সারসংক্ষেপ",
     Concept: "ধারণা",
     "Project cards": "প্রজেক্ট কার্ড",
-    "Get to know me.": "আমার সম্পর্কে জানুন।",
+    "Things I like": "যা আমার ভালো লাগে",
+    Gym: "জিম",
+    Running: "দৌড়ানো",
+    Hiking: "হাইকিং",
+    Maths: "গণিত",
+    Videogames: "ভিডিও গেম",
+    "Building things": "কিছু বানানো",
+    "Death Note": "Death Note",
+    Green: "সবুজ",
+    "What got built, what I did and what the team did. Each case keeps them apart.":
+      "কী তৈরি হয়েছে, আমি কী করেছি আর দল কী করেছে। প্রতিটি কেসে এগুলো আলাদা রাখা হয়েছে।",
+    "Academic lab": "একাডেমিক ল্যাব",
+    "Learning by building.": "বানাতে বানাতে শেখা।",
+    "And testing.": "আর পরীক্ষা করা।",
+    "Beyond code: the gym and the colour green.": "কোডের বাইরে: জিম আর সবুজ রঙ।",
+    "Programming and computer science are my passion.":
+      "প্রোগ্রামিং আর কম্পিউটার সায়েন্স আমার ভালোবাসা।",
+    "While testing my classifier with different images, I saw that the model could be wrong. I added prediction confidence to the interface to make its answers easier to interpret.":
+      "ভিন্ন ভিন্ন ছবি দিয়ে আমার ক্লাসিফায়ার পরীক্ষা করতে গিয়ে দেখলাম মডেলটি ভুল করতে পারে। তাই উত্তরগুলো বোঝা সহজ করতে ইন্টারফেসে পূর্বাভাসের কনফিডেন্স যোগ করেছি।",
+    "I am interested in the connection between what an application does and what its users understand. I study web development in Barcelona and practise through frontend, AI and security projects.":
+      "একটি অ্যাপ্লিকেশন কী করে আর ব্যবহারকারীরা কী বোঝে, এই দুইয়ের সম্পর্ক আমাকে টানে। আমি বার্সেলোনায় ওয়েব ডেভেলপমেন্ট পড়ি এবং ফ্রন্টএন্ড, AI ও নিরাপত্তার প্রজেক্টে অনুশীলন করি।",
+    "At FME Datathon and Swiss AI Weeks, I worked with teams to turn an idea into a prototype and communicate its possibilities and limitations.":
+      "FME Datathon ও Swiss AI Weeks-এ আমি দলের সঙ্গে একটি ধারণাকে প্রোটোটাইপে রূপ দিয়েছি এবং তার সম্ভাবনা ও সীমাবদ্ধতা তুলে ধরেছি।",
+    "What you can test": "যা আপনি পরীক্ষা করতে পারেন",
+    "You are viewing the demo": "আপনি এখন ডেমোটি দেখছেন",
+    "Implementation and decisions": "বাস্তবায়ন ও সিদ্ধান্ত",
+    "Verifiable result": "যাচাইযোগ্য ফলাফল",
+    "Scope and limitations": "পরিধি ও সীমাবদ্ধতা",
+    Collaboration: "সহযোগিতা",
+    Documentation: "ডকুমেন্টেশন",
+    Presentations: "উপস্থাপনা",
+    "Input validation": "ইনপুট যাচাই",
+    "Data security": "ডেটা নিরাপত্তা",
   },
 };

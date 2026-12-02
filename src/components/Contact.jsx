@@ -18,13 +18,13 @@ export default function Contact() {
           </h2>
           <p className="eyebrow">05 / {t("PROFESSIONAL CONTACT")}</p>
           <p>
-            {t("Get in touch to discuss my projects,")}
+            {t("Want to talk about my projects,")}
             <br />
-            {t("my studies or a professional opportunity.")}
+            {t("my studies or something you're building? Write me.")}
           </p>
           <div className="actions">
             <a href={`mailto:${profile.email}`} className="button light">
-              {t("Contact me by email")} <span aria-hidden="true">↗</span>
+              {t("Say hi by email")} <span aria-hidden="true">↗</span>
             </a>
             <a href={profile.linkedin} className="text-link">
               LinkedIn <span aria-hidden="true">↗</span>

@@ -1047,7 +1047,7 @@ h2 em {
   outline-color: #eef0df;
 }
 .footer {
-  padding: 16px 0 100px;
+  padding: 16px 0 40px;
   display: flex;
   justify-content: space-between;
   gap: 24px;
@@ -1064,147 +1064,6 @@ h2 em {
   align-items: center;
 }
 /* Guide local non modal: navigation de page et formulaire restent accessibles. */
-.chat-widget {
-  position: fixed;
-  right: 24px;
-  bottom: max(22px, env(safe-area-inset-bottom));
-  z-index: 20;
-}
-.chat-launcher {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  border: 1px solid #71826c;
-  border-radius: 30px;
-  background: #223e32;
-  color: #f4f3e6;
-  padding: 12px 18px;
-  min-height: 48px;
-  box-shadow: 0 4px 20px #0002;
-  font-size: 14px;
-}
-.chat-launcher > span[aria-hidden="true"] {
-  font-size: 22px;
-  line-height: 1;
-  color: #cedbb9;
-}
-.chat-panel {
-  position: absolute;
-  right: 0;
-  bottom: 64px;
-  width: min(400px, calc(100vw - 32px));
-  height: min(580px, calc(100dvh - 110px));
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: 0 16px 60px #0003;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.chat-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 16px;
-  border-bottom: 1px solid var(--line);
-}
-.chat-header h2 {
-  font-size: 26px;
-}
-.chat-header p {
-  font-size: 12px;
-  margin-top: 5px;
-}
-.chat-header button {
-  background: transparent;
-  border: 0;
-  color: var(--ink);
-  font-size: 26px;
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
-}
-.chat-messages {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.chat-message {
-  background: var(--soft);
-  padding: 12px 14px;
-  border-radius: 9px;
-  line-height: 1.7;
-  color: var(--ink);
-  overflow-wrap: anywhere;
-  font-size: 15px;
-}
-.chat-message strong {
-  display: block;
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  margin-bottom: 5px;
-  color: var(--green);
-}
-.chat-message a {
-  display: inline-block;
-  margin-top: 8px;
-  color: var(--green);
-  font-weight: 600;
-  padding-block: 8px;
-}
-.chat-user {
-  margin-left: 25px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-.chat-suggestions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 8px 16px;
-}
-.chat-suggestions button {
-  font-size: 12px;
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  color: var(--ink);
-  padding: 8px 10px;
-  min-height: 40px;
-}
-.chat-form {
-  display: flex;
-  gap: 8px;
-  padding: 12px 16px 16px;
-  border-top: 1px solid var(--line);
-}
-.chat-form input {
-  min-width: 0;
-  width: 100%;
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  color: var(--ink);
-  font-size: 16px;
-  padding: 10px;
-}
-.chat-form input::placeholder {
-  color: var(--muted);
-}
-.chat-form button {
-  background: var(--ink);
-  color: var(--bg);
-  border: 0;
-  border-radius: 6px;
-  padding: 10px 15px;
-  min-width: 44px;
-}
 /* One scroll indicator per layout: the side rail on desktop, this bar on phones. */
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
@@ -1414,30 +1273,7 @@ h2 em {
   .footer {
     gap: 14px;
     flex-wrap: wrap;
-    padding-bottom: 100px;
-  }
-  .chat-widget {
-    right: 16px;
-  }
-  .chat-launcher {
-    font-size: 13px;
-  }
-  /* Past the first screen the launcher keeps only its icon, so it no longer
-     covers the text. The label stays available to screen readers. */
-  .chat-widget[data-compact="true"] .chat-launcher {
-    justify-content: center;
-    width: 48px;
-    padding: 0;
-    border-radius: 50%;
-  }
-  .chat-widget[data-compact="true"] .chat-launcher-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+    padding-bottom: 40px;
   }
 }
 /* Touch devices: every control reaches 44 px, whatever the screen width. */
@@ -1447,7 +1283,6 @@ h2 em {
     min-height: 44px;
   }
   .project-mode button,
-  .chat-suggestions button,
   .copy-snippet {
     min-height: 44px;
   }
@@ -1710,5 +1545,187 @@ h2 em {
     top: auto;
     right: -13rem;
     bottom: -8rem;
+  }
+}
+
+/* Personality layer: informal, quick and hand-made. Motion is a single focal
+   sequence in the hero plus small answers to touch and hover. */
+::selection {
+  background: var(--green);
+  color: var(--bg);
+}
+.word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  /* Room for italic overhang and descenders inside the mask. */
+  padding: 0 0.08em 0.14em 0;
+  margin: 0 -0.08em -0.14em 0;
+}
+.word-inner {
+  display: inline-block;
+}
+.hero-title-accent {
+  position: relative;
+}
+.hero-scribble {
+  position: absolute;
+  right: 0;
+  bottom: -0.1em;
+  left: 0;
+  width: 100%;
+  height: 0.2em;
+  overflow: visible;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  pointer-events: none;
+}
+@keyframes word-rise {
+  from {
+    transform: translateY(110%) rotate(3deg);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes scribble {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes tape {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Interests tape: real likes, looping slowly, tilted like sticker tape. */
+.interests {
+  position: relative;
+  z-index: 1;
+  padding-block: 36px 24px;
+}
+.interests-band {
+  margin-inline: -3vw;
+  padding-block: 16px;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--bg);
+  transform: rotate(-1.4deg);
+}
+.interests-track {
+  display: flex;
+  width: max-content;
+}
+.interests-list {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.interests-list li {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  padding-inline: 22px;
+  font: italic 400 clamp(22px, 3.2vw, 36px) / 1.2 var(--serif);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.interests-list li::after {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+  opacity: 0.55;
+}
+:lang(bn) .interests-list li {
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+/* Feedback: presses and nudges that answer the pointer. */
+.button:active {
+  scale: 0.97;
+}
+.button span[aria-hidden="true"],
+.text-link span[aria-hidden="true"] {
+  display: inline-block;
+  transition: translate 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.theme-toggle:active {
+  scale: 0.95;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .word-inner {
+    animation: word-rise 800ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(120ms + var(--i, 0) * 90ms);
+  }
+  .hero-scribble path {
+    animation: scribble 900ms cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+  }
+  .interests-track {
+    animation: tape 40s linear infinite;
+    animation-play-state: paused;
+  }
+  .interests-band[data-running="true"] .interests-track {
+    animation-play-state: running;
+  }
+  .interests-band:hover .interests-track {
+    animation-play-state: paused;
+  }
+  .theme-toggle {
+    transition: rotate 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .tags li {
+    transition:
+      translate 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      rotate 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 200ms ease,
+      border-color 200ms ease;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button:hover span[aria-hidden="true"],
+  .text-link:hover span[aria-hidden="true"] {
+    translate: 2px -2px;
+  }
+  .theme-toggle:hover {
+    rotate: 25deg;
+  }
+  .tags li:hover {
+    translate: 0 -2px;
+    rotate: -2deg;
+    border-color: var(--green);
+    color: var(--ink);
+  }
+  .tags li:nth-child(even):hover {
+    rotate: 2deg;
+  }
+}
+/* Reduced motion: the tape becomes a still, wrapped line of interests. */
+@media (prefers-reduced-motion: reduce) {
+  .interests-band {
+    transform: none;
+  }
+  .interests-track {
+    width: auto;
+  }
+  .interests-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .interests-list[aria-hidden="true"] {
+    display: none;
   }
 }

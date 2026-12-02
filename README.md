@@ -16,23 +16,20 @@ Abre la URL que imprime Vite. El HTML necesita el servidor de desarrollo; no se 
 ## Verificación y producción
 
 ```sh
-npm test
 npm run lint
 npm run format:check
 npm run build
 npm run preview
 ```
 
-`npm test` verifica las reglas del chat, especialmente edad frente a experiencia, consultas específicas de seguridad, normalización de acentos y preguntas desconocidas. Publica el contenido de `dist/` en un alojamiento estático. El servidor de desarrollo se limita a localhost.
+Publica el contenido de `dist/` en un alojamiento estático. El servidor de desarrollo se limita a localhost.
 
 ## Estructura y personalización
 
 - [src/App.jsx](./src/App.jsx): composición de la página.
 - [src/data/portfolio.js](./src/data/portfolio.js): perfil, proyectos, participación, evidencias y habilidades. Edita aquí el contenido.
-- [src/components/](./src/components/): secciones independientes, tarjetas con casos desplegables, chat y animaciones.
+- [src/components/](./src/components/): secciones independientes, tarjetas con casos desplegables y animaciones.
 - [src/hooks/useTheme.js](./src/hooks/useTheme.js): preferencia persistente; sigue al sistema hasta la elección del visitante.
-- [src/chatKnowledge.js](./src/chatKnowledge.js): respuestas preparadas en primera persona. No transmite ni almacena las conversaciones.
-- [src/chatKnowledge.test.js](./src/chatKnowledge.test.js): pruebas de preguntas relevantes y casos ambiguos.
 - [styles.css](./styles.css): tokens de tema y estilos responsive formateados.
 - [public/](./public/): fotografía local y presentación PDF de Cangur.
 

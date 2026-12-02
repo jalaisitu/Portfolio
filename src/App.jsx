@@ -37,9 +37,9 @@ function Portfolio() {
       </main>
       <footer className="shell footer">
         <p>
-          Jalal Hazi Miah
+          <span translate="no">Jalal Hazi Miah</span>
           <br />
-          CS | Full-Stack Developer
+          {t("Frontend development")} · Barcelona
         </p>
         <a href="#main">{t("Back to top")} ↑</a>
       </footer>

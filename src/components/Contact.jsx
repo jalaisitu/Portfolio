@@ -9,10 +9,13 @@ export default function Contact() {
     <section
       id="contact"
       className="shell contact-section"
-      aria-label={t("Professional contact")}
+      aria-labelledby="contact-title"
     >
       <Reveal className="contact-inner">
         <div>
+          <h2 id="contact-title" className="sr-only">
+            {t("Professional contact")}
+          </h2>
           <p className="eyebrow">05 / {t("PROFESSIONAL CONTACT")}</p>
           <p>
             {t("Get in touch to discuss my projects,")}

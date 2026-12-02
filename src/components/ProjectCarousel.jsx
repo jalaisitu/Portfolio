@@ -15,6 +15,9 @@ export default function ProjectCarousel({ children }) {
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [interacting, setInteracting] = useState(false);
+  // Once someone opens a case study or switches a tab, the carousel stays still
+  // until it scrolls out of view, so the card being read does not drift away.
+  const [engaged, setEngaged] = useState(false);
   const [visible, setVisible] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
   const cards = Children.toArray(children);
@@ -49,7 +52,11 @@ export default function ProjectCarousel({ children }) {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const updatePreference = () => setReducedMotion(preference.matches);
     const visibility = new IntersectionObserver(
-      ([entry]) => setVisible(entry.intersectionRatio >= 0.15),
+      ([entry]) => {
+        const inView = entry.intersectionRatio >= 0.15;
+        setVisible(inView);
+        if (!inView) setEngaged(false);
+      },
       { threshold: 0.15 },
     );
     const measure = () => {
@@ -80,6 +87,7 @@ export default function ProjectCarousel({ children }) {
       hovered ||
       focused ||
       interacting ||
+      engaged ||
       !visible ||
       reducedMotion
     )
@@ -117,6 +125,7 @@ export default function ProjectCarousel({ children }) {
     hovered,
     focused,
     interacting,
+    engaged,
     visible,
     reducedMotion,
     cardCount,
@@ -181,6 +190,8 @@ export default function ProjectCarousel({ children }) {
           if (event.target.matches(":focus-visible")) bringCardIntoView(event);
         }}
         onClick={(event) => {
+          if (event.target.closest('[role="tab"], summary, button, a'))
+            setEngaged(true);
           if (event.target.matches('[role="tab"]')) bringCardIntoView(event);
         }}
         onBlur={(event) => {

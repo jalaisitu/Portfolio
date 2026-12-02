@@ -21,7 +21,7 @@ export default function Projects() {
           <>
             {t("What I have built.")}
             <br />
-            <em>{t("How it works.")}</em>
+            {t("How it works.")}
           </>
         }
         aside={t(

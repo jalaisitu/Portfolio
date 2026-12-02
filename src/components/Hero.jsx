@@ -13,9 +13,12 @@ export default function Hero() {
       <div className="hero-copy">
         <p className="eyebrow">
           <span className="status-dot" aria-hidden="true" />
-          Jalal Hazi Miah · Barcelona
+          Barcelona
         </p>
         <h1 id="hero-title">
+          <span className="hero-name" translate="no">
+            Jalal Hazi Miah
+          </span>
           <span className="hero-title-line hero-title-primary">
             {t("Frontend development.")}
           </span>

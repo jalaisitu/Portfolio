@@ -21,7 +21,7 @@ export default function Cybersecurity() {
           <>
             {t("Understand the risks.")}
             <br />
-            <em>{t("Build with awareness.")}</em>
+            {t("Build with awareness.")}
           </>
         }
         aside={t(

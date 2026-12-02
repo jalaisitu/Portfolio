@@ -20,6 +20,15 @@ export default function Chatbot() {
   const field = useRef(null);
   const trigger = useRef(null);
   const log = useRef(null);
+  // After the first screen the launcher shrinks to an icon on phones, so it
+  // stops covering the text. Only a boolean changes, so scrolling stays cheap.
+  const [compact, setCompact] = useState(false);
+  useEffect(() => {
+    const update = () => setCompact(window.scrollY > 240);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
   useEffect(() => {
     if (open) field.current?.focus();
   }, [open]);
@@ -45,7 +54,11 @@ export default function Chatbot() {
     field.current?.focus();
   };
   return (
-    <aside className="chat-widget" aria-label={t("Local portfolio chatbot")}>
+    <aside
+      className="chat-widget"
+      data-compact={compact && !open}
+      aria-label={t("Local portfolio chatbot")}
+    >
       {open && (
         <section
           className="chat-panel"
@@ -139,7 +152,8 @@ export default function Chatbot() {
         aria-controls={open ? "portfolio-chat" : undefined}
         onClick={() => setOpen(!open)}
       >
-        <span aria-hidden="true">✳</span> {t("Ask me about myself")}
+        <span aria-hidden="true">✳</span>
+        <span className="chat-launcher-label">{t("Ask me about myself")}</span>
       </button>
     </aside>
   );

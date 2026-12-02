@@ -18,7 +18,7 @@ export default function Skills() {
         label={t("SKILLS")}
         title={
           <>
-            {t("Tools with")} <em>{t("context.")}</em>
+            {t("Tools with")} {t("context.")}
           </>
         }
       />

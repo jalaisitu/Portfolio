@@ -1,19 +1,49 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useI18n } from "../i18n";
 import { changeWithTransition } from "../utils/viewTransition";
 
+const languages = {
+  en: { label: "English", short: "EN" },
+  ca: { label: "Català", short: "CA" },
+  es: { label: "Español", short: "ES" },
+  bn: { label: "বাংলা", short: "বাংলা" },
+};
+
 export default function Header({ theme, toggleTheme }) {
   const { language, changeLanguage, t } = useI18n();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuButton = useRef(null);
+
+  // On phones the navigation collapses into a menu. Escape closes it and
+  // returns focus to the button that opened it.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event) => {
+      if (event.key !== "Escape") return;
+      setMenuOpen(false);
+      menuButton.current?.focus();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen]);
 
   return (
-    <header className="shell topbar">
-      <a className="header-name" href="#main">
+    <header className="shell topbar" data-menu={menuOpen ? "open" : "closed"}>
+      <a className="header-name" href="#main" translate="no">
         Jalal Hazi Miah
       </a>
-      <nav aria-label={t("Main navigation")}>
-        <a href="#projects">{t("Projects")}</a>
-        <a href="#about">{t("About me")}</a>
-        <a href="#contact" className="nav-contact">
+      <nav id="site-menu" aria-label={t("Main navigation")}>
+        <a href="#projects" onClick={() => setMenuOpen(false)}>
+          {t("Projects")}
+        </a>
+        <a href="#about" onClick={() => setMenuOpen(false)}>
+          {t("About me")}
+        </a>
+        <a
+          href="#contact"
+          className="nav-contact"
+          onClick={() => setMenuOpen(false)}
+        >
           {t("Contact")} <span aria-hidden="true">↗</span>
         </a>
         <div
@@ -21,29 +51,34 @@ export default function Header({ theme, toggleTheme }) {
           role="group"
           aria-label={t("Language")}
         >
-          {["en", "ca", "es", "bn"].map((code) => (
+          {Object.entries(languages).map(([code, { label, short }]) => (
             <button
               key={code}
               type="button"
               lang={code}
-              aria-label={
-                {
-                  en: "English",
-                  ca: "Català",
-                  es: "Español",
-                  bn: "বাংলা",
-                }[code]
-              }
+              aria-label={label}
               aria-pressed={language === code}
               onClick={(event) => {
                 if (language !== code)
                   changeWithTransition(event, () => changeLanguage(code));
               }}
             >
-              {{ en: "EN", ca: "CA", es: "ES", bn: "বাংলা" }[code]}
+              {short}
             </button>
           ))}
         </div>
+      </nav>
+      <div className="topbar-actions">
+        <button
+          ref={menuButton}
+          className="menu-toggle"
+          type="button"
+          aria-expanded={menuOpen}
+          aria-controls="site-menu"
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          {t("Menu")}
+        </button>
         <button
           className="theme-toggle"
           type="button"
@@ -55,7 +90,7 @@ export default function Header({ theme, toggleTheme }) {
         >
           {theme === "dark" ? "☀" : "☾"}
         </button>
-      </nav>
+      </div>
     </header>
   );
 }

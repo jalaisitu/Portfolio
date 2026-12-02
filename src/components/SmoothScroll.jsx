@@ -11,6 +11,12 @@ export default function SmoothScroll() {
     const createScroller = () => {
       if (reducedMotion.matches || lenis) return;
 
+      // Keep anchors clear of the sticky header: 88px on desktop, the shorter
+      // collapsed header on phones.
+      const headerHeight = window.matchMedia("(max-width: 760px)").matches
+        ? 72
+        : 88;
+
       lenis = new Lenis({
         autoRaf: true,
         lerp: 0.075,
@@ -18,7 +24,7 @@ export default function SmoothScroll() {
         syncTouch: false,
         wheelMultiplier: 0.9,
         anchors: {
-          offset: -88,
+          offset: -headerHeight,
           duration: 1.15,
         },
       });

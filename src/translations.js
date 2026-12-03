@@ -618,6 +618,44 @@ const entries = [
   ["Building things", "Construir coses", "Construir cosas"],
   ["Death Note", "Death Note", "Death Note"],
   ["Green", "El verd", "El verde"],
+  [
+    "For recruiters in a hurry",
+    "Per a recruiters amb pressa",
+    "Para recruiters con prisa",
+  ],
+  [
+    "The 30-second version.",
+    "La versió de 30 segons.",
+    "La versión de 30 segundos.",
+  ],
+  [
+    "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.",
+    "No tens temps per fer scroll? Aquí em tens com un objecte de JavaScript. La versió llarga, amb el detall del que vaig fer jo i del que va fer l'equip, ve just després.",
+    "¿No tienes tiempo para hacer scroll? Aquí me tienes como un objeto de JavaScript. La versión larga, con el detalle de lo que hice yo y de lo que hizo el equipo, viene justo después.",
+  ],
+  ["Web development", "Desenvolupament web", "Desarrollo web"],
+  ["Interfaces", "Interfícies", "Interfaces"],
+  ["AI prototypes", "Prototips d'IA", "Prototipos de IA"],
+  [
+    "Image classifier with TensorFlow.js",
+    "Classificador d'imatges amb TensorFlow.js",
+    "Clasificador de imágenes con TensorFlow.js",
+  ],
+  [
+    "Wanted to know how games are made",
+    "Volia saber com es fan els videojocs",
+    "Quería saber cómo se hacen los videojuegos",
+  ],
+  [
+    "favourite colour: green (you may have noticed)",
+    "color preferit: el verd (potser ja t'hi has fixat)",
+    "color favorito: el verde (quizá ya te has dado cuenta)",
+  ],
+  [
+    "click to run (it opens your email)",
+    "fes clic per executar-ho (obre el teu correu)",
+    "haz clic para ejecutarlo (abre tu correo)",
+  ],
 ];
 
 export const translations = {
@@ -913,5 +951,17 @@ export const translations = {
     Presentations: "উপস্থাপনা",
     "Input validation": "ইনপুট যাচাই",
     "Data security": "ডেটা নিরাপত্তা",
+    "For recruiters in a hurry": "তাড়ায় থাকা রিক্রুটারদের জন্য",
+    "The 30-second version.": "৩০ সেকেন্ডের সংস্করণ।",
+    "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.":
+      "স্ক্রল করার সময় নেই? এই যে আমি, একটি JavaScript অবজেক্ট হিসেবে। লম্বা সংস্করণ, যেখানে আমি কী করেছি আর দল কী করেছে তার বিস্তারিত আছে, ঠিক এর পরেই।",
+    "Web development": "ওয়েব ডেভেলপমেন্ট",
+    Interfaces: "ইন্টারফেস",
+    "AI prototypes": "AI প্রোটোটাইপ",
+    "Image classifier with TensorFlow.js": "TensorFlow.js দিয়ে ইমেজ ক্লাসিফায়ার",
+    "Wanted to know how games are made": "জানতে চেয়েছিলাম গেম কীভাবে বানানো হয়",
+    "favourite colour: green (you may have noticed)":
+      "প্রিয় রং: সবুজ (হয়তো আগেই খেয়াল করেছেন)",
+    "click to run (it opens your email)": "চালাতে ক্লিক করুন (আপনার ইমেইল খুলবে)",
   },
 };

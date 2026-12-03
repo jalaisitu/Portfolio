@@ -1,5 +1,6 @@
 import React from "react";
 import { profile } from "../data/portfolio";
+import DitherField from "./DitherField";
 import { useI18n } from "../i18n";
 
 // Each word rises out of its own mask. Splitting on spaces (never on letters)
@@ -25,6 +26,7 @@ export default function Hero() {
       data-scroll-scene="hero"
     >
       <div className="hero-copy">
+        <DitherField className="hero-dither" />
         <p className="eyebrow">
           <span className="status-dot" aria-hidden="true" />
           Barcelona

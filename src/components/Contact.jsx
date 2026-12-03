@@ -1,6 +1,7 @@
 import React from "react";
 import { profile } from "../data/portfolio";
 import Reveal from "./Reveal";
+import CodeRain from "./CodeRain";
 import { useI18n } from "../i18n";
 
 export default function Contact() {
@@ -12,6 +13,7 @@ export default function Contact() {
       aria-labelledby="contact-title"
     >
       <Reveal className="contact-inner">
+        <CodeRain />
         <div>
           <h2 id="contact-title" className="sr-only">
             {t("Professional contact")}

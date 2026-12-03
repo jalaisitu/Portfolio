@@ -2,6 +2,7 @@ import React from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Interests from "./components/Interests";
+import QuickFacts from "./components/QuickFacts";
 import Projects from "./components/Projects";
 import Cybersecurity from "./components/Cybersecurity";
 import About from "./components/About";
@@ -30,6 +31,7 @@ function Portfolio() {
       <main id="main" tabIndex={-1}>
         <Hero />
         <Interests />
+        <QuickFacts />
         <About />
         <Projects />
         <Cybersecurity />

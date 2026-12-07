@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { profile } from "../data/portfolio";
 import { useI18n } from "../i18n";
 
-// The whole portfolio as one small object, for people with thirty seconds.
+// The whole portfolio as one small object, for a quick first look.
 // Every value repeats something stated elsewhere on the page; nothing new is
 // claimed here. Keys stay in English because they are code.
 const lines = [
@@ -102,16 +102,9 @@ export default function QuickFacts() {
   return (
     <section className="shell quick-facts" aria-labelledby="quick-facts-title">
       <div className="quick-facts-copy">
-        <p className="eyebrow">{t("For recruiters in a hurry")}</p>
-        <h2 id="quick-facts-title">
-          {/* A non-breaking hyphen keeps "30-second" on one line. */}
-          {t("The 30-second version.").replace("-", "\u2011")}
-        </h2>
-        <p>
-          {t(
-            "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.",
-          )}
-        </p>
+        <p className="eyebrow">{t("In short")}</p>
+        <h2 id="quick-facts-title">{t("Me, in a few lines of code.")}</h2>
+        <p>{t("A quick look at who I am. The details come right after.")}</p>
       </div>
       <div
         className="mock-stage"

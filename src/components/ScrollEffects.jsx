@@ -13,14 +13,13 @@ export default function ScrollEffects() {
     let scenes = [];
 
     const collectScenes = () => {
-      scenes = [...document.querySelectorAll("[data-scroll-scene]")];
+      // Only the hero is scrubbed by scroll. Other blocks enter once through
+      // Reveal, so text is never left half transparent while being read.
+      scenes = [...document.querySelectorAll('[data-scroll-scene="hero"]')];
     };
 
     const resetScene = (scene) => {
       scene.style.setProperty("--scene-progress", "1");
-      scene.style.setProperty("--scene-shift", "0px");
-      scene.style.setProperty("--scene-clip", "0%");
-      scene.style.setProperty("--scene-opacity", "1");
       scene.style.setProperty("--hero-primary-x", "0vw");
       scene.style.setProperty("--hero-accent-x", "0vw");
       scene.style.setProperty("--hero-title-scale", "1");
@@ -42,46 +41,23 @@ export default function ScrollEffects() {
 
       scenes.forEach((scene) => {
         const rect = scene.getBoundingClientRect();
-        const type = scene.dataset.scrollScene;
-
-        if (type === "hero") {
-          const travel = Math.max(rect.height - window.innerHeight, 1);
-          const progress = clamp(-rect.top / travel);
-          const split = easeOut(clamp((progress - 0.08) / 0.72));
-          const detailsFade = clamp((progress - 0.05) / 0.28);
-          const titleFade = clamp((progress - 0.76) / 0.24);
-          scene.style.setProperty("--scene-progress", String(progress));
-          scene.style.setProperty("--hero-primary-x", `${split * -15}vw`);
-          scene.style.setProperty("--hero-accent-x", `${split * 12}vw`);
-          scene.style.setProperty(
-            "--hero-title-scale",
-            String(1 + split * 0.14),
-          );
-          scene.style.setProperty(
-            "--hero-title-opacity",
-            String(1 - titleFade),
-          );
-          scene.style.setProperty(
-            "--hero-details-opacity",
-            String(1 - detailsFade),
-          );
-          scene.style.setProperty(
-            "--hero-cue-opacity",
-            String(1 - clamp(progress / 0.14)),
-          );
-          return;
-        }
-
-        const rawProgress = clamp(
-          (window.innerHeight - rect.top) / (window.innerHeight * 0.62),
-        );
-        const progress = easeOut(rawProgress);
+        const travel = Math.max(rect.height - window.innerHeight, 1);
+        const progress = clamp(-rect.top / travel);
+        const split = easeOut(clamp((progress - 0.08) / 0.72));
+        const detailsFade = clamp((progress - 0.05) / 0.28);
+        const titleFade = clamp((progress - 0.76) / 0.24);
         scene.style.setProperty("--scene-progress", String(progress));
-        scene.style.setProperty("--scene-shift", `${(1 - progress) * 44}px`);
-        scene.style.setProperty("--scene-clip", `${(1 - progress) * 9}%`);
+        scene.style.setProperty("--hero-primary-x", `${split * -15}vw`);
+        scene.style.setProperty("--hero-accent-x", `${split * 12}vw`);
+        scene.style.setProperty("--hero-title-scale", String(1 + split * 0.14));
+        scene.style.setProperty("--hero-title-opacity", String(1 - titleFade));
         scene.style.setProperty(
-          "--scene-opacity",
-          String(0.35 + progress * 0.65),
+          "--hero-details-opacity",
+          String(1 - detailsFade),
+        );
+        scene.style.setProperty(
+          "--hero-cue-opacity",
+          String(1 - clamp(progress / 0.14)),
         );
       });
     };

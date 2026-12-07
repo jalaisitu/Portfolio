@@ -618,20 +618,16 @@ const entries = [
   ["Building things", "Construir coses", "Construir cosas"],
   ["Death Note", "Death Note", "Death Note"],
   ["Green", "El verd", "El verde"],
+  ["In short", "En poques paraules", "En pocas palabras"],
   [
-    "For recruiters in a hurry",
-    "Per a recruiters amb pressa",
-    "Para recruiters con prisa",
+    "Me, in a few lines of code.",
+    "Jo, en unes quantes línies de codi.",
+    "Yo, en unas pocas líneas de código.",
   ],
   [
-    "The 30-second version.",
-    "La versió de 30 segons.",
-    "La versión de 30 segundos.",
-  ],
-  [
-    "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.",
-    "No tens temps per fer scroll? Aquí em tens com un objecte de JavaScript. La versió llarga, amb el detall del que vaig fer jo i del que va fer l'equip, ve just després.",
-    "¿No tienes tiempo para hacer scroll? Aquí me tienes como un objeto de JavaScript. La versión larga, con el detalle de lo que hice yo y de lo que hizo el equipo, viene justo después.",
+    "A quick look at who I am. The details come right after.",
+    "Una ullada ràpida a qui soc. Els detalls venen just després.",
+    "Un vistazo rápido a quién soy. Los detalles vienen justo después.",
   ],
   ["Web development", "Desenvolupament web", "Desarrollo web"],
   ["Interfaces", "Interfícies", "Interfaces"],
@@ -1035,10 +1031,10 @@ export const translations = {
     "Started coding to find out how games are made.":
       "গেম কীভাবে বানানো হয় তা জানতে কোডিং শুরু করেছিলাম।",
     "Copy email": "ইমেইল কপি করুন",
-    "For recruiters in a hurry": "তাড়ায় থাকা রিক্রুটারদের জন্য",
-    "The 30-second version.": "৩০ সেকেন্ডের সংস্করণ।",
-    "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.":
-      "স্ক্রল করার সময় নেই? এই যে আমি, একটি JavaScript অবজেক্ট হিসেবে। লম্বা সংস্করণ, যেখানে আমি কী করেছি আর দল কী করেছে তার বিস্তারিত আছে, ঠিক এর পরেই।",
+    "In short": "সংক্ষেপে",
+    "Me, in a few lines of code.": "কয়েক লাইনের কোডে আমি।",
+    "A quick look at who I am. The details come right after.":
+      "আমি কে, তার এক ঝলক। বিস্তারিত ঠিক এর পরেই।",
     "Web development": "ওয়েব ডেভেলপমেন্ট",
     Interfaces: "ইন্টারফেস",
     "AI prototypes": "AI প্রোটোটাইপ",

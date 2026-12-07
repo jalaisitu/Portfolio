@@ -16,6 +16,10 @@
   background: var(--bg);
   font-synthesis: none;
   --page-progress: 0;
+  /* Motion tokens (Emil Kowalski's curves): ease-out for anything entering
+     or answering the pointer, ease-in-out for things moving on screen. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -370,12 +374,17 @@ nav a:hover,
   font-size: 15px;
   padding: 12px 18px;
   transition:
-    translate 0.25s,
-    box-shadow 0.25s;
+    translate 250ms var(--ease-out),
+    box-shadow 250ms ease,
+    scale 160ms var(--ease-out);
 }
-.button:hover {
-  translate: 0 -3px;
-  box-shadow: 0 8px 20px #0001;
+/* Touch screens fire a fake hover on tap, which would leave the button
+   lifted; only a real pointer gets the lift. */
+@media (hover: hover) and (pointer: fine) {
+  .button:hover {
+    translate: 0 -3px;
+    box-shadow: 0 8px 20px #0001;
+  }
 }
 .primary {
   background: var(--ink);
@@ -423,24 +432,13 @@ nav a:hover,
   inset: 0;
   background: var(--green);
   transform: translateX(-100%);
-  animation: scroll-cue 2.2s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+  animation: scroll-cue 2.2s var(--ease-in-out) infinite;
 }
 @keyframes scroll-cue {
   55%,
   100% {
     transform: translateX(100%);
   }
-}
-[data-scroll-scene="reveal"] {
-  transform: translate3d(0, var(--scene-shift, 0px), 0);
-  opacity: var(--scene-opacity, 1);
-  clip-path: inset(var(--scene-clip, 0%) 0 0 0 round 12px);
-  will-change: transform, opacity, clip-path;
-}
-[data-scroll-scene="reveal"]:focus-within {
-  transform: none;
-  opacity: 1;
-  clip-path: none;
 }
 .scroll-rail {
   position: fixed;
@@ -556,7 +554,7 @@ h2 em {
   border-color: color-mix(in srgb, var(--green) 35%, var(--line));
 }
 .card-views ~ [role="tabpanel"]:not([hidden]) {
-  animation: card-view-enter 260ms ease-out;
+  animation: card-view-enter 260ms var(--ease-out);
 }
 @keyframes card-view-enter {
   from {
@@ -715,7 +713,7 @@ h2 em {
   text-underline-offset: 4px;
 }
 .project-mode-panel:not([hidden]) {
-  animation: card-view-enter 280ms ease-out;
+  animation: card-view-enter 260ms var(--ease-out);
 }
 .project-source-heading {
   margin-bottom: 18px;
@@ -1133,6 +1131,20 @@ h2 em {
   .topbar[data-menu="open"] nav {
     display: flex;
   }
+  /* The panel grows out of the header instead of appearing from nowhere. */
+  @media (prefers-reduced-motion: no-preference) {
+    .topbar[data-menu="open"] nav {
+      transition:
+        opacity 200ms var(--ease-out),
+        translate 200ms var(--ease-out);
+    }
+    @starting-style {
+      .topbar[data-menu="open"] nav {
+        opacity: 0;
+        translate: 0 -8px;
+      }
+    }
+  }
   .topbar nav a {
     min-height: 48px;
     border-bottom: 1px solid var(--line);
@@ -1300,11 +1312,15 @@ h2 em {
   html {
     scroll-behavior: auto;
   }
+  /* Fewer, gentler animations, not none: movement goes, colour and
+     opacity changes stay because they explain what happened. */
   *,
   *:before,
   *:after {
     animation: none !important;
-    transition: none !important;
+    transition-property:
+      color, background-color, border-color, opacity !important;
+    transition-duration: 150ms !important;
   }
 }
 
@@ -1346,7 +1362,7 @@ h2 em {
   background: var(--green);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform 240ms var(--ease-out);
 }
 .topbar nav a:not(.nav-contact):hover::after,
 .topbar nav a:not(.nav-contact):focus-visible::after {
@@ -1465,9 +1481,13 @@ h2 em {
     translate 220ms ease;
 }
 .orbit-label:hover {
-  translate: 0 -3px;
   background: var(--ink);
   color: var(--bg);
+}
+@media (hover: hover) and (pointer: fine) {
+  .orbit-label:hover {
+    translate: 0 -3px;
+  }
 }
 .orbit-label-top {
   top: 0;
@@ -1489,7 +1509,7 @@ h2 em {
 }
 .project-item article {
   transition:
-    translate 280ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    translate 280ms var(--ease-out),
     box-shadow 280ms ease,
     background-color 260ms ease,
     border-color 260ms ease;
@@ -1503,7 +1523,7 @@ h2 em {
   .hero-intro,
   .hero-copy > .actions,
   .hero-proof {
-    animation: hero-detail-in 700ms both;
+    animation: hero-detail-in 700ms var(--ease-out) both;
   }
   .hero-intro {
     animation-delay: 100ms;
@@ -1654,7 +1674,7 @@ h2 em {
 .button span[aria-hidden="true"],
 .text-link span[aria-hidden="true"] {
   display: inline-block;
-  transition: translate 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: translate 220ms var(--ease-out);
 }
 .theme-toggle:active {
   scale: 0.95;
@@ -1662,11 +1682,11 @@ h2 em {
 
 @media (prefers-reduced-motion: no-preference) {
   .word-inner {
-    animation: word-rise 800ms cubic-bezier(0.16, 1, 0.3, 1) both;
-    animation-delay: calc(120ms + var(--i, 0) * 90ms);
+    animation: word-rise 800ms var(--ease-out) both;
+    animation-delay: calc(120ms + var(--i, 0) * 70ms);
   }
   .hero-scribble path {
-    animation: scribble 900ms cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+    animation: scribble 900ms var(--ease-in-out) 1.15s both;
   }
   .interests-track {
     animation: tape 40s linear infinite;
@@ -1679,12 +1699,14 @@ h2 em {
     animation-play-state: paused;
   }
   .theme-toggle {
-    transition: rotate 320ms cubic-bezier(0.16, 1, 0.3, 1);
+    transition:
+      rotate 320ms var(--ease-out),
+      scale 160ms var(--ease-out);
   }
   .tags li {
     transition:
-      translate 200ms cubic-bezier(0.16, 1, 0.3, 1),
-      rotate 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      translate 200ms var(--ease-out),
+      rotate 200ms var(--ease-out),
       color 200ms ease,
       border-color 200ms ease;
   }
@@ -1794,7 +1816,7 @@ body::after {
   );
 }
 
-/* The 30-second version: a code window floating in 3D, with a blurred copy
+/* "Me, in code": a code window floating in 3D, with a blurred copy
    behind it for depth. Lines type in once it reaches the screen. */
 .quick-facts {
   display: grid;
@@ -1840,7 +1862,10 @@ body::after {
     0 30px 60px -20px #0d1a1499,
     0 60px 120px -40px #0d1a1466;
   transform: rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
-  transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 500ms var(--ease-out);
+}
+.mock-stage:hover .mock-window {
+  transition-duration: 150ms;
 }
 .mock-bar {
   display: flex;
@@ -2190,7 +2215,7 @@ body::after {
     opacity: 0;
   }
   .flow[data-shown="true"] .flow-steps > li {
-    animation: flow-in 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation: flow-in 520ms var(--ease-out) both;
     animation-delay: calc(var(--step) * 260ms);
   }
   .flow[data-shown="true"] .flow-number {
@@ -2293,4 +2318,17 @@ p {
 }
 .quick-facts-copy .eyebrow {
   text-transform: uppercase;
+}
+
+/* Reveal: blocks below the fold wait hidden until they enter, then animate
+   in once (see Reveal.jsx). Matches the first keyframe, so there is no jump. */
+[data-reveal="pending"] {
+  opacity: 0;
+  translate: 0 20px;
+}
+@media print {
+  [data-reveal="pending"] {
+    opacity: 1;
+    translate: none;
+  }
 }

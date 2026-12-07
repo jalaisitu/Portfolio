@@ -651,6 +651,70 @@ const entries = [
     "color preferit: el verd (potser ja t'hi has fixat)",
     "color favorito: el verde (quizá ya te has dado cuenta)",
   ],
+  ["Featured project", "Projecte destacat", "Proyecto destacado"],
+  [
+    "Support tickets, sorted and answered, with a person reviewing every suggestion.",
+    "Tiquets de suport classificats i resposts, amb una persona que revisa cada suggeriment.",
+    "Tickets de soporte clasificados y respondidos, con una persona que revisa cada sugerencia.",
+  ],
+  ["How it works", "Com funciona", "Cómo funciona"],
+  [
+    "A support ticket arrives",
+    "Arriba un tiquet de suport",
+    "Llega un ticket de soporte",
+  ],
+  ["Classify the ticket", "Classificar el tiquet", "Clasificar el ticket"],
+  [
+    "Triage by type of request",
+    "Triatge segons el tipus de petició",
+    "Triaje según el tipo de solicitud",
+  ],
+  [
+    "Find similar past cases",
+    "Trobar casos anteriors semblants",
+    "Encontrar casos anteriores parecidos",
+  ],
+  [
+    "Retrieval from previous cases and documentation",
+    "Recuperació de casos anteriors i documentació",
+    "Recuperación de casos anteriores y documentación",
+  ],
+  [
+    "Draft a suggested answer",
+    "Redactar una resposta suggerida",
+    "Redactar una respuesta sugerida",
+  ],
+  [
+    "Generated with Azure OpenAI",
+    "Generada amb Azure OpenAI",
+    "Generada con Azure OpenAI",
+  ],
+  [
+    "An analyst reviews and edits it",
+    "Un analista la revisa i l'edita",
+    "Un analista la revisa y la edita",
+  ],
+  [
+    "Every suggestion can be edited",
+    "Cada suggeriment es pot editar",
+    "Cada sugerencia se puede editar",
+  ],
+  [
+    "Flow described in the team README.",
+    "Flux descrit al README de l'equip.",
+    "Flujo descrito en el README del equipo.",
+  ],
+  [
+    "Every project, with the full technical case",
+    "Tots els projectes, amb el cas tècnic complet",
+    "Todos los proyectos, con el caso técnico completo",
+  ],
+  [
+    "Started coding to find out how games are made.",
+    "Vaig començar a programar per descobrir com es fan els videojocs.",
+    "Empecé a programar para descubrir cómo se hacen los videojuegos.",
+  ],
+  ["Copy email", "Copia el correu", "Copiar email"],
   [
     "click to run (it opens your email)",
     "fes clic per executar-ho (obre el teu correu)",
@@ -951,6 +1015,26 @@ export const translations = {
     Presentations: "উপস্থাপনা",
     "Input validation": "ইনপুট যাচাই",
     "Data security": "ডেটা নিরাপত্তা",
+    "Featured project": "ফিচার্ড প্রজেক্ট",
+    "Support tickets, sorted and answered, with a person reviewing every suggestion.":
+      "সাপোর্ট টিকিট সাজানো ও উত্তর দেওয়া হয়, আর প্রতিটি পরামর্শ একজন মানুষ যাচাই করেন।",
+    "How it works": "কীভাবে কাজ করে",
+    "A support ticket arrives": "একটি সাপোর্ট টিকিট আসে",
+    "Classify the ticket": "টিকিটটি শ্রেণিবদ্ধ করা",
+    "Triage by type of request": "অনুরোধের ধরন অনুযায়ী বাছাই",
+    "Find similar past cases": "আগের মতো কেস খুঁজে বের করা",
+    "Retrieval from previous cases and documentation":
+      "আগের কেস ও ডকুমেন্টেশন থেকে তথ্য খোঁজা",
+    "Draft a suggested answer": "একটি প্রস্তাবিত উত্তর তৈরি করা",
+    "Generated with Azure OpenAI": "Azure OpenAI দিয়ে তৈরি",
+    "An analyst reviews and edits it": "একজন বিশ্লেষক সেটি যাচাই ও সম্পাদনা করেন",
+    "Every suggestion can be edited": "প্রতিটি পরামর্শ সম্পাদনা করা যায়",
+    "Flow described in the team README.": "দলের README-তে বর্ণিত প্রবাহ।",
+    "Every project, with the full technical case":
+      "সব প্রজেক্ট, পূর্ণ টেকনিক্যাল কেসসহ",
+    "Started coding to find out how games are made.":
+      "গেম কীভাবে বানানো হয় তা জানতে কোডিং শুরু করেছিলাম।",
+    "Copy email": "ইমেইল কপি করুন",
     "For recruiters in a hurry": "তাড়ায় থাকা রিক্রুটারদের জন্য",
     "The 30-second version.": "৩০ সেকেন্ডের সংস্করণ।",
     "No time to scroll? Here I am as a JavaScript object. The long version, with the details of what I did and what the team did, comes right after.":

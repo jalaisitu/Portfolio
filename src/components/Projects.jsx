@@ -1,7 +1,9 @@
 import React from "react";
 import { projects } from "../data/portfolio";
+import FeaturedProject from "./FeaturedProject";
 import ProjectCard from "./ProjectCard";
 import ProjectCarousel from "./ProjectCarousel";
+import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 import { useI18n } from "../i18n";
 
@@ -28,6 +30,12 @@ export default function Projects() {
           "What got built, what I did and what the team did. Each case keeps them apart.",
         )}
       />
+      <Reveal>
+        <FeaturedProject />
+      </Reveal>
+      <p className="carousel-intro">
+        {t("Every project, with the full technical case")}
+      </p>
       <ProjectCarousel>
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />

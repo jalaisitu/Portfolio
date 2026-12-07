@@ -15,11 +15,11 @@ export default function About() {
             <br />
             <em>{t("Always figuring things out.")}</em>
           </h2>
-          <p className="personal-note">
-            {t("Away from the screen: gym, running and hiking.")}
-            <br />
-            {t("And yes, I am a Death Note fan.")}
-          </p>
+          <ul className="fun-facts">
+            <li>{t("Started coding to find out how games are made.")}</li>
+            <li>{t("Away from the screen: gym, running and hiking.")}</li>
+            <li>{t("And yes, I am a Death Note fan.")}</li>
+          </ul>
           <div className="about-orbit" aria-hidden="true">
             <span className="orbit-ring orbit-ring-outer" />
             <span className="orbit-ring orbit-ring-inner" />

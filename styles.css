@@ -937,12 +937,6 @@ h2 em {
   font-size: clamp(40px, 4.5vw, 60px);
   margin-top: 22px;
 }
-.personal-note {
-  font-size: 14px;
-  line-height: 1.8;
-  margin-top: 28px;
-  max-width: 370px;
-}
 .about-copy p {
   font-size: 16px;
   line-height: 1.85;
@@ -1245,7 +1239,7 @@ h2 em {
   .about-copy .lead {
     font-size: 24px;
   }
-  .personal-note {
+  .fun-facts {
     margin-top: 20px;
   }
   .skills-grid {
@@ -2015,4 +2009,288 @@ body::after {
     text-indent: -4ch;
     white-space: pre-wrap;
   }
+}
+
+/* Featured project: one case told in full, with a small diagram of how the
+   team's system works. Steps light up once when the diagram is seen. */
+.featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+  margin-bottom: 44px;
+  padding: clamp(24px, 3.5vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--concept-surface);
+}
+.featured-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.featured-badge {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+}
+.featured h3 {
+  margin-top: 18px;
+  font-family: var(--serif);
+  font-size: clamp(34px, 4vw, 52px);
+  letter-spacing: -0.04em;
+}
+.featured-tagline {
+  margin: 10px 0 16px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(19px, 1.8vw, 23px);
+  font-style: italic;
+  line-height: 1.4;
+}
+:lang(bn) .featured-tagline {
+  font-style: normal;
+}
+.featured-copy > p:not([class]) {
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.featured-role {
+  max-width: 520px;
+  margin: 20px 0 12px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.featured-role strong {
+  display: block;
+  color: var(--ink);
+}
+.flow {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #ffffff1f;
+  border-radius: 12px;
+  background: #15271e;
+  color: #dfe6d3;
+  box-shadow: 0 24px 50px -24px #0d1a1499;
+}
+.flow-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ffffff14;
+  background: #1c3126;
+}
+.flow-bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffffff2e;
+}
+.flow-bar span:first-child {
+  background: #c2d8a9;
+}
+.flow-bar p {
+  margin-left: 10px;
+  color: #a9b8a3;
+  font:
+    12px/1 ui-monospace,
+    "SF Mono",
+    Menlo,
+    Consolas,
+    monospace;
+}
+.flow-steps {
+  display: grid;
+  gap: 22px;
+  margin: 0;
+  padding: 22px;
+  list-style: none;
+  counter-reset: none;
+}
+.flow-input {
+  justify-self: end;
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px 12px 4px 12px;
+  background: #c2d8a9;
+  color: #15271e;
+  font-size: 14px;
+  font-weight: 600;
+}
+.flow-step {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border: 1px solid #ffffff1a;
+  border-radius: 10px;
+  background: #1a3025;
+}
+/* A short connector between consecutive boxes. */
+.flow-steps > li + li::before {
+  position: absolute;
+  top: -22px;
+  left: 30px;
+  width: 1px;
+  height: 22px;
+  background: #c2d8a959;
+  content: "";
+}
+.flow-input + .flow-step::before {
+  left: auto;
+  right: 40px;
+}
+.flow-number {
+  flex: 0 0 auto;
+  min-width: 32px;
+  padding: 3px 0;
+  border-radius: 6px;
+  background: #c2d8a91f;
+  color: #c2d8a9;
+  font:
+    600 12px/1.4 ui-monospace,
+    "SF Mono",
+    Menlo,
+    Consolas,
+    monospace;
+  text-align: center;
+}
+.flow-step strong {
+  display: block;
+  color: #f2f1df;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.flow-step small {
+  display: block;
+  margin-top: 2px;
+  color: #a9b8a3;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.flow figcaption {
+  padding: 0 22px 18px;
+  color: #93a48f;
+  font-size: 12px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flow[data-shown="false"] .flow-steps > li {
+    opacity: 0;
+  }
+  .flow[data-shown="true"] .flow-steps > li {
+    animation: flow-in 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--step) * 260ms);
+  }
+  .flow[data-shown="true"] .flow-number {
+    animation: flow-pulse 700ms ease-out both;
+    animation-delay: calc(var(--step) * 260ms + 200ms);
+  }
+}
+@keyframes flow-in {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
+@keyframes flow-pulse {
+  40% {
+    background: #c2d8a9;
+    color: #15271e;
+  }
+}
+.carousel-intro {
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* About: three short facts instead of a paragraph. */
+.fun-facts {
+  display: grid;
+  gap: 10px;
+  max-width: 380px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.fun-facts li {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.fun-facts li::before {
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--green);
+  content: "";
+  rotate: 45deg;
+  translate: 0 -2px;
+}
+
+/* Contact: copy the address without leaving the page. */
+.email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  margin-top: 18px;
+}
+.contact-inner .email-row .email-note {
+  margin-top: 0;
+}
+.copy-email {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid #dbe5cd66;
+  border-radius: 6px;
+  background: transparent;
+  color: #eef0df;
+  font-size: 13px;
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+.copy-email:hover {
+  border-color: #eef0df;
+  background: #eef0df1a;
+}
+.copy-email:focus-visible {
+  outline: 2px solid #eef0df;
+  outline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .featured {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (pointer: coarse) {
+  .copy-email {
+    min-height: 44px;
+  }
+}
+
+/* Body copy: avoid a single word stranded on the last line. */
+p {
+  text-wrap: pretty;
+}
+.quick-facts-copy .eyebrow {
+  text-transform: uppercase;
 }

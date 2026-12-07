@@ -36,11 +36,11 @@ export default function Hero() {
             <Words text="Jalal Hazi Miah" />
           </span>
           <span className="hero-title-line hero-title-primary">
-            <Words text={t("Frontend development.")} start={3} />
+            <Words text={t("Full stack developer.")} start={3} />
           </span>
           <span className="hero-title-line hero-title-accent">
             <em>
-              <Words text={t("Ideas that work.")} start={5} />
+              <Words text={t("Ideas that work.")} start={6} />
             </em>
             <svg
               className="hero-scribble"

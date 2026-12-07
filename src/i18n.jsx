@@ -20,12 +20,12 @@ export function I18nProvider({ children }) {
     document.documentElement.lang = language;
     document.title =
       language === "en"
-        ? "Jalal Hazi Miah — Frontend development · React and JavaScript"
+        ? "Jalal Hazi Miah — Full stack developer | CS student"
         : language === "ca"
-          ? "Jalal Hazi Miah — Desenvolupament frontend · React i JavaScript"
+          ? "Jalal Hazi Miah — Desenvolupador full stack | Estudiant d'informàtica"
           : language === "es"
-            ? "Jalal Hazi Miah — Desarrollo frontend · React y JavaScript"
-            : "জালাল হাজি মিয়া — ফ্রন্টএন্ড ডেভেলপমেন্ট · React ও JavaScript";
+            ? "Jalal Hazi Miah — Desarrollador full stack | Estudiante de informática"
+            : "জালাল হাজি মিয়া — ফুল স্ট্যাক ডেভেলপার | কম্পিউটার সায়েন্সের ছাত্র";
   }, [language]);
 
   function changeLanguage(next) {

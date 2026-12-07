@@ -42,7 +42,7 @@ function Portfolio() {
         <p>
           <span translate="no">Jalal Hazi Miah</span>
           <br />
-          {t("Frontend development")} · Barcelona
+          {t("Full stack developer | CS student")}
         </p>
         <a href="#main">{t("Back to top")} ↑</a>
       </footer>

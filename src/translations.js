@@ -14,9 +14,14 @@ const entries = [
   ["Switch to light theme", "Canvia al tema clar", "Cambiar al tema claro"],
   ["Switch to dark theme", "Canvia al tema fosc", "Cambiar al tema oscuro"],
   [
-    "Frontend development.",
-    "Desenvolupament frontend.",
-    "Desarrollo frontend.",
+    "Full stack developer.",
+    "Desenvolupador full stack.",
+    "Desarrollador full stack.",
+  ],
+  [
+    "Full stack developer | CS student",
+    "Desenvolupador full stack | Estudiant d'informàtica",
+    "Desarrollador full stack | Estudiante de informática",
   ],
   ["Ideas that work.", "Idees que funcionen.", "Ideas que funcionan."],
   [
@@ -732,7 +737,9 @@ export const translations = {
     Language: "ভাষা",
     "Switch to light theme": "লাইট থিমে যান",
     "Switch to dark theme": "ডার্ক থিমে যান",
-    "Frontend development.": "ফ্রন্টএন্ড ডেভেলপমেন্ট।",
+    "Full stack developer.": "ফুল স্ট্যাক ডেভেলপার।",
+    "Full stack developer | CS student":
+      "ফুল স্ট্যাক ডেভেলপার | কম্পিউটার সায়েন্সের ছাত্র",
     "Ideas that work.": "কাজের ধারণা।",
     "I'm a web development student in Barcelona. I like building interfaces with JavaScript and React, and poking around AI with small prototypes.":
       "আমি বার্সেলোনায় ওয়েব ডেভেলপমেন্ট পড়ছি। JavaScript আর React দিয়ে ইন্টারফেস বানাতে আমার ভালো লাগে, আর ছোট ছোট প্রোটোটাইপ দিয়ে AI নিয়ে নাড়াচাড়া করি।",

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useI18n } from "../i18n";
+import StableLabel from "./StableLabel";
 
 const tokenPattern =
   /(\/\/.*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b(?:const|let|function|return|await|async|import|from|try|catch|new)\b|\b\d+\b)/g;
@@ -56,13 +57,16 @@ export default function CodeViewer({ snippet }) {
           <span className="code-language">{snippet.language}</span>
         </div>
         <button type="button" onClick={copy} className="copy-snippet">
-          {t(
-            copyState === "copied"
-              ? "Copied!"
-              : copyState === "failed"
-                ? "Copy failed"
-                : "Copy snippet",
-          )}
+          <StableLabel
+            labels={[t("Copy snippet"), t("Copied!"), t("Copy failed")]}
+            current={t(
+              copyState === "copied"
+                ? "Copied!"
+                : copyState === "failed"
+                  ? "Copy failed"
+                  : "Copy snippet",
+            )}
+          />
         </button>
       </div>
       <p className="code-status">{t(snippet.status)}</p>

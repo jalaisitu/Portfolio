@@ -48,21 +48,27 @@ export default function CardViews({ conceptId, name, heading, children }) {
         ))}
       </div>
       {heading}
-      <div
-        role="tabpanel"
-        id={`${id}-panel-0`}
-        aria-labelledby={`${id}-tab-0`}
-        hidden={selected !== 0}
-      >
-        {children}
-      </div>
-      <div
-        role="tabpanel"
-        id={`${id}-panel-1`}
-        aria-labelledby={`${id}-tab-1`}
-        hidden={selected !== 1}
-      >
-        <ConceptPreview id={conceptId} />
+      {/* Both views share one grid cell, so the card keeps the height of the
+          taller one and switching views never moves the page below. */}
+      <div className="card-view-panels">
+        <div
+          role="tabpanel"
+          id={`${id}-panel-0`}
+          aria-labelledby={`${id}-tab-0`}
+          data-active={selected === 0}
+          inert={selected !== 0}
+        >
+          {children}
+        </div>
+        <div
+          role="tabpanel"
+          id={`${id}-panel-1`}
+          aria-labelledby={`${id}-tab-1`}
+          data-active={selected === 1}
+          inert={selected !== 1}
+        >
+          <ConceptPreview id={conceptId} />
+        </div>
       </div>
     </>
   );

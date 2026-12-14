@@ -547,13 +547,23 @@ h2 em {
 }
 .project-item
   article:has(
-    .project-mode-panel:not([hidden]) .card-views[data-view="concept"]
+    .project-mode-panel[data-active="true"] .card-views[data-view="concept"]
   ),
 .cyber-card:has(.card-views[data-view="concept"]) {
   background-color: var(--concept-surface);
   border-color: color-mix(in srgb, var(--green) 35%, var(--line));
 }
-.card-views ~ [role="tabpanel"]:not([hidden]) {
+.card-view-panels {
+  display: grid;
+}
+.card-view-panels > [role="tabpanel"] {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.card-view-panels > [data-active="false"] {
+  visibility: hidden;
+}
+.card-view-panels > [data-active="true"] {
   animation: card-view-enter 260ms var(--ease-out);
 }
 @keyframes card-view-enter {
@@ -712,7 +722,19 @@ h2 em {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.project-mode-panel:not([hidden]) {
+.project-mode-panels {
+  display: grid;
+}
+.project-mode-panels > .project-mode-panel {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+/* The inactive panel still takes up space but is invisible and out of the
+   accessibility tree, the same way hidden would remove it. */
+.project-mode-panel[data-active="false"] {
+  visibility: hidden;
+}
+.project-mode-panel[data-active="true"] {
   animation: card-view-enter 260ms var(--ease-out);
 }
 .project-source-heading {
@@ -2331,4 +2353,15 @@ p {
     opacity: 1;
     translate: none;
   }
+}
+
+/* Copy buttons keep the width of their longest label (see StableLabel). */
+.stable-label {
+  display: inline-grid;
+}
+.stable-label > span {
+  grid-area: 1 / 1;
+}
+.stable-label > span[data-current="false"] {
+  visibility: hidden;
 }

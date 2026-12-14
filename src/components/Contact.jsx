@@ -3,6 +3,7 @@ import { profile } from "../data/portfolio";
 import Reveal from "./Reveal";
 import CodeRain from "./CodeRain";
 import { useI18n } from "../i18n";
+import StableLabel from "./StableLabel";
 
 export default function Contact() {
   const { t } = useI18n();
@@ -64,13 +65,16 @@ export default function Contact() {
               {profile.email}
             </a>
             <button type="button" className="copy-email" onClick={copyEmail}>
-              {t(
-                copyState === "copied"
-                  ? "Copied!"
-                  : copyState === "failed"
-                    ? "Copy failed"
-                    : "Copy email",
-              )}
+              <StableLabel
+                labels={[t("Copy email"), t("Copied!"), t("Copy failed")]}
+                current={t(
+                  copyState === "copied"
+                    ? "Copied!"
+                    : copyState === "failed"
+                      ? "Copy failed"
+                      : "Copy email",
+                )}
+              />
             </button>
             <span className="sr-only" aria-live="polite">
               {copyState === "copied" ? t("Copied!") : ""}

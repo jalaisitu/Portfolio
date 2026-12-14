@@ -130,14 +130,18 @@ export default function ProjectCard({ project }) {
                       <dt>{t("Implementation and decisions")}</dt>
                       <dd>{t(project.decisions)}</dd>
                     </div>
-                    <div>
-                      <dt>{t("Verifiable result")}</dt>
-                      <dd>{t(project.result)}</dd>
-                    </div>
-                    <div>
-                      <dt>{t("Scope and limitations")}</dt>
-                      <dd>{t(project.limitation)}</dd>
-                    </div>
+                    {project.result && (
+                      <div>
+                        <dt>{t("Verifiable result")}</dt>
+                        <dd>{t(project.result)}</dd>
+                      </div>
+                    )}
+                    {project.limitation && (
+                      <div>
+                        <dt>{t("Scope and limitations")}</dt>
+                        <dd>{t(project.limitation)}</dd>
+                      </div>
+                    )}
                   </dl>
                 </details>
               </CardViews>

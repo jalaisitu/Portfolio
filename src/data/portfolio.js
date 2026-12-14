@@ -44,10 +44,6 @@ export const projects = [
     role: "I wrote the coordinator tools: explaining why an appointment is where it is, suggesting what to relax when a test has no free slot, the participant's easy-read itinerary with calendar export, the data importer and the local web interface. I also compared Hilván with booking each test in the first free slot and worked on the demo app.",
     decisions:
       "Protocols are described as data, so a second study can share equipment with the first. A separate verifier, which does not reuse the solver's model, checks every proposal and blocks the ones that break a rule.",
-    result:
-      "According to the project README, on the two synthetic demo studies Hilván schedules the same 554 appointments for 14 participants as booking the first free slot, with 0 rule violations, 54 fewer hospital days (221 → 167) and 35.4 fewer hours of waiting between tests.",
-    limitation:
-      "The data is synthetic and the demo runs locally. It is a hackathon prototype for the Hospital de Sant Pau challenge, not a system in use at a hospital.",
     evidence: {
       label: "Code and documentation",
       url: "https://github.com/sOdreams/maratox-scheduler",

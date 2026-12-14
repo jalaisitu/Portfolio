@@ -1,4 +1,26 @@
 export const concepts = {
+  hilvan: {
+    label: "Sample incident",
+    prompt: "“The PET scanner is out of service.”",
+    steps: [
+      {
+        control: "Move the least",
+        result: "9 appointments change",
+        detail: "Participants come 4 more days in total.",
+      },
+      {
+        control: "Fewer hospital days",
+        result: "51 appointments change",
+        detail: "Participants save 1 day of travelling to the hospital.",
+      },
+      {
+        control: "Approve",
+        result: "Coordination decides",
+        detail:
+          "The verifier blocks proposals that break the protocol. A person chooses which one to apply.",
+      },
+    ],
+  },
   support: {
     label: "Sample ticket",
     prompt: "“I can’t sign in to my account.”",

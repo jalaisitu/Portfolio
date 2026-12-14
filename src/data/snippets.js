@@ -1,6 +1,26 @@
-// Only the portfolio excerpt is copied from this repository. The classifier
+// The portfolio and Hilván excerpts are copied from their repositories. The classifier
 // example illustrates the documented approach until its original code is shared.
 export const snippets = {
+  hilvan: {
+    filename: "src/maratox/relax.py",
+    language: "Python",
+    status: "Shortened excerpt from the team repository · code I wrote",
+    url: "https://github.com/sOdreams/maratox-scheduler/blob/main/src/maratox/relax.py",
+    code: `# Try each relaxation on its own and keep the ones that open a slot.
+found = []
+for text, apply in options:
+    copy = inst.model_copy(deep=True)
+    apply(copy)
+    sl = _first_slot(copy, pid, test, sched, now_min)
+    if sl.free:
+        found.append(f"Si {text}, habría hueco libre en el plan (p. ej. {sl.free}).")
+    elif sl.first and sl.occupied_only:
+        found.append(f"Si {text}, coincidiría la disponibilidad (p. ej. {sl.first}), "
+                     "pero esos huecos ya están ocupados en el plan.")
+if not found:
+    found.append("Ninguna relajación aislada basta: hacen falta varios cambios a la vez.")
+return found`,
+  },
   portfolio: {
     filename: "src/hooks/useTheme.js",
     language: "JavaScript · React",

@@ -3,6 +3,83 @@ import { profile } from "./data/portfolio";
 // English is the source copy. Each entry is [English, Catalan, Spanish].
 // Product names and technical terms without an entry remain unchanged.
 const entries = [
+  [
+    "Team project · bitsxLaMarató 2026",
+    "Projecte en equip · bitsxLaMarató 2026",
+    "Proyecto en equipo · bitsxLaMarató 2026",
+  ],
+  [
+    "A clinical trial scheduler that proposes changes when something goes wrong and checks every proposal against the protocol before a person approves it.",
+    "Un planificador d'assajos clínics que proposa canvis quan alguna cosa falla i comprova cada proposta amb el protocol abans que una persona l'aprovi.",
+    "Un planificador de ensayos clínicos que propone cambios cuando algo falla y comprueba cada propuesta con el protocolo antes de que una persona la apruebe.",
+  ],
+  ["Optimisation", "Optimització", "Optimización"],
+  [
+    "A clinical trial has to fit many visits, tests and shared equipment into strict protocol windows. When a scanner breaks down or a participant cannot come, reorganising the schedule by hand is slow and error-prone.",
+    "Un assaig clínic ha d'encaixar moltes visites, proves i equips compartits dins de finestres estrictes del protocol. Quan s'avaria un escàner o un participant no pot venir, reorganitzar l'agenda a mà és lent i propens a errors.",
+    "Un ensayo clínico tiene que encajar muchas visitas, pruebas y equipos compartidos dentro de ventanas estrictas del protocolo. Cuando se avería un escáner o un participante no puede venir, reorganizar la agenda a mano es lento y propenso a errores.",
+  ],
+  [
+    "Hilván builds the schedule with a CP-SAT solver and, for each incident, proposes alternatives that show which appointments would move and how many extra days participants would have to come. The coordination team decides which one to apply.",
+    "Hilván construeix l'agenda amb un solucionador CP-SAT i, per a cada imprevist, proposa alternatives que mostren quines cites es mourien i quants dies més haurien de venir els participants. L'equip de coordinació decideix quina aplicar.",
+    "Hilván construye la agenda con un solucionador CP-SAT y, para cada imprevisto, propone alternativas que muestran qué citas se moverían y cuántos días más tendrían que venir los participantes. El equipo de coordinación decide cuál aplicar.",
+  ],
+  [
+    "I wrote the coordinator tools: explaining why an appointment is where it is, suggesting what to relax when a test has no free slot, the participant's easy-read itinerary with calendar export, the data importer and the local web interface. I also compared Hilván with booking each test in the first free slot and worked on the demo app.",
+    "Vaig escriure les eines de coordinació: explicar per què una cita és on és, suggerir què relaxar quan una prova no té cap forat lliure, l'itinerari del participant en lectura fàcil amb exportació al calendari, l'importador de dades i la interfície web local. També vaig comparar Hilván amb reservar cada prova al primer forat lliure i vaig treballar en l'aplicació de la demo.",
+    "Escribí las herramientas de coordinación: explicar por qué una cita está donde está, sugerir qué relajar cuando una prueba no tiene hueco libre, el itinerario del participante en lectura fácil con exportación al calendario, el importador de datos y la interfaz web local. También comparé Hilván con reservar cada prueba en el primer hueco libre y trabajé en la aplicación de la demo.",
+  ],
+  [
+    "Protocols are described as data, so a second study can share equipment with the first. A separate verifier, which does not reuse the solver's model, checks every proposal and blocks the ones that break a rule.",
+    "Els protocols es descriuen com a dades, de manera que un segon estudi pot compartir equips amb el primer. Un verificador separat, que no reutilitza el model del solucionador, revisa cada proposta i bloqueja les que incompleixen alguna regla.",
+    "Los protocolos se describen como datos, así que un segundo estudio puede compartir equipos con el primero. Un verificador separado, que no reutiliza el modelo del solucionador, revisa cada propuesta y bloquea las que incumplen alguna regla.",
+  ],
+  [
+    "According to the project README, on the two synthetic demo studies Hilván schedules the same 554 appointments for 14 participants as booking the first free slot, with 0 rule violations, 54 fewer hospital days (221 → 167) and 35.4 fewer hours of waiting between tests.",
+    "Segons el README del projecte, en els dos estudis sintètics de la demo Hilván programa les mateixes 554 cites per a 14 participants que reservar el primer forat lliure, amb 0 infraccions, 54 dies menys a l'hospital (221 → 167) i 35,4 hores menys d'espera entre proves.",
+    "Según el README del proyecto, en los dos estudios sintéticos de la demo Hilván programa las mismas 554 citas para 14 participantes que reservar el primer hueco libre, con 0 infracciones, 54 días menos en el hospital (221 → 167) y 35,4 horas menos de espera entre pruebas.",
+  ],
+  [
+    "The data is synthetic and the demo runs locally. It is a hackathon prototype for the Hospital de Sant Pau challenge, not a system in use at a hospital.",
+    "Les dades són sintètiques i la demo funciona en local. És un prototip de hackató per al repte de l'Hospital de Sant Pau, no un sistema en ús en cap hospital.",
+    "Los datos son sintéticos y la demo funciona en local. Es un prototipo de hackatón para el reto del Hospital de Sant Pau, no un sistema en uso en ningún hospital.",
+  ],
+  ["Sample incident", "Imprevist d'exemple", "Imprevisto de ejemplo"],
+  [
+    "“The PET scanner is out of service.”",
+    "«L'escàner PET està fora de servei.»",
+    "«El escáner PET está fuera de servicio.»",
+  ],
+  ["Move the least", "Moure el mínim", "Mover lo mínimo"],
+  ["9 appointments change", "Canvien 9 cites", "Cambian 9 citas"],
+  [
+    "Participants come 4 more days in total.",
+    "En total, els participants vénen 4 dies més.",
+    "En total, los participantes vienen 4 días más.",
+  ],
+  [
+    "Fewer hospital days",
+    "Menys dies a l'hospital",
+    "Menos días en el hospital",
+  ],
+  ["51 appointments change", "Canvien 51 cites", "Cambian 51 citas"],
+  [
+    "Participants save 1 day of travelling to the hospital.",
+    "Els participants s'estalvien 1 dia d'anar a l'hospital.",
+    "Los participantes se ahorran 1 día de ir al hospital.",
+  ],
+  ["Approve", "Aprovar", "Aprobar"],
+  ["Coordination decides", "Coordinació decideix", "Coordinación decide"],
+  [
+    "The verifier blocks proposals that break the protocol. A person chooses which one to apply.",
+    "El verificador bloqueja les propostes que incompleixen el protocol. Una persona tria quina aplicar.",
+    "El verificador bloquea las propuestas que incumplen el protocolo. Una persona elige cuál aplicar.",
+  ],
+  [
+    "Shortened excerpt from the team repository · code I wrote",
+    "Fragment escurçat del repositori de l'equip · codi que vaig escriure jo",
+    "Fragmento acortado del repositorio del equipo · código que escribí yo",
+  ],
   ["Skip to content", "Ves al contingut", "Ir al contenido"],
   ["Back to top", "Torna a dalt", "Volver arriba"],
   ["Main navigation", "Navegació principal", "Navegación principal"],
@@ -1050,5 +1127,37 @@ export const translations = {
     "favourite colour: green (you may have noticed)":
       "প্রিয় রং: সবুজ (হয়তো আগেই খেয়াল করেছেন)",
     "click to run (it opens your email)": "চালাতে ক্লিক করুন (আপনার ইমেইল খুলবে)",
+    "Team project · bitsxLaMarató 2026": "দলগত প্রজেক্ট · bitsxLaMarató 2026",
+    "A clinical trial scheduler that proposes changes when something goes wrong and checks every proposal against the protocol before a person approves it.":
+      "একটি ক্লিনিক্যাল ট্রায়াল শিডিউলার, যা কিছু ভুল হলে পরিবর্তনের প্রস্তাব দেয় এবং কোনো মানুষ অনুমোদন দেওয়ার আগে প্রতিটি প্রস্তাব প্রোটোকলের সঙ্গে মিলিয়ে দেখে।",
+    Optimisation: "অপ্টিমাইজেশন",
+    "A clinical trial has to fit many visits, tests and shared equipment into strict protocol windows. When a scanner breaks down or a participant cannot come, reorganising the schedule by hand is slow and error-prone.":
+      "একটি ক্লিনিক্যাল ট্রায়ালে অনেক ভিজিট, পরীক্ষা আর ভাগ করা যন্ত্রপাতি প্রোটোকলের কড়া সময়সীমার মধ্যে মেলাতে হয়। কোনো স্ক্যানার নষ্ট হলে বা কোনো অংশগ্রহণকারী আসতে না পারলে হাতে সময়সূচি নতুন করে সাজানো ধীর এবং ভুলপ্রবণ।",
+    "Hilván builds the schedule with a CP-SAT solver and, for each incident, proposes alternatives that show which appointments would move and how many extra days participants would have to come. The coordination team decides which one to apply.":
+      "Hilván একটি CP-SAT সলভার দিয়ে সময়সূচি তৈরি করে এবং প্রতিটি অপ্রত্যাশিত ঘটনার জন্য বিকল্প প্রস্তাব দেয়, যেখানে দেখা যায় কোন অ্যাপয়েন্টমেন্ট সরবে আর অংশগ্রহণকারীদের কত দিন বেশি আসতে হবে। কোনটি প্রয়োগ হবে, তা ঠিক করে সমন্বয় দল।",
+    "I wrote the coordinator tools: explaining why an appointment is where it is, suggesting what to relax when a test has no free slot, the participant's easy-read itinerary with calendar export, the data importer and the local web interface. I also compared Hilván with booking each test in the first free slot and worked on the demo app.":
+      "আমি সমন্বয়ের টুলগুলো লিখেছি: কোনো অ্যাপয়েন্টমেন্ট কেন সেখানে আছে তার ব্যাখ্যা, কোনো পরীক্ষার ফাঁকা সময় না থাকলে কী শিথিল করা যায় তার পরামর্শ, ক্যালেন্ডারে এক্সপোর্টসহ অংশগ্রহণকারীর সহজপাঠ্য সূচি, ডেটা ইমপোর্টার এবং লোকাল ওয়েব ইন্টারফেস। এ ছাড়া প্রতিটি পরীক্ষা প্রথম ফাঁকা সময়ে বুক করার সঙ্গে Hilván-এর তুলনা করেছি এবং ডেমো অ্যাপে কাজ করেছি।",
+    "Protocols are described as data, so a second study can share equipment with the first. A separate verifier, which does not reuse the solver's model, checks every proposal and blocks the ones that break a rule.":
+      "প্রোটোকলগুলো ডেটা হিসেবে বর্ণনা করা হয়, তাই দ্বিতীয় একটি স্টাডি প্রথমটির সঙ্গে যন্ত্রপাতি ভাগ করতে পারে। একটি আলাদা ভেরিফায়ার, যা সলভারের মডেল ব্যবহার করে না, প্রতিটি প্রস্তাব যাচাই করে এবং কোনো নিয়ম ভাঙলে তা আটকে দেয়।",
+    "According to the project README, on the two synthetic demo studies Hilván schedules the same 554 appointments for 14 participants as booking the first free slot, with 0 rule violations, 54 fewer hospital days (221 → 167) and 35.4 fewer hours of waiting between tests.":
+      "প্রজেক্টের README অনুযায়ী, ডেমোর দুটি কৃত্রিম স্টাডিতে Hilván প্রথম ফাঁকা সময়ে বুক করার মতোই ১৪ জন অংশগ্রহণকারীর ৫৫৪টি অ্যাপয়েন্টমেন্ট নির্ধারণ করে, তবে ০টি নিয়মভঙ্গ, হাসপাতালে ৫৪ দিন কম (২২১ → ১৬৭) এবং পরীক্ষার মাঝে ৩৫.৪ ঘণ্টা কম অপেক্ষা নিয়ে।",
+    "The data is synthetic and the demo runs locally. It is a hackathon prototype for the Hospital de Sant Pau challenge, not a system in use at a hospital.":
+      "ডেটা কৃত্রিম এবং ডেমোটি লোকালি চলে। এটি Hospital de Sant Pau-এর চ্যালেঞ্জের জন্য একটি হ্যাকাথন প্রোটোটাইপ, কোনো হাসপাতালে ব্যবহৃত সিস্টেম নয়।",
+    "Sample incident": "উদাহরণ ঘটনা",
+    "“The PET scanner is out of service.”": "“PET স্ক্যানারটি অচল।”",
+    "Move the least": "সবচেয়ে কম সরানো",
+    "9 appointments change": "৯টি অ্যাপয়েন্টমেন্ট বদলায়",
+    "Participants come 4 more days in total.":
+      "মোট হিসেবে অংশগ্রহণকারীরা ৪ দিন বেশি আসেন।",
+    "Fewer hospital days": "হাসপাতালে কম দিন",
+    "51 appointments change": "৫১টি অ্যাপয়েন্টমেন্ট বদলায়",
+    "Participants save 1 day of travelling to the hospital.":
+      "অংশগ্রহণকারীদের হাসপাতালে যাওয়ার ১ দিন বাঁচে।",
+    Approve: "অনুমোদন",
+    "Coordination decides": "সমন্বয় দল সিদ্ধান্ত নেয়",
+    "The verifier blocks proposals that break the protocol. A person chooses which one to apply.":
+      "প্রোটোকল ভাঙে এমন প্রস্তাব ভেরিফায়ার আটকে দেয়। কোনটি প্রয়োগ হবে, তা একজন মানুষ বেছে নেন।",
+    "Shortened excerpt from the team repository · code I wrote":
+      "দলের রিপোজিটরি থেকে সংক্ষিপ্ত অংশ · কোডটি আমার লেখা",
   },
 };

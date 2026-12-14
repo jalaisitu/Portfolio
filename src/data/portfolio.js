@@ -134,6 +134,34 @@ export const labs = [
   },
 ];
 
+// Internship. Every line below is backed by the commit history of the
+// company's private repository (Oct 2026 onwards): only work by Jalal is
+// listed, the shared parts say so, and the AWS work is described as prepared,
+// because it is not switched on. The company is deliberately not named.
+export const experience = {
+  kind: "Internship",
+  role: "Full stack developer",
+  since: "October 2026",
+  place: "Barcelona",
+  team: "2 people",
+  work: [
+    "Built the mobile apps with React Native and Expo: bookings and session packs for clients, the agenda and clock-in with a location check for trainers, and arrivals for reception.",
+    "The staff web app and its server were a shared effort. My parts: the daily cash register, pending payments, stock, permission templates by role and support for several centres.",
+    "Prepared the AWS integration: Cognito sign-in for the apps, agenda alerts through SNS and a secure connection to a shared RDS database. It is ready in code but not switched on yet.",
+    "Wrote the script that moves clients, session packs, appointments and shifts from the gym's previous software. I also added encrypted backups, pre-deployment checks and automated tests.",
+  ],
+  tags: [
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Prisma",
+    "React Native",
+    "Expo",
+    "AWS",
+    "Docker",
+  ],
+};
+
 export const skills = [
   {
     number: "01",
@@ -145,7 +173,7 @@ export const skills = [
     number: "02",
     name: "Data and tools",
     text: "Tools used across AI prototypes, academic research and collaborative software projects.",
-    tags: ["Git", "Python", "SQL", "TensorFlow", "pandas", "NumPy"],
+    tags: ["Git", "AWS", "Python", "SQL", "TensorFlow", "pandas", "NumPy"],
   },
   {
     number: "03",

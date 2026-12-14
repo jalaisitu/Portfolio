@@ -33,6 +33,9 @@ export default function Header({ theme, toggleTheme }) {
         Jalal Hazi Miah
       </a>
       <nav id="site-menu" aria-label={t("Main navigation")}>
+        <a href="#experience" onClick={() => setMenuOpen(false)}>
+          {t("Experience")}
+        </a>
         <a href="#projects" onClick={() => setMenuOpen(false)}>
           {t("Projects")}
         </a>

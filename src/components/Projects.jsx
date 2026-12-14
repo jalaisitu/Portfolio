@@ -17,7 +17,7 @@ export default function Projects() {
     >
       <SectionHeading
         id="projects-title"
-        number="02"
+        number="03"
         label={t("PROJECTS AND EVIDENCE")}
         title={
           <>

@@ -15,7 +15,7 @@ export default function Cybersecurity() {
     >
       <SectionHeading
         id="cyber-title"
-        number="03"
+        number="04"
         label={t("CYBERSECURITY")}
         title={
           <>

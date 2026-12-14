@@ -14,7 +14,7 @@ export default function Skills() {
     >
       <SectionHeading
         id="skills-title"
-        number="04"
+        number="05"
         label={t("SKILLS")}
         title={
           <>

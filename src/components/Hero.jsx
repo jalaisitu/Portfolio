@@ -70,6 +70,7 @@ export default function Hero() {
           </a>
         </div>
         <div className="hero-proof" aria-label={t("Project experience")}>
+          <span>{t("Full stack internship")}</span>
           <span>React & JavaScript</span>
           <span>{t("Team prototypes")}</span>
           <span>{t("Security labs")}</span>

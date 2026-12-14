@@ -798,6 +798,62 @@ const entries = [
     "fes clic per executar-ho (obre el teu correu)",
     "haz clic para ejecutarlo (abre tu correo)",
   ],
+  ["Experience", "Experiència", "Experiencia"],
+  ["EXPERIENCE", "EXPERIÈNCIA", "EXPERIENCIA"],
+  ["From the classroom", "De l'aula", "Del aula"],
+  [
+    "to a real codebase.",
+    "a un projecte de veritat.",
+    "a un proyecto de verdad.",
+  ],
+  [
+    "My internship: management software for a gym, built by a team of two people.",
+    "Les meves pràctiques: programari de gestió per a un gimnàs, fet per un equip de dues persones.",
+    "Mis prácticas: software de gestión para un gimnasio, hecho por un equipo de dos personas.",
+  ],
+  ["Internship", "Pràctiques", "Prácticas"],
+  [
+    "Full stack developer",
+    "Desenvolupador full stack",
+    "Desarrollador full stack",
+  ],
+  ["Since", "Des de", "Desde"],
+  ["October 2026", "Octubre de 2026", "Octubre de 2026"],
+  ["Where", "On", "Dónde"],
+  ["Team", "Equip", "Equipo"],
+  ["2 people", "2 persones", "2 personas"],
+  ["INTERN", "EN PRÀCTIQUES", "EN PRÁCTICAS"],
+  ["What I did", "Què vaig fer", "Qué hice"],
+  [
+    "Full stack internship",
+    "Pràctiques full stack en empresa",
+    "Prácticas full stack en empresa",
+  ],
+  [
+    "Built the mobile apps with React Native and Expo: bookings and session packs for clients, the agenda and clock-in with a location check for trainers, and arrivals for reception.",
+    "Vaig fer les apps mòbils amb React Native i Expo: reserves i bons de sessions per als clients, l'agenda i el fitxatge amb comprovació d'ubicació per als entrenadors, i les arribades per a recepció.",
+    "Hice las apps móviles con React Native y Expo: reservas y bonos de sesiones para los clientes, la agenda y el fichaje con comprobación de ubicación para los entrenadores, y las llegadas para recepción.",
+  ],
+  [
+    "The staff web app and its server were a shared effort. My parts: the daily cash register, pending payments, stock, permission templates by role and support for several centres.",
+    "L'app web del personal i el seu servidor els vam fer a mitges. Les meves parts: la caixa diària, els pagaments pendents, l'estoc, les plantilles de permisos per rol i el suport per a diversos centres.",
+    "La web del personal y su servidor los hicimos a medias. Mis partes: la caja diaria, los pagos pendientes, el stock, las plantillas de permisos por rol y el soporte para varios centros.",
+  ],
+  [
+    "Prepared the AWS integration: Cognito sign-in for the apps, agenda alerts through SNS and a secure connection to a shared RDS database. It is ready in code but not switched on yet.",
+    "Vaig preparar la integració amb AWS: inici de sessió amb Cognito per a les apps, avisos de l'agenda amb SNS i una connexió segura a una base de dades RDS compartida. Està llesta al codi, però encara no s'ha activat.",
+    "Preparé la integración con AWS: inicio de sesión con Cognito para las apps, avisos de la agenda con SNS y una conexión segura a una base de datos RDS compartida. Está lista en el código, pero todavía no se ha activado.",
+  ],
+  [
+    "Wrote the script that moves clients, session packs, appointments and shifts from the gym's previous software. I also added encrypted backups, pre-deployment checks and automated tests.",
+    "Vaig escriure l'script que passa clients, bons de sessions, cites i torns des del programa anterior del gimnàs. També vaig afegir còpies de seguretat xifrades, comprovacions prèvies al desplegament i proves automàtiques.",
+    "Escribí el script que pasa clientes, bonos de sesiones, citas y turnos desde el programa anterior del gimnasio. También añadí copias de seguridad cifradas, comprobaciones previas al despliegue y pruebas automáticas.",
+  ],
+  [
+    "Psst: the code is private and belongs to the company, so there is no public link.",
+    "Psst: el codi és privat i és de l'empresa, així que no hi ha cap enllaç públic.",
+    "Psst: el código es privado y es de la empresa, así que no hay enlace público.",
+  ],
 ];
 
 export const translations = {
@@ -1159,5 +1215,31 @@ export const translations = {
       "প্রোটোকল ভাঙে এমন প্রস্তাব ভেরিফায়ার আটকে দেয়। কোনটি প্রয়োগ হবে, তা একজন মানুষ বেছে নেন।",
     "Shortened excerpt from the team repository · code I wrote":
       "দলের রিপোজিটরি থেকে সংক্ষিপ্ত অংশ · কোডটি আমার লেখা",
+    Experience: "অভিজ্ঞতা",
+    EXPERIENCE: "অভিজ্ঞতা",
+    "From the classroom": "ক্লাসরুম থেকে",
+    "to a real codebase.": "আসল প্রজেক্টে।",
+    "My internship: management software for a gym, built by a team of two people.":
+      "আমার ইন্টার্নশিপ: একটি জিমের জন্য ম্যানেজমেন্ট সফটওয়্যার, দুজনের একটি দল মিলে তৈরি।",
+    Internship: "ইন্টার্নশিপ",
+    "Full stack developer": "ফুল স্ট্যাক ডেভেলপার",
+    Since: "শুরু",
+    "October 2026": "অক্টোবর ২০২৬",
+    Where: "কোথায়",
+    Team: "দল",
+    "2 people": "২ জন",
+    INTERN: "ইন্টার্ন",
+    "What I did": "আমি যা করেছি",
+    "Full stack internship": "ফুল স্ট্যাক ইন্টার্নশিপ",
+    "Built the mobile apps with React Native and Expo: bookings and session packs for clients, the agenda and clock-in with a location check for trainers, and arrivals for reception.":
+      "React Native ও Expo দিয়ে মোবাইল অ্যাপ বানিয়েছি: ক্লায়েন্টদের জন্য বুকিং ও সেশন প্যাক, ট্রেনারদের জন্য এজেন্ডা ও লোকেশন যাচাইসহ হাজিরা, আর রিসেপশনের জন্য আগমনের তালিকা।",
+    "The staff web app and its server were a shared effort. My parts: the daily cash register, pending payments, stock, permission templates by role and support for several centres.":
+      "স্টাফদের ওয়েব অ্যাপ আর তার সার্ভার আমরা দুজনে ভাগ করে বানিয়েছি। আমার অংশ: দৈনিক ক্যাশ রেজিস্টার, বকেয়া পেমেন্ট, স্টক, ভূমিকা অনুযায়ী অনুমতির টেমপ্লেট এবং একাধিক সেন্টারের সাপোর্ট।",
+    "Prepared the AWS integration: Cognito sign-in for the apps, agenda alerts through SNS and a secure connection to a shared RDS database. It is ready in code but not switched on yet.":
+      "AWS ইন্টিগ্রেশন প্রস্তুত করেছি: অ্যাপের জন্য Cognito দিয়ে সাইন-ইন, SNS দিয়ে এজেন্ডার নোটিফিকেশন এবং একটি শেয়ার করা RDS ডেটাবেসের সঙ্গে নিরাপদ সংযোগ। কোডে এটি তৈরি, তবে এখনও চালু করা হয়নি।",
+    "Wrote the script that moves clients, session packs, appointments and shifts from the gym's previous software. I also added encrypted backups, pre-deployment checks and automated tests.":
+      "জিমের আগের সফটওয়্যার থেকে ক্লায়েন্ট, সেশন প্যাক, অ্যাপয়েন্টমেন্ট আর শিফট নিয়ে আসার স্ক্রিপ্ট লিখেছি। এ ছাড়া এনক্রিপ্ট করা ব্যাকআপ, ডিপ্লয়ের আগের যাচাই এবং স্বয়ংক্রিয় টেস্ট যোগ করেছি।",
+    "Psst: the code is private and belongs to the company, so there is no public link.":
+      "শশশ: কোডটি প্রাইভেট এবং কোম্পানির, তাই কোনো পাবলিক লিংক নেই।",
   },
 };

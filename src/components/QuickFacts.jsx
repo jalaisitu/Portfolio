@@ -10,6 +10,7 @@ const lines = [
   { key: "born", value: 2007 },
   { key: "based_in", value: "Barcelona", raw: true },
   { key: "studying", value: "Web development" },
+  { key: "internship", value: "Full stack developer" },
   { key: "likes_building", value: ["Interfaces", "AI prototypes"] },
   {
     key: "stack",

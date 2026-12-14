@@ -6,6 +6,7 @@ import QuickFacts from "./components/QuickFacts";
 import Projects from "./components/Projects";
 import Cybersecurity from "./components/Cybersecurity";
 import About from "./components/About";
+import Experience from "./components/Experience";
 import Skills from "./components/Skills";
 import Contact from "./components/Contact";
 import ScrollEffects from "./components/ScrollEffects";
@@ -33,6 +34,7 @@ function Portfolio() {
         <Interests />
         <QuickFacts />
         <About />
+        <Experience />
         <Projects />
         <Cybersecurity />
         <Skills />

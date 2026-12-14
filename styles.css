@@ -2365,3 +2365,433 @@ p {
 .stable-label > span[data-current="false"] {
   visibility: hidden;
 }
+
+/* Experience: the internship as a staff badge on a lanyard, next to a taped
+   note of what Jalal did. Playful on purpose; every flourish plays once. */
+.experience-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 330px) minmax(0, 1fr);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+.badge-stage {
+  position: relative;
+  padding-inline: 18px;
+}
+.badge-swing {
+  rotate: -1.5deg;
+  transform-origin: 50% 0;
+}
+.badge-strap {
+  display: block;
+  width: 30px;
+  height: 58px;
+  margin-inline: auto;
+  border-radius: 0 0 3px 3px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--green) 0 9px,
+    color-mix(in srgb, var(--green) 78%, var(--bg)) 9px 18px
+  );
+}
+.badge-clip {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 24px;
+  height: 20px;
+  margin: -4px auto -10px;
+  border: 3px solid var(--muted);
+  border-radius: 7px 7px 10px 10px;
+}
+.badge {
+  position: relative;
+  max-width: 290px;
+  margin-inline: auto;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  padding-bottom: 20px;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 6px 6px 0 var(--ink);
+  text-align: center;
+  transition:
+    translate 260ms var(--ease-out),
+    box-shadow 260ms var(--ease-out);
+}
+.badge-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px 12px;
+  background: var(--green);
+  color: var(--bg);
+}
+.badge-head p {
+  margin: 0;
+  color: var(--bg);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.badge-slot {
+  width: 48px;
+  height: 9px;
+  border-radius: 99px;
+  background: var(--bg);
+}
+.badge-photo {
+  width: 96px;
+  height: 96px;
+  margin: 22px auto 0;
+  padding: 10px;
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  background: var(--concept-surface);
+  rotate: 2deg;
+}
+.badge-photo svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.badge-photo .doodle-eye {
+  fill: var(--ink);
+  stroke: none;
+}
+.badge-photo .doodle-eye-wink {
+  opacity: 0;
+}
+.badge-name {
+  margin: 16px 16px 0;
+  color: var(--ink);
+  font: 400 23px / 1.2 var(--serif);
+  letter-spacing: -0.02em;
+}
+.badge-role {
+  margin: 6px 16px 0;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.badge-meta {
+  margin: 18px 22px 0;
+  text-align: left;
+}
+.badge-meta > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 7px;
+  border-bottom: 1.5px dashed var(--line);
+  font-size: 14px;
+}
+.badge-meta dt {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.badge-meta dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+}
+.badge-barcode {
+  display: block;
+  height: 30px;
+  margin: 18px 22px 0;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--ink) 0 2px,
+    transparent 2px 4px,
+    var(--ink) 4px 7px,
+    transparent 7px 9px,
+    var(--ink) 9px 10px,
+    transparent 10px 13px,
+    var(--ink) 13px 15px,
+    transparent 15px 18px
+  );
+  opacity: 0.85;
+}
+.badge-stamp {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 4px 10px;
+  border: 2.5px solid var(--green);
+  border-radius: 8px;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+  rotate: -9deg;
+  opacity: 0.88;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+}
+/* Little sparkles around the badge, drawn as four-pointed stars. */
+.badge-sparkle {
+  position: absolute;
+  z-index: 2;
+  width: 18px;
+  aspect-ratio: 1;
+  background: var(--green);
+  clip-path: polygon(
+    50% 0,
+    61% 39%,
+    100% 50%,
+    61% 61%,
+    50% 100%,
+    39% 61%,
+    0 50%,
+    39% 39%
+  );
+}
+.badge-sparkle-one {
+  top: 74px;
+  left: 0;
+}
+.badge-sparkle-two {
+  top: 18px;
+  right: 22%;
+  width: 12px;
+}
+
+.experience-notes {
+  position: relative;
+  margin-top: 26px;
+  padding: 34px clamp(22px, 3vw, 34px) 26px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+/* A strip of tape holding the note to the page. */
+.experience-notes::before {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  width: 116px;
+  height: 26px;
+  background: color-mix(in srgb, var(--green) 24%, transparent);
+  content: "";
+  translate: -50% 0;
+  rotate: -3deg;
+}
+.experience-notes-title {
+  display: inline-block;
+  position: relative;
+  font: italic 400 28px / 1.2 var(--serif);
+  letter-spacing: -0.02em;
+}
+.experience-notes-title::after {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  left: -4px;
+  height: 7px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--green) 22%, transparent);
+  content: "";
+  rotate: -1.5deg;
+}
+.done-list {
+  display: grid;
+  gap: 18px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.done-list li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 12px;
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+.done-tick {
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+}
+.sticker-tags {
+  gap: 10px 8px;
+  margin-top: 26px;
+}
+.sticker-tags li {
+  padding: 5px 12px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--bg);
+  box-shadow: 2px 2px 0 var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+  rotate: -1.5deg;
+}
+.sticker-tags li:nth-child(3n + 2) {
+  background: var(--concept-surface);
+  rotate: 1.5deg;
+}
+.sticker-tags li:nth-child(3n) {
+  background: var(--soft);
+  rotate: -0.5deg;
+}
+.sticker-tags li[data-highlight] {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--bg);
+  rotate: 2.5deg;
+}
+.experience-note {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1.5px dashed var(--line);
+  color: var(--muted);
+  font: italic 400 15px / 1.6 var(--serif);
+}
+
+:lang(bn) .badge-head p,
+:lang(bn) .badge-meta dt,
+:lang(bn) .badge-stamp,
+:lang(bn) .badge-name,
+:lang(bn) .experience-notes-title {
+  letter-spacing: 0;
+}
+:lang(bn) .experience-notes-title,
+:lang(bn) .experience-note {
+  font-style: normal;
+}
+
+@keyframes badge-settle {
+  0% {
+    rotate: -10deg;
+  }
+  24% {
+    rotate: 6.5deg;
+  }
+  46% {
+    rotate: -4.5deg;
+  }
+  66% {
+    rotate: 1.5deg;
+  }
+  84% {
+    rotate: -2.5deg;
+  }
+  100% {
+    rotate: -1.5deg;
+  }
+}
+@keyframes stamp-thump {
+  from {
+    opacity: 0;
+    scale: 1.8;
+  }
+  to {
+    opacity: 0.88;
+    scale: 1;
+  }
+}
+@keyframes sparkle-pop {
+  0% {
+    scale: 0;
+    rotate: -90deg;
+  }
+  70% {
+    scale: 1.3;
+  }
+  100% {
+    scale: 1;
+    rotate: 0deg;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .badge-stage[data-seen="false"] .badge-stamp,
+  .badge-stage[data-seen="false"] .badge-sparkle {
+    opacity: 0;
+  }
+  .badge-stage[data-seen="true"] .badge-swing {
+    animation: badge-settle 2200ms ease-in-out both;
+  }
+  .badge-stage[data-seen="true"] .badge-stamp {
+    animation: stamp-thump 360ms var(--ease-out) 900ms both;
+  }
+  .badge-stage[data-seen="true"] .badge-sparkle {
+    animation: sparkle-pop 500ms var(--ease-out) 1300ms both;
+  }
+  .badge-stage[data-seen="true"] .badge-sparkle-two {
+    animation-delay: 1450ms;
+  }
+  .experience-notes[data-seen="false"] .done-tick path {
+    stroke-dashoffset: 1;
+  }
+  .experience-notes[data-seen="true"] .done-tick path {
+    animation: scribble 480ms var(--ease-out) both;
+    animation-delay: calc(250ms + var(--i, 0) * 220ms);
+  }
+  .sticker-tags li {
+    transition:
+      translate 200ms var(--ease-out),
+      rotate 200ms var(--ease-out);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .badge:hover {
+    translate: 0 -4px;
+    box-shadow: 8px 10px 0 var(--ink);
+  }
+  .badge:hover .doodle-eye-open {
+    opacity: 0;
+  }
+  .badge:hover .doodle-eye-wink {
+    opacity: 1;
+  }
+  .sticker-tags li:hover,
+  .sticker-tags li:nth-child(even):hover {
+    translate: 0 -3px;
+    rotate: -4deg;
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+  .sticker-tags li[data-highlight]:hover {
+    color: var(--bg);
+    border-color: var(--green);
+  }
+}
+@media (max-width: 760px) {
+  .experience-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .badge-stage {
+    max-width: 320px;
+    margin-inline: auto;
+  }
+  .badge-strap {
+    height: 40px;
+  }
+  .experience-notes {
+    margin-top: 40px;
+    padding: 30px 20px 22px;
+  }
+  .experience-notes-title {
+    font-size: 25px;
+  }
+}

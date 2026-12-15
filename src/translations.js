@@ -818,11 +818,10 @@ const entries = [
     "Desarrollador full stack",
   ],
   ["Since", "Des de", "Desde"],
-  ["October 2026", "Octubre de 2026", "Octubre de 2026"],
+  ["October 2026", "octubre de 2026", "octubre de 2026"],
   ["Where", "On", "Dónde"],
   ["Team", "Equip", "Equipo"],
   ["2 people", "2 persones", "2 personas"],
-  ["INTERN", "EN PRÀCTIQUES", "EN PRÁCTICAS"],
   ["What I did", "Què vaig fer", "Qué hice"],
   [
     "Full stack internship",
@@ -1228,7 +1227,6 @@ export const translations = {
     Where: "কোথায়",
     Team: "দল",
     "2 people": "২ জন",
-    INTERN: "ইন্টার্ন",
     "What I did": "আমি যা করেছি",
     "Full stack internship": "ফুল স্ট্যাক ইন্টার্নশিপ",
     "Built the mobile apps with React Native and Expo: bookings and session packs for clients, the agenda and clock-in with a location check for trainers, and arrivals for reception.":

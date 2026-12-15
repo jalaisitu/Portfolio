@@ -3,6 +3,7 @@ import { skills } from "../data/portfolio";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 import { useI18n } from "../i18n";
+import { InkNotebook } from "./anime/DeathNoteNods";
 
 export default function Skills() {
   const { t } = useI18n();
@@ -22,6 +23,7 @@ export default function Skills() {
           </>
         }
       />
+      <InkNotebook className="skills-notebook" />
       <div className="skills-grid">
         {skills.map((skill, index) => (
           <Reveal className="skill" key={skill.number} delay={index * 70}>

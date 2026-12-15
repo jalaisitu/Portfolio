@@ -2366,206 +2366,33 @@ p {
   visibility: hidden;
 }
 
-/* Experience: the internship as a staff badge on a lanyard, next to a taped
-   note of what Jalal did. Playful on purpose; every flourish plays once. */
+/* Experience: a clay-style 3D illustration (rendered in Blender from
+   design/internship-scene.py) next to a taped note of what Jalal did. */
 .experience-grid {
   display: grid;
-  grid-template-columns: minmax(260px, 330px) minmax(0, 1fr);
-  gap: clamp(32px, 6vw, 80px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 4vw, 56px);
   align-items: start;
 }
-.badge-stage {
+.experience-art {
   position: relative;
-  padding-inline: 18px;
+  isolation: isolate;
+  margin: -8px -12px 0 -28px;
 }
-.badge-swing {
-  rotate: -1.5deg;
-  transform-origin: 50% 0;
-}
-.badge-strap {
-  display: block;
-  width: 30px;
-  height: 58px;
-  margin-inline: auto;
-  border-radius: 0 0 3px 3px;
-  background: repeating-linear-gradient(
-    135deg,
-    var(--green) 0 9px,
-    color-mix(in srgb, var(--green) 78%, var(--bg)) 9px 18px
-  );
-}
-.badge-clip {
-  position: relative;
-  z-index: 1;
-  display: block;
-  width: 24px;
-  height: 20px;
-  margin: -4px auto -10px;
-  border: 3px solid var(--muted);
-  border-radius: 7px 7px 10px 10px;
-}
-.badge {
-  position: relative;
-  max-width: 290px;
-  margin-inline: auto;
-  overflow: hidden;
-  border: 2px solid var(--ink);
-  padding-bottom: 20px;
-  border-radius: 18px;
-  background: var(--surface);
-  box-shadow: 6px 6px 0 var(--ink);
-  text-align: center;
-  transition:
-    translate 260ms var(--ease-out),
-    box-shadow 260ms var(--ease-out);
-}
-.badge-head {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 16px 12px;
-  background: var(--green);
-  color: var(--bg);
-}
-.badge-head p {
-  margin: 0;
-  color: var(--bg);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-.badge-slot {
-  width: 48px;
-  height: 9px;
-  border-radius: 99px;
-  background: var(--bg);
-}
-.badge-photo {
-  width: 96px;
-  height: 96px;
-  margin: 22px auto 0;
-  padding: 10px;
-  border: 2px solid var(--ink);
-  border-radius: 22px;
+/* A soft blob behind the render, like a sticker backing. */
+.experience-art::before {
+  position: absolute;
+  z-index: -1;
+  inset: 14% 6% 10% 10%;
+  border-radius: 46% 54% 52% 48% / 56% 44% 56% 44%;
   background: var(--concept-surface);
-  rotate: 2deg;
+  content: "";
+  rotate: -6deg;
 }
-.badge-photo svg {
+.experience-art img {
   display: block;
   width: 100%;
-  height: 100%;
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 2.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.badge-photo .doodle-eye {
-  fill: var(--ink);
-  stroke: none;
-}
-.badge-photo .doodle-eye-wink {
-  opacity: 0;
-}
-.badge-name {
-  margin: 16px 16px 0;
-  color: var(--ink);
-  font: 400 23px / 1.2 var(--serif);
-  letter-spacing: -0.02em;
-}
-.badge-role {
-  margin: 6px 16px 0;
-  color: var(--green);
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0;
-}
-.badge-meta {
-  margin: 18px 22px 0;
-  text-align: left;
-}
-.badge-meta > div {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  padding-block: 7px;
-  border-bottom: 1.5px dashed var(--line);
-  font-size: 14px;
-}
-.badge-meta dt {
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.badge-meta dd {
-  margin: 0;
-  font-weight: 600;
-  text-align: right;
-}
-.badge-barcode {
-  display: block;
-  height: 30px;
-  margin: 18px 22px 0;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--ink) 0 2px,
-    transparent 2px 4px,
-    var(--ink) 4px 7px,
-    transparent 7px 9px,
-    var(--ink) 9px 10px,
-    transparent 10px 13px,
-    var(--ink) 13px 15px,
-    transparent 15px 18px
-  );
-  opacity: 0.85;
-}
-.badge-stamp {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  padding: 4px 10px;
-  border: 2.5px solid var(--green);
-  border-radius: 8px;
-  color: var(--green);
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: 0.1em;
-  white-space: nowrap;
-  rotate: -9deg;
-  opacity: 0.88;
-  background: color-mix(in srgb, var(--surface) 75%, transparent);
-}
-/* Little sparkles around the badge, drawn as four-pointed stars. */
-.badge-sparkle {
-  position: absolute;
-  z-index: 2;
-  width: 18px;
-  aspect-ratio: 1;
-  background: var(--green);
-  clip-path: polygon(
-    50% 0,
-    61% 39%,
-    100% 50%,
-    61% 61%,
-    50% 100%,
-    39% 61%,
-    0 50%,
-    39% 39%
-  );
-}
-.badge-sparkle-one {
-  top: 74px;
-  left: 0;
-}
-.badge-sparkle-two {
-  top: 18px;
-  right: 22%;
-  width: 12px;
+  height: auto;
 }
 
 .experience-notes {
@@ -2587,6 +2414,38 @@ p {
   content: "";
   translate: -50% 0;
   rotate: -3deg;
+}
+.experience-role {
+  margin-top: 12px;
+  font: 400 clamp(26px, 3vw, 32px) / 1.15 var(--serif);
+  letter-spacing: -0.02em;
+}
+.experience-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 24px;
+  padding-bottom: 22px;
+  border-bottom: 1.5px dashed var(--line);
+}
+.experience-facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: var(--soft);
+  font-size: 14px;
+}
+.experience-facts dt {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.experience-facts dd {
+  margin: 0;
+  font-weight: 600;
 }
 .experience-notes-title {
   display: inline-block;
@@ -2667,10 +2526,8 @@ p {
   font: italic 400 15px / 1.6 var(--serif);
 }
 
-:lang(bn) .badge-head p,
-:lang(bn) .badge-meta dt,
-:lang(bn) .badge-stamp,
-:lang(bn) .badge-name,
+:lang(bn) .experience-facts dt,
+:lang(bn) .experience-role,
 :lang(bn) .experience-notes-title {
   letter-spacing: 0;
 }
@@ -2679,65 +2536,24 @@ p {
   font-style: normal;
 }
 
-@keyframes badge-settle {
-  0% {
-    rotate: -10deg;
-  }
-  24% {
-    rotate: 6.5deg;
-  }
-  46% {
-    rotate: -4.5deg;
-  }
-  66% {
-    rotate: 1.5deg;
-  }
-  84% {
-    rotate: -2.5deg;
-  }
-  100% {
-    rotate: -1.5deg;
-  }
-}
-@keyframes stamp-thump {
+@keyframes art-pop {
   from {
     opacity: 0;
-    scale: 1.8;
-  }
-  to {
-    opacity: 0.88;
-    scale: 1;
-  }
-}
-@keyframes sparkle-pop {
-  0% {
-    scale: 0;
-    rotate: -90deg;
-  }
-  70% {
-    scale: 1.3;
-  }
-  100% {
-    scale: 1;
-    rotate: 0deg;
+    scale: 0.9;
+    rotate: -3deg;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .badge-stage[data-seen="false"] .badge-stamp,
-  .badge-stage[data-seen="false"] .badge-sparkle {
+  .experience-art[data-seen="false"] img {
     opacity: 0;
   }
-  .badge-stage[data-seen="true"] .badge-swing {
-    animation: badge-settle 2200ms ease-in-out both;
+  .experience-art[data-seen="true"] img {
+    animation: art-pop 700ms var(--ease-out) both;
   }
-  .badge-stage[data-seen="true"] .badge-stamp {
-    animation: stamp-thump 360ms var(--ease-out) 900ms both;
-  }
-  .badge-stage[data-seen="true"] .badge-sparkle {
-    animation: sparkle-pop 500ms var(--ease-out) 1300ms both;
-  }
-  .badge-stage[data-seen="true"] .badge-sparkle-two {
-    animation-delay: 1450ms;
+  .experience-art img {
+    transition:
+      translate 400ms var(--ease-out),
+      rotate 400ms var(--ease-out);
   }
   .experience-notes[data-seen="false"] .done-tick path {
     stroke-dashoffset: 1;
@@ -2753,15 +2569,9 @@ p {
   }
 }
 @media (hover: hover) and (pointer: fine) {
-  .badge:hover {
-    translate: 0 -4px;
-    box-shadow: 8px 10px 0 var(--ink);
-  }
-  .badge:hover .doodle-eye-open {
-    opacity: 0;
-  }
-  .badge:hover .doodle-eye-wink {
-    opacity: 1;
+  .experience-art:hover img {
+    translate: 0 -6px;
+    rotate: -1deg;
   }
   .sticker-tags li:hover,
   .sticker-tags li:nth-child(even):hover {
@@ -2780,18 +2590,356 @@ p {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;
   }
-  .badge-stage {
-    max-width: 320px;
-    margin-inline: auto;
-  }
-  .badge-strap {
-    height: 40px;
+  .experience-art {
+    max-width: 440px;
+    margin: 0 auto;
   }
   .experience-notes {
-    margin-top: 40px;
+    margin-top: 24px;
     padding: 30px 20px 22px;
   }
   .experience-notes-title {
     font-size: 25px;
+  }
+}
+
+/* Anime layer: seinen-style ink with red stamp accents. Every piece is
+   decorative (aria-hidden) and moves only while the reader scrolls: the
+   scroll position drives --p (0 to 1 as an element crosses the screen).
+   With reduced motion --p is never set, so everything rests in place. */
+:root {
+  --anime-ink: #1d1a17;
+  --anime-red: #c73e2e;
+  --anime-petal: #f2b4bb;
+  --anime-crow: #171412;
+  --anime-paper: #f6f1e4;
+}
+:root[data-theme="dark"] {
+  --anime-ink: #ece8d8;
+  --anime-red: #e0553f;
+  --anime-petal: #e9a2aa;
+  --anime-crow: #060807;
+}
+
+/* Manga screentone in the corners; the middle, where the text is, stays clean. */
+.screentone {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle,
+    var(--anime-ink) 0.85px,
+    transparent 1.3px
+  );
+  background-size: 7px 7px;
+  opacity: 0.17;
+  -webkit-mask-image:
+    radial-gradient(80% 65% at 100% 0%, #000, transparent 72%),
+    radial-gradient(65% 55% at 0% 100%, #000, transparent 72%);
+  mask-image:
+    radial-gradient(80% 65% at 100% 0%, #000, transparent 72%),
+    radial-gradient(65% 55% at 0% 100%, #000, transparent 72%);
+}
+:root[data-theme="dark"] .screentone {
+  opacity: 0.11;
+}
+
+/* Sakura petals: below the sticky header, above the page. */
+.petals {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+  overflow: hidden;
+  pointer-events: none;
+}
+.petal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  fill: var(--anime-petal);
+  will-change: transform;
+}
+.petal-vein {
+  fill: none;
+  stroke: color-mix(in srgb, var(--anime-red) 45%, transparent);
+  stroke-width: 0.8;
+  stroke-linecap: round;
+}
+
+/* Sound effects: brush lettering with a red stamp shadow. */
+.section-head-main {
+  position: relative;
+}
+.sfx {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  rotate: var(--sfx-r, -7deg);
+  translate: 0 calc((0.5 - var(--p, 0.5)) * 44px);
+}
+.sfx svg {
+  display: block;
+  width: auto;
+  height: var(--sfx-h, 58px);
+  overflow: visible;
+}
+.sfx-ink {
+  fill: var(--anime-ink);
+}
+.sfx-shadow {
+  fill: var(--anime-red);
+  transform: translate(36px, 30px);
+}
+.section-sfx {
+  top: -14px;
+  left: calc(100% + 28px);
+}
+.about-grid > :first-child {
+  position: relative;
+}
+.about-sfx {
+  --sfx-r: 6deg;
+  top: -46px;
+  left: 150px;
+}
+.contact-section {
+  position: relative;
+}
+.contact-sfx {
+  --sfx-r: 5deg;
+  --sfx-h: 54px;
+  top: -64px;
+  right: 7%;
+}
+
+/* Crows: they cross the full width of the screen in the empty gap between
+   two sections, behind the content, so they never fly over text. */
+.experience-section,
+.cyber-section,
+#skills {
+  position: relative;
+}
+.crows {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  height: 88px;
+  pointer-events: none;
+}
+.crows-cyber {
+  top: auto;
+  bottom: -88px;
+  height: 156px;
+}
+.crow {
+  --x: calc((var(--p, 0.35) * 1.5 - 0.2) * 100vw - var(--i) * 80px);
+  position: absolute;
+  top: calc(8px + var(--i) * 12px);
+  left: 0;
+  width: calc(86px - var(--i) * 14px);
+  translate: var(--x)
+    calc(sin(calc(var(--p, 0.35) * 14rad + var(--i) * 1rad)) * 8px);
+}
+.crows[data-direction="left"] .crow {
+  --x: calc((1.2 - var(--p, 0.35) * 1.5) * 100vw + var(--i) * 80px);
+  scale: -1 1;
+}
+.crow-shape {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: var(--anime-crow);
+}
+:root[data-theme="dark"] .crow-shape {
+  stroke: color-mix(in srgb, var(--anime-ink) 35%, transparent);
+  stroke-width: 1;
+}
+.crow-eye {
+  fill: var(--anime-paper);
+  stroke: none;
+}
+.crow-wing {
+  transform-box: view-box;
+  transform-origin: 62px 35px;
+  /* The wings beat between fully up and a third up, never flat, so the
+     silhouette always reads as a bird. */
+  scale: 1
+    calc(0.65 + 0.35 * cos(calc(var(--p, 0.3) * 70rad + var(--i) * 2rad)));
+}
+.crow-wing-far {
+  opacity: 0.7;
+  scale: 1
+    calc(
+      0.65 + 0.35 * cos(calc(var(--p, 0.3) * 70rad + var(--i) * 2rad + 0.6rad))
+    );
+}
+
+/* Death Note nods: a red apple in About, a black notebook in Skills. */
+.ink-apple {
+  position: absolute;
+  bottom: 6%;
+  left: 4%;
+  width: 72px;
+  rotate: calc(var(--p, 0.5) * 50deg - 25deg);
+  translate: 0 calc((var(--p, 0.5) - 0.5) * 90px);
+}
+.ink-apple svg,
+.ink-notebook svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.apple-body {
+  fill: var(--anime-red);
+  stroke: var(--anime-ink);
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+}
+.apple-hatch,
+.apple-stem {
+  fill: none;
+  stroke: var(--anime-ink);
+  stroke-linecap: round;
+}
+.apple-hatch {
+  stroke-width: 2.2;
+  opacity: 0.55;
+}
+.apple-stem {
+  stroke-width: 4;
+}
+.apple-shine {
+  fill: none;
+  stroke: var(--anime-paper);
+  stroke-width: 4;
+  stroke-linecap: round;
+  opacity: 0.85;
+}
+.apple-leaf {
+  fill: var(--anime-ink);
+}
+.ink-notebook {
+  position: absolute;
+  z-index: -1;
+  top: 48px;
+  right: 2%;
+  width: 150px;
+  rotate: calc(var(--p, 0.5) * 12deg - 6deg);
+}
+.notebook-cover {
+  fill: var(--anime-crow);
+  stroke: var(--anime-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.notebook-pages {
+  fill: var(--anime-paper);
+  stroke: var(--anime-ink);
+  stroke-width: 1.5;
+}
+.notebook-spine {
+  stroke: var(--anime-paper);
+  stroke-opacity: 0.25;
+  stroke-width: 2;
+}
+.notebook-ribbon {
+  fill: var(--anime-red);
+}
+.notebook-quill {
+  transform-box: view-box;
+  transform-origin: 58px 126px;
+  rotate: calc(var(--p, 0.5) * 18deg - 9deg);
+}
+.quill-vane {
+  fill: #3a3633;
+  stroke: var(--anime-ink);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+.quill-shaft {
+  fill: none;
+  stroke: var(--anime-paper);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+@keyframes sfx-slam {
+  0% {
+    opacity: 0;
+    scale: 2.2;
+  }
+  60% {
+    opacity: 1;
+    scale: 0.92;
+  }
+  100% {
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sfx[data-shown="false"] {
+    opacity: 0;
+  }
+  .sfx[data-shown="true"] {
+    animation: sfx-slam 460ms cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+  }
+}
+@media (max-width: 760px) {
+  .petal:nth-child(n + 8) {
+    display: none;
+  }
+  .sfx {
+    --sfx-h: 40px;
+    translate: 0 calc((0.5 - var(--p, 0.5)) * 20px);
+  }
+  /* On a phone the sound effect sits above the eyebrow, at the right edge,
+     in the section's top padding. The Experience crows would fly through it,
+     so only the Cybersecurity flock stays. */
+  .section-head-main {
+    align-self: stretch;
+  }
+  .section-sfx {
+    --sfx-h: 34px;
+    top: -46px;
+    right: 0;
+    left: auto;
+  }
+  .crows {
+    height: 68px;
+  }
+  .crows-experience {
+    display: none;
+  }
+  .crows-cyber {
+    top: auto;
+    bottom: -68px;
+    height: 116px;
+  }
+  .about-sfx {
+    top: -34px;
+    right: 0;
+    left: auto;
+  }
+  .contact-sfx {
+    --sfx-h: 40px;
+    top: -48px;
+  }
+  .crow {
+    top: calc(6px + var(--i) * 10px);
+    width: calc(58px - var(--i) * 9px);
+  }
+  .ink-apple {
+    width: 54px;
+  }
+  .ink-notebook {
+    top: 0;
+    width: 92px;
   }
 }

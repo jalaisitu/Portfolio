@@ -11,6 +11,7 @@ import Skills from "./components/Skills";
 import Contact from "./components/Contact";
 import ScrollEffects from "./components/ScrollEffects";
 import SmoothScroll from "./components/SmoothScroll";
+import Petals from "./components/anime/Petals";
 import useTheme from "./hooks/useTheme";
 import { I18nProvider, useI18n } from "./i18n";
 
@@ -22,6 +23,8 @@ function Portfolio() {
     <>
       <ScrollEffects />
       <SmoothScroll />
+      <div className="screentone" aria-hidden="true" />
+      <Petals />
       <div className="scroll-rail" aria-hidden="true">
         <span />
       </div>

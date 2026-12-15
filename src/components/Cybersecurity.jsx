@@ -4,6 +4,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import CardViews from "./CardViews";
 import { useI18n } from "../i18n";
+import Crows from "./anime/Crows";
 
 export default function Cybersecurity() {
   const { t } = useI18n();
@@ -28,6 +29,7 @@ export default function Cybersecurity() {
           "Labs from my studies, done in safe training setups alongside my web development.",
         )}
       />
+      <Crows count={2} direction="left" className="crows-cyber" />
       <div className="cyber-grid">
         {labs.map((lab, index) => (
           <Reveal className="cyber-card" key={lab.id} delay={index * 70}>

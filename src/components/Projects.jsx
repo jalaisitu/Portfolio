@@ -18,6 +18,7 @@ export default function Projects() {
       <SectionHeading
         id="projects-title"
         number="03"
+        sfx="ゴゴゴ"
         label={t("PROJECTS AND EVIDENCE")}
         title={
           <>

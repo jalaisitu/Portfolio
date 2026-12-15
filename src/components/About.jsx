@@ -2,6 +2,8 @@ import React from "react";
 import Reveal from "./Reveal";
 import { profile } from "../data/portfolio";
 import { useI18n } from "../i18n";
+import Sfx from "./anime/Sfx";
+import { InkApple } from "./anime/DeathNoteNods";
 
 export default function About() {
   const { t } = useI18n();
@@ -9,6 +11,7 @@ export default function About() {
     <section id="about" className="about-section" aria-labelledby="about-title">
       <div className="shell about-grid">
         <Reveal>
+          <Sfx word="バッ" className="about-sfx" />
           <p className="eyebrow">01 / {t("ABOUT ME")}</p>
           <h2 id="about-title">
             {t("Curious by nature.")}
@@ -20,6 +23,7 @@ export default function About() {
             <li>{t("Away from the screen: gym, running and hiking.")}</li>
             <li>{t("And yes, I am a Death Note fan.")}</li>
           </ul>
+          <InkApple className="about-apple" />
           <div className="about-orbit" aria-hidden="true">
             <span className="orbit-ring orbit-ring-outer" />
             <span className="orbit-ring orbit-ring-inner" />

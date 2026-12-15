@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { profile } from "../data/portfolio";
 import Reveal from "./Reveal";
+import Sfx from "./anime/Sfx";
 import CodeRain from "./CodeRain";
 import { useI18n } from "../i18n";
 import StableLabel from "./StableLabel";
@@ -37,13 +38,14 @@ export default function Contact() {
       className="shell contact-section"
       aria-labelledby="contact-title"
     >
+      <Sfx word="シーン" className="contact-sfx" />
       <Reveal className="contact-inner">
         <CodeRain />
         <div>
           <h2 id="contact-title" className="sr-only">
             {t("Professional contact")}
           </h2>
-          <p className="eyebrow">05 / {t("PROFESSIONAL CONTACT")}</p>
+          <p className="eyebrow">06 / {t("PROFESSIONAL CONTACT")}</p>
           <p>
             {t("Want to talk about my projects,")}
             <br />

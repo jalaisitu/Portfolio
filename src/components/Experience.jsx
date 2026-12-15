@@ -1,11 +1,14 @@
 import React, { useEffect, useRef } from "react";
-import { experience, profile } from "../data/portfolio";
+import { experience } from "../data/portfolio";
+import artLarge from "../assets/internship-scene-1000.webp";
+import artSmall from "../assets/internship-scene-560.webp";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { useI18n } from "../i18n";
+import Crows from "./anime/Crows";
 
 // Marks an element with data-seen="true" the first time it reaches the
-// screen, so its one-off flourishes (swing, stamp, ticks) play where they can
+// screen, so its one-off flourishes (the art popping in, the ticks) play where they can
 // be seen. Without IntersectionObserver, or with reduced motion, nothing is
 // marked and everything simply shows in its final state.
 function useSeen() {
@@ -33,25 +36,6 @@ function useSeen() {
   return ref;
 }
 
-// A doodled face for the badge photo. It winks when the badge is hovered.
-function Doodle() {
-  return (
-    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-      <path d="M17 22 C 19 12, 27 9, 32 13 C 36 8, 45 10, 47 21" />
-      <circle cx="32" cy="34" r="17" />
-      <circle className="doodle-eye" cx="25.5" cy="31" r="1.9" />
-      <circle
-        className="doodle-eye doodle-eye-open"
-        cx="38.5"
-        cy="31"
-        r="1.9"
-      />
-      <path className="doodle-eye-wink" d="M35.5 31.5 Q 38.5 29, 41.5 31.5" />
-      <path d="M24.5 39 Q 32 46, 39.5 39" />
-    </svg>
-  );
-}
-
 // A hand-drawn tick, drawn in when the list reaches the screen.
 function Tick() {
   return (
@@ -71,7 +55,7 @@ function Tick() {
 
 export default function Experience() {
   const { t } = useI18n();
-  const badgeStage = useSeen();
+  const art = useSeen();
   const notes = useSeen();
 
   return (
@@ -84,6 +68,7 @@ export default function Experience() {
         id="experience-title"
         number="02"
         label={t("EXPERIENCE")}
+        sfx="ドン"
         title={
           <>
             {t("From the classroom")}
@@ -95,58 +80,45 @@ export default function Experience() {
           "My internship: management software for a gym, built by a team of two people.",
         )}
       />
+      <Crows className="crows-experience" />
       <div className="experience-grid">
-        <Reveal className="badge-reveal">
-          <div className="badge-stage" ref={badgeStage}>
-            <span
-              className="badge-sparkle badge-sparkle-one"
-              aria-hidden="true"
+        <Reveal className="experience-art-reveal">
+          {/* Decorative: a laptop with a booking calendar, a phone, a
+              dumbbell and a cloud. Everything it hints at is in the note. */}
+          <div className="experience-art" ref={art}>
+            <img
+              src={artLarge}
+              srcSet={`${artSmall} 560w, ${artLarge} 1000w`}
+              sizes="(max-width: 760px) min(440px, 92vw), 42vw"
+              width="1000"
+              height="901"
+              alt=""
+              loading="lazy"
+              decoding="async"
             />
-            <span
-              className="badge-sparkle badge-sparkle-two"
-              aria-hidden="true"
-            />
-            <div className="badge-swing">
-              <span className="badge-strap" aria-hidden="true" />
-              <span className="badge-clip" aria-hidden="true" />
-              <article className="badge" aria-labelledby="badge-role">
-                <header className="badge-head">
-                  <span className="badge-slot" aria-hidden="true" />
-                  <p>{t(experience.kind)}</p>
-                </header>
-                <div className="badge-photo">
-                  <Doodle />
-                </div>
-                <p className="badge-name" translate="no">
-                  {profile.name}
-                </p>
-                <h3 id="badge-role" className="badge-role">
-                  {t(experience.role)}
-                </h3>
-                <dl className="badge-meta">
-                  <div>
-                    <dt>{t("Since")}</dt>
-                    <dd>{t(experience.since)}</dd>
-                  </div>
-                  <div>
-                    <dt>{t("Where")}</dt>
-                    <dd>{experience.place}</dd>
-                  </div>
-                  <div>
-                    <dt>{t("Team")}</dt>
-                    <dd>{t(experience.team)}</dd>
-                  </div>
-                </dl>
-                <span className="badge-barcode" aria-hidden="true" />
-                <span className="badge-stamp" aria-hidden="true">
-                  {t("INTERN")}
-                </span>
-              </article>
-            </div>
           </div>
         </Reveal>
         <Reveal className="experience-notes-reveal" delay={90}>
           <div className="experience-notes" ref={notes}>
+            <p className="eyebrow">
+              <span className="status-dot" aria-hidden="true" />
+              {t(experience.kind)}
+            </p>
+            <h3 className="experience-role">{t(experience.role)}</h3>
+            <dl className="experience-facts">
+              <div>
+                <dt>{t("Since")}</dt>
+                <dd>{t(experience.since)}</dd>
+              </div>
+              <div>
+                <dt>{t("Where")}</dt>
+                <dd>{experience.place}</dd>
+              </div>
+              <div>
+                <dt>{t("Team")}</dt>
+                <dd>{t(experience.team)}</dd>
+              </div>
+            </dl>
             <p className="experience-notes-title">{t("What I did")}</p>
             <ul className="done-list">
               {experience.work.map((item, index) => (

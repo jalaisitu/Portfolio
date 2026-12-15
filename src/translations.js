@@ -102,9 +102,9 @@ const entries = [
   ],
   ["Ideas that work.", "Idees que funcionen.", "Ideas que funcionan."],
   [
-    "I'm a web development student in Barcelona. I like building interfaces with JavaScript and React, and poking around AI with small prototypes.",
-    "Estudio desenvolupament web a Barcelona. M'agrada crear interfícies amb JavaScript i React i trastejar amb la IA fent petits prototips.",
-    "Estudio desarrollo web en Barcelona. Me gusta crear interfaces con JavaScript y React y trastear con la IA haciendo pequeños prototipos.",
+    "Web development student in Barcelona. I build interfaces with React and try out AI in small prototypes.",
+    "Estudiant de desenvolupament web a Barcelona. Creo interfícies amb React i provo la IA en petits prototips.",
+    "Estudiante de desarrollo web en Barcelona. Creo interfaces con React y pruebo la IA en pequeños prototipos.",
   ],
   ["See what I've built", "Mira què he creat", "Mira lo que he creado"],
   ["Say hi by email", "Digues hola per correu", "Dime hola por email"],
@@ -153,19 +153,14 @@ const entries = [
     "Y sí, soy fan de Death Note.",
   ],
   [
-    "I got into programming out of curiosity. I wanted to understand how the games I played were made. I already liked maths and building things, so code felt like a place where both could meet.",
-    "Vaig començar a programar per curiositat. Volia entendre com es feien els videojocs als quals jugava. Ja m'agradaven les matemàtiques i construir coses, així que el codi em va semblar un lloc on totes dues podien unir-se.",
-    "Empecé a programar por curiosidad. Quería entender cómo se hacían los videojuegos a los que jugaba. Ya me gustaban las matemáticas y construir cosas, así que el código me pareció un lugar donde ambas podían unirse.",
+    "I started coding to understand how the games I played were made. Code joins two things I like: maths and building.",
+    "Vaig començar a programar per entendre com es feien els jocs als quals jugava. El codi uneix dues coses que m'agraden: les matemàtiques i construir.",
+    "Empecé a programar para entender cómo se hacían los juegos a los que jugaba. El código une dos cosas que me gustan: las matemáticas y construir.",
   ],
   [
-    "What interests me most now is artificial intelligence and understanding difficult problems: breaking them down, experimenting and finding an answer that makes sense.",
-    "El que més m'interessa ara és la intel·ligència artificial i entendre problemes difícils: dividir-los en parts, experimentar i trobar una resposta que tingui sentit.",
-    "Lo que más me interesa ahora es la inteligencia artificial y entender problemas difíciles: dividirlos en partes, experimentar y encontrar una respuesta que tenga sentido.",
-  ],
-  [
-    "I see myself as curious and self-taught. Training has taught me to keep showing up even when results take time. Doing difficult things today makes me feel better and gives me hope that the effort will be worth it.",
-    "Em considero curiós i autodidacte. Entrenar m'ha ensenyat a continuar encara que els resultats triguin a arribar. Fer coses difícils avui em fa sentir millor i em dona l'esperança que l'esforç valdrà la pena.",
-    "Me considero curioso y autodidacta. Entrenar me ha enseñado a seguir adelante aunque los resultados tarden en llegar. Hacer cosas difíciles hoy me hace sentir mejor y me da la esperanza de que el esfuerzo valdrá la pena.",
+    "Now I'm into AI and hard problems. Training taught me to keep going when results take time.",
+    "Ara m'interessen la IA i els problemes difícils. Entrenar m'ha ensenyat a continuar quan els resultats triguen.",
+    "Ahora me interesan la IA y los problemas difíciles. Entrenar me ha enseñado a seguir cuando los resultados tardan.",
   ],
   ["Learning by building.", "Aprendre creant.", "Aprender creando."],
   ["And testing.", "I provant.", "Y probando."],
@@ -873,8 +868,8 @@ export const translations = {
     "Full stack developer | CS student":
       "ফুল স্ট্যাক ডেভেলপার | কম্পিউটার সায়েন্সের ছাত্র",
     "Ideas that work.": "কাজের ধারণা।",
-    "I'm a web development student in Barcelona. I like building interfaces with JavaScript and React, and poking around AI with small prototypes.":
-      "আমি বার্সেলোনায় ওয়েব ডেভেলপমেন্ট পড়ছি। JavaScript আর React দিয়ে ইন্টারফেস বানাতে আমার ভালো লাগে, আর ছোট ছোট প্রোটোটাইপ দিয়ে AI নিয়ে নাড়াচাড়া করি।",
+    "Web development student in Barcelona. I build interfaces with React and try out AI in small prototypes.":
+      "বার্সেলোনায় ওয়েব ডেভেলপমেন্টের ছাত্র। React দিয়ে ইন্টারফেস বানাই আর ছোট প্রোটোটাইপে AI চেষ্টা করি।",
     "See what I've built": "আমি কী বানিয়েছি দেখুন",
     "Say hi by email": "ইমেইলে হ্যালো বলুন",
     "Project experience": "প্রজেক্টের অভিজ্ঞতা",
@@ -893,12 +888,10 @@ export const translations = {
     "Away from the screen: gym, running and hiking.":
       "স্ক্রিনের বাইরে: জিম, দৌড়ানো আর হাইকিং।",
     "And yes, I am a Death Note fan.": "আর হ্যাঁ, আমি Death Note-এর ভক্ত।",
-    "I got into programming out of curiosity. I wanted to understand how the games I played were made. I already liked maths and building things, so code felt like a place where both could meet.":
-      "কৌতূহল থেকেই প্রোগ্রামিং শুরু। আমি যে গেমগুলো খেলতাম, সেগুলো কীভাবে তৈরি হয় তা জানতে চাইতাম। গণিত আর কিছু তৈরি করা—দুটোই ভালো লাগত, তাই কোডে দুটোরই মিল খুঁজে পেলাম।",
-    "What interests me most now is artificial intelligence and understanding difficult problems: breaking them down, experimenting and finding an answer that makes sense.":
-      "এখন কৃত্রিম বুদ্ধিমত্তা আর কঠিন সমস্যা বোঝার বিষয়গুলো আমাকে সবচেয়ে বেশি টানে। সমস্যাকে ছোট ভাগে ভেঙে, পরীক্ষা করে, যুক্তিসংগত সমাধান খুঁজি।",
-    "I see myself as curious and self-taught. Training has taught me to keep showing up even when results take time. Doing difficult things today makes me feel better and gives me hope that the effort will be worth it.":
-      "আমি কৌতূহলী এবং নিজে নিজে শিখতে ভালোবাসি। অনুশীলন আমাকে শিখিয়েছে, ফল পেতে সময় লাগলেও নিয়মিত চেষ্টা চালিয়ে যেতে হয়। আজ কঠিন কাজগুলো করতে পারলে ভালো লাগে, আর মনে হয় পরিশ্রমটা একদিন কাজে দেবে।",
+    "I started coding to understand how the games I played were made. Code joins two things I like: maths and building.":
+      "যে গেমগুলো খেলতাম সেগুলো কীভাবে তৈরি হয় তা বুঝতে কোড শেখা শুরু করি। কোডে আমার পছন্দের দুটো জিনিস মেলে: গণিত আর কিছু তৈরি করা।",
+    "Now I'm into AI and hard problems. Training taught me to keep going when results take time.":
+      "এখন AI আর কঠিন সমস্যা আমাকে টানে। অনুশীলন শিখিয়েছে, ফল দেরিতে এলেও চালিয়ে যেতে হয়।",
     "Project · Swiss AI Weeks 2026": "প্রজেক্ট · Swiss AI Weeks 2026",
     "Team project · Swiss AI Weeks 2026": "দলগত প্রজেক্ট · Swiss AI Weeks 2026",
     "Team project · FME Datathon 2026": "দলগত প্রজেক্ট · FME Datathon 2026",

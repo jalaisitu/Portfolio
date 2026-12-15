@@ -4,6 +4,7 @@ import { profile } from "../data/portfolio";
 import { useI18n } from "../i18n";
 import Sfx from "./anime/Sfx";
 import { InkApple } from "./anime/DeathNoteNods";
+import MusashiPanel from "./anime/MusashiPanel";
 
 export default function About() {
   const { t } = useI18n();
@@ -38,22 +39,18 @@ export default function About() {
         <Reveal className="about-copy">
           <p className="lead">
             {t(
-              "I got into programming out of curiosity. I wanted to understand how the games I played were made. I already liked maths and building things, so code felt like a place where both could meet.",
+              "I started coding to understand how the games I played were made. Code joins two things I like: maths and building.",
             )}
           </p>
           <p>
             {t(
-              "What interests me most now is artificial intelligence and understanding difficult problems: breaking them down, experimenting and finding an answer that makes sense.",
-            )}
-          </p>
-          <p>
-            {t(
-              "I see myself as curious and self-taught. Training has taught me to keep showing up even when results take time. Doing difficult things today makes me feel better and gives me hope that the effort will be worth it.",
+              "Now I'm into AI and hard problems. Training taught me to keep going when results take time.",
             )}
           </p>
           <a className="text-link" href={profile.github}>
             {t("View my GitHub profile")} <span aria-hidden="true">↗</span>
           </a>
+          <MusashiPanel />
         </Reveal>
       </div>
     </section>

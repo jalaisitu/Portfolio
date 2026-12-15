@@ -12,11 +12,18 @@ import Contact from "./components/Contact";
 import ScrollEffects from "./components/ScrollEffects";
 import SmoothScroll from "./components/SmoothScroll";
 import Petals from "./components/anime/Petals";
+import ThemeCurtain from "./components/anime/ThemeCurtain";
+import InkIntro from "./components/anime/InkIntro";
 import useTheme from "./hooks/useTheme";
+import useThemeSwitch from "./hooks/useThemeSwitch";
 import { I18nProvider, useI18n } from "./i18n";
 
 function Portfolio() {
   const { theme, toggleTheme } = useTheme();
+  const { curtain, switchTheme, onCurtainStart } = useThemeSwitch(
+    theme,
+    toggleTheme,
+  );
   const { t } = useI18n();
 
   return (
@@ -31,7 +38,15 @@ function Portfolio() {
       <a className="skip" href="#main">
         {t("Skip to content")}
       </a>
-      <Header theme={theme} toggleTheme={toggleTheme} />
+      <Header theme={theme} toggleTheme={switchTheme} />
+      {curtain && (
+        <ThemeCurtain
+          key={curtain.id}
+          kind={curtain.kind}
+          onStart={onCurtainStart}
+        />
+      )}
+      <InkIntro />
       <main id="main" tabIndex={-1}>
         <Hero />
         <Interests />

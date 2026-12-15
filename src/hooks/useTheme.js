@@ -22,7 +22,7 @@ export default function useTheme() {
   useLayoutEffect(() => {
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = theme === "dark" ? "#14241e" : "#f5f3eb";
+    if (meta) meta.content = theme === "dark" ? "#090506" : "#ffe4f0";
   }, [theme]);
 
   useEffect(() => {

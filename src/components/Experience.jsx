@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React from "react";
 import { experience } from "../data/portfolio";
 import artLarge from "../assets/internship-scene-1000.webp";
 import artSmall from "../assets/internship-scene-560.webp";
@@ -6,35 +6,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { useI18n } from "../i18n";
 import Crows from "./anime/Crows";
-
-// Marks an element with data-seen="true" the first time it reaches the
-// screen, so its one-off flourishes (the art popping in, the ticks) play where they can
-// be seen. Without IntersectionObserver, or with reduced motion, nothing is
-// marked and everything simply shows in its final state.
-function useSeen() {
-  const ref = useRef(null);
-  useEffect(() => {
-    const element = ref.current;
-    if (
-      !element ||
-      !window.IntersectionObserver ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    )
-      return;
-    element.dataset.seen = "false";
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        element.dataset.seen = "true";
-        observer.disconnect();
-      },
-      { threshold: 0.35 },
-    );
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
-  return ref;
-}
+import useSeen from "../hooks/useSeen";
 
 // A hand-drawn tick, drawn in when the list reaches the screen.
 function Tick() {

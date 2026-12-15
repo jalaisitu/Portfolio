@@ -18,18 +18,34 @@ export default function Header({ theme, toggleTheme }) {
   // returns focus to the button that opened it.
   useEffect(() => {
     if (!menuOpen) return;
+    const header = menuButton.current.closest("header");
+    const closeOutside = (event) => {
+      if (!header.contains(event.target)) setMenuOpen(false);
+    };
+    header.querySelector("nav a").focus({ preventScroll: true });
     const onKeyDown = (event) => {
       if (event.key !== "Escape") return;
       setMenuOpen(false);
       menuButton.current?.focus();
     };
     document.addEventListener("keydown", onKeyDown);
-    return () => document.removeEventListener("keydown", onKeyDown);
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+    };
   }, [menuOpen]);
 
   return (
     <header className="shell topbar" data-menu={menuOpen ? "open" : "closed"}>
-      <a className="header-name" href="#main" translate="no">
+      <a
+        className="header-name"
+        href="#main"
+        onClick={() => setMenuOpen(false)}
+        translate="no"
+      >
         Jalal Hazi Miah
       </a>
       <nav id="site-menu" aria-label={t("Main navigation")}>
@@ -85,7 +101,7 @@ export default function Header({ theme, toggleTheme }) {
         <button
           className="theme-toggle"
           type="button"
-          onClick={(event) => changeWithTransition(event, toggleTheme)}
+          onClick={toggleTheme}
           aria-label={t(
             theme === "dark" ? "Switch to light theme" : "Switch to dark theme",
           )}

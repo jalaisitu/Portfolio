@@ -10,7 +10,15 @@ const layers = [
   { size: 15, alpha: 0.6, speed: 0.85, share: 0.35 },
   { size: 21, alpha: 0.95, speed: 1.2, glow: true, share: 0.2 },
 ];
-const background = "#07120c";
+// Card colours per theme: black and red at night, deep pink by day.
+const palettes = {
+  dark: { background: "#090506", tail: "#b91c1c", head: "#ffe6dc" },
+  light: { background: "#8a1749", tail: "#f9a8c9", head: "#ffffff" },
+};
+const palette = () =>
+  palettes[
+    document.documentElement.dataset.theme === "dark" ? "dark" : "light"
+  ];
 const frameInterval = 1000 / 30;
 
 const randomGlyph = () => glyphs[Math.floor(Math.random() * glyphs.length)];
@@ -67,6 +75,7 @@ export default function CodeRain({ className = "" }) {
       draw(0);
     }
 
+    let colors = palette();
     function drawLayer(target, layer, elapsed) {
       target.font = `${layer.size}px ui-monospace, "SF Mono", Menlo, Consolas, monospace`;
       target.textAlign = "center";
@@ -86,7 +95,7 @@ export default function CodeRain({ className = "" }) {
           if (y < -layer.size || y > height) continue;
           const head = index === 0;
           target.globalAlpha = layer.alpha * (1 - index / chars.length);
-          target.fillStyle = head ? "#d9ffe2" : "#2fd36a";
+          target.fillStyle = head ? colors.head : colors.tail;
           // Only the leading character of the front layer glows: a shadow on
           // every glyph is the most expensive part of drawing text.
           target.shadowBlur = head && layer.glow ? 12 : 0;
@@ -98,6 +107,7 @@ export default function CodeRain({ className = "" }) {
     }
 
     function draw(elapsed) {
+      colors = palette();
       // The far layer is drawn sharp on its own canvas, then blurred once as
       // a whole, which is far cheaper than blurring every character.
       back.setTransform(1, 0, 0, 1, 0, 0);
@@ -105,12 +115,12 @@ export default function CodeRain({ className = "" }) {
       back.setTransform(ratio, 0, 0, ratio, 0, 0);
       drawLayer(back, layers[0], elapsed);
 
-      context.fillStyle = background;
+      context.fillStyle = colors.background;
       context.fillRect(0, 0, width, height);
       context.filter = `blur(${layers[0].blur}px)`;
       context.drawImage(backCanvas, 0, 0, width, height);
       context.filter = "none";
-      context.shadowColor = "#3dff7a";
+      context.shadowColor = "#ef4444";
       drawLayer(context, layers[1], elapsed);
       drawLayer(context, layers[2], elapsed);
     }

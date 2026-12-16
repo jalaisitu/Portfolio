@@ -8,6 +8,10 @@ Needs fontTools (pip install fonttools). Run:
   python3 design/sfx-paths.py YujiBoku-Regular.ttf out.json ドン ゴゴゴ バッ シーン
 
 The JSON maps each word to {viewBox, d}; paste it into src/data/sfx.js.
+
+With --vertical each word becomes one top-to-bottom column, all with the same
+width, as used by the quote in src/data/quote.js:
+  python3 design/sfx-paths.py --vertical YujiBoku-Regular.ttf out.json 天下無双とは ただの言葉
 """
 
 import json, sys
@@ -16,13 +20,24 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.transformPen import TransformPen
 
-font_path, out_path = sys.argv[1], sys.argv[2]
-words = sys.argv[3:]
+args = [a for a in sys.argv[1:] if a != "--vertical"]
+vertical = "--vertical" in sys.argv
+font_path, out_path = args[0], args[1]
+words = args[2:]
 font = TTFont(font_path)
 cmap = font.getBestCmap(); gs = font.getGlyphSet(); upm = font["head"].unitsPerEm
 result = {}
 for word in words:
     pen = SVGPathPen(gs); bounds = BoundsPen(gs); x = 0
+    if vertical:
+        for row, ch in enumerate(word):
+            name = cmap.get(ord(ch))
+            if name is None:
+                raise SystemExit(f"missing glyph {ch!r}")
+            offset = ((upm - gs[name].width) / 2, (row + 0.88) * upm)
+            gs[name].draw(TransformPen(pen, (1, 0, 0, -1, *offset)))
+        result[word] = {"viewBox": f"0 0 {upm} {len(word) * upm}", "d": pen.getCommands()}
+        continue
     for ch in word:
         name = cmap.get(ord(ch))
         if name is None:

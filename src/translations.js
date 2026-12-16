@@ -4,6 +4,11 @@ import { profile } from "./data/portfolio";
 // Product names and technical terms without an entry remain unchanged.
 const entries = [
   [
+    "Invincible is just a word.",
+    "Invencible és només una paraula.",
+    "Invencible es solo una palabra.",
+  ],
+  [
     "Team project · bitsxLaMarató 2026",
     "Projecte en equip · bitsxLaMarató 2026",
     "Proyecto en equipo · bitsxLaMarató 2026",
@@ -872,6 +877,7 @@ export const translations = {
       "বার্সেলোনায় ওয়েব ডেভেলপমেন্টের ছাত্র। React দিয়ে ইন্টারফেস বানাই আর ছোট প্রোটোটাইপে AI চেষ্টা করি।",
     "See what I've built": "আমি কী বানিয়েছি দেখুন",
     "Say hi by email": "ইমেইলে হ্যালো বলুন",
+    "Invincible is just a word.": "অজেয় হওয়া শুধুই একটা কথা।",
     "Project experience": "প্রজেক্টের অভিজ্ঞতা",
     "Team prototypes": "দলের প্রোটোটাইপ",
     "Security labs": "সাইবার নিরাপত্তার অনুশীলন",

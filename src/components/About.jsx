@@ -4,7 +4,7 @@ import { profile } from "../data/portfolio";
 import { useI18n } from "../i18n";
 import Sfx from "./anime/Sfx";
 import { InkApple } from "./anime/DeathNoteNods";
-import MusashiPanel from "./anime/MusashiPanel";
+import VagabondQuote from "./anime/VagabondQuote";
 
 export default function About() {
   const { t } = useI18n();
@@ -50,7 +50,7 @@ export default function About() {
           <a className="text-link" href={profile.github}>
             {t("View my GitHub profile")} <span aria-hidden="true">↗</span>
           </a>
-          <MusashiPanel />
+          <VagabondQuote />
         </Reveal>
       </div>
     </section>

@@ -2836,70 +2836,87 @@ p {
   }
 }
 
-/* Musashi panel: the owner's manga image framed as a panel, with a red seal. */
-.musashi-panel {
-  width: 230px;
-  margin: 44px 0 0 auto;
+/* Vagabond quote: two brushed columns read right to left, with a seal. */
+.vagabond-quote {
+  margin: 56px 0 0;
+  text-align: center;
 }
-.musashi-card {
-  position: relative;
-  rotate: -2.5deg;
-  translate: 0 calc((0.5 - var(--p, 0.5)) * 30px);
+.vagabond-quote blockquote {
+  margin: 0;
 }
-.musashi-frame {
-  overflow: hidden;
-  background: #fff;
-  border: 3px solid #140608;
-  box-shadow:
-    0 0 0 5px var(--anime-paper),
-    10px 12px 0 5px color-mix(in srgb, var(--anime-ink) 14%, transparent);
+.quote-brush {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
 }
-.musashi-frame img {
-  display: block;
-  width: 100%;
+.quote-column {
+  width: 58px;
   height: auto;
-  scale: 1.1;
-  translate: 0 calc((0.5 - var(--p, 0.5)) * 9%);
+  overflow: visible;
+  fill: var(--ink);
 }
-.musashi-seal {
-  position: absolute;
-  right: -16px;
-  bottom: -14px;
-  width: 50px;
-  height: 50px;
-  padding: 8px;
-  border-radius: 7px;
+.quote-column + .quote-column {
+  margin-top: 58px;
+}
+.quote-seal {
+  align-self: flex-end;
+  width: 42px;
+  height: 42px;
+  padding: 7px;
+  border-radius: 6px;
   background: var(--anime-red);
-  fill: var(--anime-paper);
-  rotate: 9deg;
-  box-shadow: 0 3px 0 color-mix(in srgb, var(--anime-ink) 25%, transparent);
+  fill: #fff;
+  rotate: -7deg;
 }
-.musashi-panel figcaption {
-  margin-top: 26px;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-align: right;
+.vagabond-quote .quote-romaji {
+  margin: 28px 0 0;
+  font: italic 15px/1.5 var(--serif);
+  letter-spacing: 0.04em;
   color: var(--muted);
 }
-
+.vagabond-quote .quote-meaning {
+  margin: 6px 0 0;
+  font: 28px/1.3 var(--serif);
+  color: var(--green);
+  text-wrap: balance;
+}
+.vagabond-quote figcaption {
+  margin-top: 14px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
 @media (prefers-reduced-motion: no-preference) {
-  .musashi-card[data-seen="false"] {
+  .vagabond-quote[data-seen="false"] .quote-column {
+    clip-path: inset(0 0 100% 0);
+  }
+  .vagabond-quote[data-seen="false"] .quote-seal {
     opacity: 0;
   }
-  .musashi-card[data-seen="true"] {
-    animation: panel-land 620ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  .vagabond-quote[data-seen="true"] .quote-column {
+    animation: quote-write 900ms var(--ease-in-out) both;
+  }
+  .vagabond-quote[data-seen="true"] .quote-column + .quote-column {
+    animation-delay: 750ms;
+  }
+  .vagabond-quote[data-seen="true"] .quote-seal {
+    animation: quote-stamp 260ms var(--ease-out) 1600ms both;
   }
 }
-@keyframes panel-land {
+@keyframes quote-write {
   from {
-    opacity: 0;
-    rotate: -11deg;
-    scale: 1.08;
+    clip-path: inset(0 0 100% 0);
   }
   to {
-    opacity: 1;
-    rotate: -2.5deg;
-    scale: 1;
+    clip-path: inset(0);
+  }
+}
+@keyframes quote-stamp {
+  from {
+    opacity: 0;
+    scale: 1.4;
   }
 }
 @keyframes wing-beat {
@@ -2911,9 +2928,17 @@ p {
   }
 }
 @media (max-width: 760px) {
-  .musashi-panel {
-    width: 200px;
-    margin: 36px auto 0;
+  .vagabond-quote {
+    margin-top: 44px;
+  }
+  .quote-column {
+    width: 48px;
+  }
+  .quote-column + .quote-column {
+    margin-top: 48px;
+  }
+  .vagabond-quote .quote-meaning {
+    font-size: 24px;
   }
 }
 
